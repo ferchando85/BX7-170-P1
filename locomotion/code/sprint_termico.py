@@ -233,24 +233,24 @@ def grafica(res, ruta):
     for j, (esc, r) in enumerate(res.items()):
         R = np.array(r["serie"])
         a = ax[0, j]
-        a.plot(R[:, 0], R[:, 1], color="#999999", lw=1, ls="--", label="orden del operador")
-        a.plot(R[:, 0], R[:, 3], color="#1f5fa8", lw=1.5, label="orden del gobernador")
-        a.plot(R[:, 0], R[:, 4], color="#d9822b", lw=1, label="velocidad real (1 s)")
-        a.set_title(f"«{esc}»" + (" · CAE" if r["cae"] else ""))
+        a.plot(R[:, 0], R[:, 1], color="#999999", lw=1, ls="--", label="consigne de l'opérateur")
+        a.plot(R[:, 0], R[:, 3], color="#1f5fa8", lw=1.5, label="consigne du gouverneur")
+        a.plot(R[:, 0], R[:, 4], color="#d9822b", lw=1, label="vitesse réelle (moyenne 1 s)")
+        a.set_title(f"«{esc}»" + (" · CHUTE" if r["cae"] else ""))
         a.set_ylabel("m/s")
         a.grid(alpha=0.3)
         a.set_ylim(0, 2.8)
         b = ax[1, j]
         for i, n in enumerate(TM.TOB):
-            b.plot(R[:, 0], R[:, 6 + i], lw=1.2, label=f"GIM {n.replace('_', ' ')}")
-        b.axhline(TM.SUP["T_lim"], color="#b00020", lw=1, ls=":", label="límite 80 °C")
-        b.set_ylabel("bobinado estimado (°C)")
-        b.set_xlabel("s")
+            b.plot(R[:, 0], R[:, 6 + i], lw=1.2, label=f"moteur {n.replace('_', ' ')}")
+        b.axhline(TM.SUP["T_lim"], color="#b00020", lw=1, ls=":", label="limite 80 °C")
+        b.set_ylabel("bobinage estimé (°C)")
+        b.set_xlabel("temps (s)")
         b.grid(alpha=0.3)
         b.set_ylim(30, 85)
     ax[0, 0].legend(fontsize=8, loc="lower right")
     ax[1, 0].legend(fontsize=8, loc="lower right")
-    fig.suptitle("BX7-170-P1 · sprint gobernado por la temperatura estimada del tobillo (A5, llano, 35 °C, supuestos S1-S6)", fontsize=10)
+    fig.suptitle("BX7-170-P1 : sprint gouverné par la température estimée des moteurs de la cheville (politique A, sol plat, 35 °C, hypothèses S1-S6)", fontsize=10)
     fig.tight_layout()
     fig.savefig(ruta, dpi=110)
 

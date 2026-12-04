@@ -42,7 +42,7 @@ Les moteurs de la cheville sont ceux qui chauffent le plus. `termico_p1.py` mod�
 - **Autonomie estimée :** ~56 min à 1,76 m/s (5,9 km) avec une batterie de 1 053 Wh.
 - Le fabricant ne publie pas la résistance thermique du moteur : le modèle utilise des hypothèses prudentes, écrites une à une, qui seront confirmées sur banc.
 
-<p align="center"><img src="../media/robot/p1_sprint_termico_curvas.png" width="640" alt="Courbes du sprint thermique"></p>
+<p align="center"><img src="../media/robot/courbes_sprint_thermique.png" width="640" alt="Courbes du sprint thermique"></p>
 
 ## Fichiers
 

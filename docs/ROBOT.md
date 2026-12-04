@@ -1,6 +1,6 @@
 # Le robot : BX7-170-P1
 
-<p align="center"><img src="../media/robot/p1_montado_lamina.png" width="760" alt="Le P1 assemblé, six vues"></p>
+<p align="center"><img src="../media/robot/p1_assemble_six_vues.png" width="760" alt="Le P1 assemblé, six vues"></p>
 
 ## Données générales
 
@@ -44,6 +44,7 @@ Les 5 pièces qui reçoivent le couple des gros moteurs (bassin, deux maillons d
 | tangage → roulis (renforcée) | roulis de hanche 320 N·m | 87 MPa | — | **1,6** | 0,8 mm |
 
 - L'admissible est déjà la moitié de la limite élastique (276 MPa). Chaque cas a été vérifié par un calcul à la main.
+- Tibia : le pic de 314 MPa affiché sur sa figure vient d'un seul point, l'arête vive d'un épaulement de 4 mm du contour; le corps de la pièce reste à 18–42 MPa. Elle tient à condition d'arrondir cette arête sur le plan d'usinage.
 - Une erreur de maillage donnait pour bonne la pièce tangage → roulis; en refaisant le maillage, on a vu qu'elle ne tenait pas (582 MPa). Elle a été renforcée puis recalculée. C'est consigné comme leçon.
 - Les STEP des 5 pièces (`robot/step/`) sont des solides valides, prêts pour une soumission d'usinage CNC.
 

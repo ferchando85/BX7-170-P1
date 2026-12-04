@@ -20,6 +20,23 @@ from PIL import Image, ImageDraw, ImageFont
 AQUI = Path(__file__).resolve().parent
 VERDE, NARANJA, GRIS, NEGRO, BLANCO = (40, 160, 70), (235, 140, 30), (150, 150, 150), (30, 30, 30), (255, 255, 255)
 ESC = 260          # px par mètre
+# Texte affiché à l'écran, en français (les clés internes restent celles du code)
+REP_FR = {"encontrada": "TROUVÉE", "no se pudo ver": "IMPOSSIBLE DE VOIR", "no está": "ABSENTE"}
+PIECE_FR = {"rodamiento_608": "roulement 608", "rodamiento_6204": "roulement 6204", "tornillo_m5x16": "vis M5×16",
+            "tornillo_m8x30": "vis M8×30", "tuerca_m8": "écrou M8", "arandela_m8": "rondelle M8", "polea_gt2_20t": "poulie GT2",
+            "acoplamiento_5_8": "accouplement 5-8", "correa_gt2_200": "courroie GT2", "engranaje_m1_z20": "engrenage 20 dents"}
+
+
+def _motif_fr(m):
+    """Traduit le motif renvoyé par la mission pour l'écran."""
+    m = m or ""
+    for a, b in (("zonas sin cuadros aptos:", "zones sans image exploitable :"), ("candidata sin confirmar", "candidate non confirmée"),
+                 ("de cerca no se confirmó", "non confirmée de près"), ("cuadros", "images")):
+        m = m.replace(a, b)
+    for a, b in PIECE_FR.items():
+        m = m.replace(a, b)
+    import re
+    return re.sub(r"e(\d+)(izq|der)", lambda z: f"station {z[1]} {'gauche' if z[2] == 'izq' else 'droite'}", m)
 
 
 def caja_de(punto, man, margen=0.05):
@@ -72,15 +89,17 @@ def dibujar(man, res, recorte=None):
             if n < 2:
                 ciegas |= set(zs.get(z, []))
     color_resp = {"encontrada": VERDE, "no se pudo ver": NARANJA}.get(resp, GRIS)
-    titulo = f"{res.get('sku', '?')}: {resp.upper() if resp else '?'}"
+    nom = PIECE_FR.get(res.get("sku"), res.get("sku", "?"))
+    titulo = f"{nom} : {REP_FR.get(resp, '?')}"
     if resp == "encontrada":
-        titulo += f"  ·  caja {objetivo['id']} (estantería {objetivo['estanteria']}, balda {objetivo['balda']})"
-        sub = f"confianza {res.get('confianza', 0):.2f} en {res.get('cuadros_pista', '?')} cuadros · punto {res['punto']}"
+        titulo += f"  ·  bac {objetivo['id']} (étagère {objetivo['estanteria']}, tablette {objetivo['balda']})"
+        sub = (f"confiance {res.get('confianza', 0):.2f} sur {res.get('cuadros_pista', '?')} images · point "
+               f"({', '.join(f'{v:.2f}' for v in res['punto'])}) m").replace(".", ",")
     elif resp == "no se pudo ver":
-        sub = (res.get("motivo") or "") + (f" → estantería(s) {', '.join(f'E{i}' for i in sorted(ciegas))}: volver a mirar" if ciegas else "")
+        sub = _motif_fr(res.get("motivo")) + (f" → étagère(s) {', '.join(f'E{i}' for i in sorted(ciegas))} : regarder de nouveau" if ciegas else "")
     else:
         apt = res.get("aptos_por_zona") or {}
-        sub = f"mirado con {sum(apt.values())} cuadros aptos en {len(apt)} zonas" if apt else ""
+        sub = f"regardé avec {sum(apt.values())} images exploitables dans {len(apt)} zones" if apt else ""
     d.rectangle([0, 0, W, cab - 10], fill=color_resp)
     d.text((14, 8), titulo, fill=BLANCO, font=fg)
     d.text((14, 36), sub, fill=BLANCO, font=f)
@@ -90,8 +109,8 @@ def dibujar(man, res, recorte=None):
         u = (x - x0) if fila == 0 else (x1 - x)
         return 20 + u * ESC, cab + fila * (Hp + 20) + Hp - z * ESC
 
-    for fila, (lado, nom) in enumerate(((1, "lado izquierdo (visto desde el pasillo)"), (-1, "lado derecho (visto desde el pasillo)"))):
-        d.text((20, cab + fila * (Hp + 20) + 2), nom, fill=NEGRO, font=f)
+    for fila, (lado, cote) in enumerate(((1, "côté gauche (vu depuis l'allée)"), (-1, "côté droit (vu depuis l'allée)"))):
+        d.text((20, cab + fila * (Hp + 20) + 2), cote, fill=NEGRO, font=f)
         for e in (e for e in man["estanterias"] if e["lado"] == lado):
             a, b = px(e["x"][0], max(e["baldas"]) + 0.15, fila), px(e["x"][1], 0, fila)
             a, b = (min(a[0], b[0]), a[1]), (max(a[0], b[0]), b[1])
@@ -108,7 +127,7 @@ def dibujar(man, res, recorte=None):
             es = objetivo is not None and c["id"] == objetivo["id"]
             d.rectangle([a, b], outline=VERDE if es else GRIS, width=5 if es else 1, fill=(200, 240, 205) if es else (238, 238, 238))
             if es:
-                d.text((a[0], a[1] - 18), f"{res.get('sku')} {res.get('confianza', 0):.2f}", fill=VERDE, font=f)
+                d.text((a[0], a[1] - 18), f"{nom} {res.get('confianza', 0):.2f}".replace(".", ","), fill=VERDE, font=f)
     if recorte is not None:
         r = Image.fromarray(recorte) if not isinstance(recorte, Image.Image) else recorte
         r.thumbnail((220, 220))

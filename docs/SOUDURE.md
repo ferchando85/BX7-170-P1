@@ -6,6 +6,8 @@ Le robot repère une soudure avec ses caméras, marche jusqu'à elle, l'examine 
 
 <p align="center"><img src="../media/soudure/taller.png" width="560" alt="Le P1 avec l'outil d'inspection près de l'éprouvette"></p>
 
+Comment le robot a appris à reconnaître et juger une soudure, étape par étape : [ENTRAINEMENT_SOUDURES.md](ENTRAINEMENT_SOUDURES.md).
+
 ## La mission, étape par étape
 
 1. **Voir de loin :** la caméra de la tête repère la pièce soudée (de loin, le cordon fait ~25 pixels).
@@ -53,7 +55,7 @@ Les deux rejets en trop ont une cause mesurée : avec la sonde décalée d'envir
 
 1. Une règle d'ultrasons qui se réfère aux échos de la soudure elle-même, pour tolérer plus de 1 mm d'erreur de position.
 2. Cordons longs : plusieurs arrêts avec des pas de côté entre les tronçons de 15 cm.
-3. Vision des défauts par image : aujourd'hui, avec 97 images générées, elle a raison dans 85 % des cas contre 80 % en répondant toujours « défaut »; elle apprend peu. Il faut des photos réelles.
+3. Vision des défauts par image : le détecteur encadre déjà le cordon (88 % des boîtes bien placées sur des lots jamais vus), mais ne sépare pas encore conforme et défectueuse mieux qu'une réponse fixe; il faut des photos réelles et plus de soudures conformes. Détails : [ENTRAINEMENT_SOUDURES.md](ENTRAINEMENT_SOUDURES.md).
 4. Banc d'essai avec la vraie sonde et le bloc d'étalonnage.
 
 ## Fichiers
@@ -65,4 +67,5 @@ Les deux rejets en trop ont une cause mesurée : avec la sonde décalée d'envir
 | `soudure/code/ultrasonido.py`, `medir_ut.py` | simulateur d'ultrasons et campagne de 200 soudures |
 | `soudure/code/soldadura.py` | éprouvettes bout à bout et en T avec défauts internes et de surface |
 | `soudure/code/taller.py` | scène du robot avec l'outil et la table |
+| `soudure/vision/` | détecteur de cordons (conforme / défectueuse / joint non soudé), validation croisée par lot |
 | `soudure/resultats/` | missions (`mision.jsonl`), campagne d'ultrasons, portée |

@@ -1,0 +1,186 @@
+[
+ {
+  "photo": "s02_mezcla_0001.jpg",
+  "pieces": 6,
+  "justes": 4,
+  "mal_classees": 0,
+  "manquees": 2,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s02_mezcla_0002.jpg",
+  "pieces": 6,
+  "justes": 3,
+  "mal_classees": 0,
+  "manquees": 3,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s02_mezcla_0003.jpg",
+  "pieces": 6,
+  "justes": 4,
+  "mal_classees": 0,
+  "manquees": 2,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s02_mezcla_0004.jpg",
+  "pieces": 2,
+  "justes": 1,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s02_mezcla_0005.jpg",
+  "pieces": 5,
+  "justes": 3,
+  "mal_classees": 0,
+  "manquees": 2,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s02_mezcla_0006.jpg",
+  "pieces": 5,
+  "justes": 3,
+  "mal_classees": 0,
+  "manquees": 2,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s04_mezcla_0001.jpg",
+  "pieces": 3,
+  "justes": 1,
+  "mal_classees": 0,
+  "manquees": 2,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s04_mezcla_0002.jpg",
+  "pieces": 3,
+  "justes": 2,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s04_mezcla_0003.jpg",
+  "pieces": 1,
+  "justes": 0,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s04_mezcla_0005.jpg",
+  "pieces": 2,
+  "justes": 1,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s04_mezcla_0006.jpg",
+  "pieces": 2,
+  "justes": 1,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 1
+ },
+ {
+  "photo": "s04_mezcla_0007.jpg",
+  "pieces": 2,
+  "justes": 1,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 1
+ },
+ {
+  "photo": "s04_mezcla_0008.jpg",
+  "pieces": 2,
+  "justes": 1,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 1
+ },
+ {
+  "photo": "s04_mezcla_0009.jpg",
+  "pieces": 1,
+  "justes": 0,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s04_mezcla_0010.jpg",
+  "pieces": 2,
+  "justes": 0,
+  "mal_classees": 1,
+  "manquees": 1,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s04_mezcla_0011.jpg",
+  "pieces": 1,
+  "justes": 0,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s04_mezcla_0012.jpg",
+  "pieces": 1,
+  "justes": 1,
+  "mal_classees": 0,
+  "manquees": 0,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s04_mezcla_0013.jpg",
+  "pieces": 1,
+  "justes": 1,
+  "mal_classees": 0,
+  "manquees": 0,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s04_mezcla_0014.jpg",
+  "pieces": 2,
+  "justes": 1,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s04_mezcla_0015.jpg",
+  "pieces": 2,
+  "justes": 0,
+  "mal_classees": 0,
+  "manquees": 2,
+  "fausses_alertes": 1
+ },
+ {
+  "photo": "s06_mezcla_0001.jpg",
+  "pieces": 1,
+  "justes": 0,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s06_mezcla_0002.jpg",
+  "pieces": 1,
+  "justes": 0,
+  "mal_classees": 0,
+  "manquees": 1,
+  "fausses_alertes": 0
+ },
+ {
+  "photo": "s06_mezcla_0003.jpg",
+  "pieces": 1,
+  "justes": 1,
+  "mal_classees": 0,
+  "manquees": 0,
+  "fausses_alertes": 0
+ }
+]

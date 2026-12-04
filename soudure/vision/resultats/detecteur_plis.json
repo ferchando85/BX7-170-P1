@@ -1,0 +1,749 @@
+{
+ "mesures": {
+  "note": "IMAGES GÉNÉRÉES. Chaque image est jugée par le modèle du pli qui n'a jamais vu son lot.",
+  "seuil_confiance": 0.25,
+  "images": 77,
+  "cordons": {
+   "n": 65,
+   "justes": 0.708,
+   "boite_bien_placee": 57,
+   "reference_toujours_la_plus_frequente": 0.815,
+   "detectes": 59
+  },
+  "defectueuses": {
+   "n": 53,
+   "reconnues": 44,
+   "acceptees_a_tort": 4
+  },
+  "conformes": {
+   "n": 12,
+   "reconnues": 2
+  },
+  "joints_non_soudes": {
+   "n": 6,
+   "reconnus": 1
+  },
+  "rien_a_inspecter": {
+   "n": 6,
+   "silence": 5
+  },
+  "par_verite": {
+   "conforme → rien": 1,
+   "conforme → soudure conforme": 2,
+   "conforme → soudure défectueuse": 9,
+   "cordon discontinu → rien": 1,
+   "cordon discontinu → soudure conforme": 1,
+   "cordon discontinu → soudure défectueuse": 5,
+   "fissure → rien": 2,
+   "fissure → soudure conforme": 1,
+   "fissure → soudure défectueuse": 16,
+   "joint non soudé → joint non soudé": 1,
+   "joint non soudé → rien": 4,
+   "joint non soudé → soudure défectueuse": 1,
+   "rien à inspecter → rien": 5,
+   "rien à inspecter → soudure défectueuse": 1,
+   "perforation → soudure défectueuse": 6,
+   "porosité → rien": 1,
+   "porosité → soudure conforme": 2,
+   "porosité → soudure défectueuse": 5,
+   "projections → soudure défectueuse": 6,
+   "caniveau → rien": 1,
+   "débordement → soudure défectueuse": 6
+  }
+ },
+ "images": [
+  {
+   "image": "lot_02/01.png",
+   "pli": 0,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": 1,
+   "confiance": 0.5,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_02/02.png",
+   "pli": 0,
+   "etat": "cordon discontinu",
+   "classe_vraie": 1,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_02/03.png",
+   "pli": 0,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": 0,
+   "confiance": 0.69,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_02/04.png",
+   "pli": 0,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.484,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_02/05.png",
+   "pli": 0,
+   "etat": "porosité",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.264,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_02/06.png",
+   "pli": 0,
+   "etat": "porosité",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.408,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_03/01.png",
+   "pli": 1,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": 1,
+   "confiance": 0.582,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_03/02.png",
+   "pli": 1,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": 1,
+   "confiance": 0.29,
+   "boite_bien_placee": false
+  },
+  {
+   "image": "lot_03/03.png",
+   "pli": 1,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": 1,
+   "confiance": 0.592,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_03/04.png",
+   "pli": 1,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": 1,
+   "confiance": 0.597,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_03/06.png",
+   "pli": 1,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": 1,
+   "confiance": 0.34,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_03/07.png",
+   "pli": 1,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_03/08.png",
+   "pli": 1,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": 1,
+   "confiance": 0.764,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_04/01.png",
+   "pli": 2,
+   "etat": "porosité",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.795,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_04/02.png",
+   "pli": 2,
+   "etat": "porosité",
+   "classe_vraie": 1,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_04/04.png",
+   "pli": 2,
+   "etat": "porosité",
+   "classe_vraie": 1,
+   "classe_predite": 0,
+   "confiance": 0.366,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_04/06.png",
+   "pli": 2,
+   "etat": "porosité",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.504,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_04/08.png",
+   "pli": 2,
+   "etat": "porosité",
+   "classe_vraie": 1,
+   "classe_predite": 0,
+   "confiance": 0.352,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_05/01.png",
+   "pli": 1,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": 1,
+   "confiance": 0.652,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_05/03.png",
+   "pli": 1,
+   "etat": "porosité",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.312,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_05/04.png",
+   "pli": 1,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.766,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_05/05.png",
+   "pli": 1,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": 1,
+   "confiance": 0.562,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_06/05.png",
+   "pli": 2,
+   "etat": "conforme",
+   "classe_vraie": 0,
+   "classe_predite": 0,
+   "confiance": 0.668,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_06/06.png",
+   "pli": 2,
+   "etat": "caniveau",
+   "classe_vraie": 1,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_07/01.png",
+   "pli": 0,
+   "etat": "perforation",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.676,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_07/02.png",
+   "pli": 0,
+   "etat": "perforation",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.461,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_07/03.png",
+   "pli": 0,
+   "etat": "perforation",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.358,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_07/04.png",
+   "pli": 0,
+   "etat": "perforation",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.796,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_07/05.png",
+   "pli": 0,
+   "etat": "perforation",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.611,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_07/06.png",
+   "pli": 0,
+   "etat": "perforation",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.543,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_08/01.png",
+   "pli": 1,
+   "etat": "projections",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.406,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_08/02.png",
+   "pli": 1,
+   "etat": "projections",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.678,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_08/03.png",
+   "pli": 1,
+   "etat": "projections",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.676,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_08/04.png",
+   "pli": 1,
+   "etat": "projections",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.708,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_08/05.png",
+   "pli": 1,
+   "etat": "projections",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.782,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_08/06.png",
+   "pli": 1,
+   "etat": "projections",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.604,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_09/01.png",
+   "pli": 2,
+   "etat": "cordon discontinu",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.33,
+   "boite_bien_placee": false
+  },
+  {
+   "image": "lot_09/02.png",
+   "pli": 2,
+   "etat": "cordon discontinu",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.51,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_09/03.png",
+   "pli": 2,
+   "etat": "cordon discontinu",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.802,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_09/04.png",
+   "pli": 2,
+   "etat": "cordon discontinu",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.637,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_09/05.png",
+   "pli": 2,
+   "etat": "cordon discontinu",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.518,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_09/06.png",
+   "pli": 2,
+   "etat": "cordon discontinu",
+   "classe_vraie": 1,
+   "classe_predite": 0,
+   "confiance": 0.773,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_10/01.png",
+   "pli": 0,
+   "etat": "joint non soudé",
+   "classe_vraie": 2,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_10/02.png",
+   "pli": 0,
+   "etat": "joint non soudé",
+   "classe_vraie": 2,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_10/03.png",
+   "pli": 1,
+   "etat": "joint non soudé",
+   "classe_vraie": 2,
+   "classe_predite": 1,
+   "confiance": 0.392,
+   "boite_bien_placee": false
+  },
+  {
+   "image": "lot_10/04.png",
+   "pli": 1,
+   "etat": "joint non soudé",
+   "classe_vraie": 2,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_10/05.png",
+   "pli": 2,
+   "etat": "joint non soudé",
+   "classe_vraie": 2,
+   "classe_predite": 2,
+   "confiance": 0.732,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_10/06.png",
+   "pli": 2,
+   "etat": "joint non soudé",
+   "classe_vraie": 2,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_11/01.png",
+   "pli": 0,
+   "etat": "rien à inspecter",
+   "classe_vraie": null,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_11/02.png",
+   "pli": 0,
+   "etat": "rien à inspecter",
+   "classe_vraie": null,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_11/03.png",
+   "pli": 1,
+   "etat": "rien à inspecter",
+   "classe_vraie": null,
+   "classe_predite": 1,
+   "confiance": 0.506,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_11/04.png",
+   "pli": 1,
+   "etat": "rien à inspecter",
+   "classe_vraie": null,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_11/05.png",
+   "pli": 2,
+   "etat": "rien à inspecter",
+   "classe_vraie": null,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_11/06.png",
+   "pli": 2,
+   "etat": "rien à inspecter",
+   "classe_vraie": null,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_12/01.png",
+   "pli": 0,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.595,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_12/02.png",
+   "pli": 0,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.501,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_12/03.png",
+   "pli": 0,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.274,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_12/04.png",
+   "pli": 0,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.599,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_12/05.png",
+   "pli": 0,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.638,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_12/06.png",
+   "pli": 0,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_12/07.png",
+   "pli": 0,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": null,
+   "confiance": null,
+   "boite_bien_placee": null
+  },
+  {
+   "image": "lot_12/08.png",
+   "pli": 0,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.558,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_12/09.png",
+   "pli": 0,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.557,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_13/01.png",
+   "pli": 1,
+   "etat": "débordement",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.528,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_13/02.png",
+   "pli": 1,
+   "etat": "débordement",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.672,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_13/03.png",
+   "pli": 1,
+   "etat": "débordement",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.639,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_13/04.png",
+   "pli": 1,
+   "etat": "débordement",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.663,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_13/05.png",
+   "pli": 1,
+   "etat": "débordement",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.349,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_13/06.png",
+   "pli": 1,
+   "etat": "débordement",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.833,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_14/01.png",
+   "pli": 2,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.841,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_14/02.png",
+   "pli": 2,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.752,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_14/03.png",
+   "pli": 2,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 0,
+   "confiance": 0.771,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_14/04.png",
+   "pli": 2,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.717,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_14/05.png",
+   "pli": 2,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.698,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_14/06.png",
+   "pli": 2,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.82,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_14/07.png",
+   "pli": 2,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.838,
+   "boite_bien_placee": true
+  },
+  {
+   "image": "lot_14/08.png",
+   "pli": 2,
+   "etat": "fissure",
+   "classe_vraie": 1,
+   "classe_predite": 1,
+   "confiance": 0.81,
+   "boite_bien_placee": true
+  }
+ ]
+}

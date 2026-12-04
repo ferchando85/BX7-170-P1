@@ -1,6 +1,6 @@
-"""Vidéo annotée du suivi : chaque piste avec « ID n · Inst : classe [conf] · Avg : classe [conf] ».
+"""Vidéo annotée du suivi : chaque piste avec « no n · image : classe conf · moyenne : classe conf ».
 
-« Inst » est ce que dit le détecteur dans CETTE image; « Avg », la classe ayant le meilleur score moyen sur toutes les images de la piste
+« image » est ce que dit le détecteur dans CETTE image; « moyenne », la classe ayant le meilleur score moyen sur toutes les images de la piste
 jusqu'à ce moment : c'est elle qui décide. On voit qu'une pièce qui sort sous un autre nom dans une image isolée garde le sien dans la
 moyenne. Suiveur : celui du monde 3D de `pistas_video.py` (le meilleur mesuré), avec la bande de bord sans nouvelles pistes ombrée.
 Seulement les pistes de ≥ N_MIN images.
@@ -13,9 +13,34 @@ from pathlib import Path
 
 import cv2
 import numpy as np
+from PIL import Image, ImageDraw, ImageFont
 
 import detector as DET
 import pistas_video as PV
+
+# Noms des pièces affichés à l'écran, en français
+PIECE_FR = {"rodamiento_608": "roulement 608", "rodamiento_6204": "roulement 6204", "tornillo_m5x16": "vis M5×16",
+            "tornillo_m8x30": "vis M8×30", "tuerca_m8": "écrou M8", "arandela_m8": "rondelle M8", "polea_gt2_20t": "poulie GT2",
+            "acoplamiento_5_8": "accouplement", "correa_gt2_200": "courroie GT2", "engranaje_m1_z20": "engrenage 20 dents"}
+POLICE = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+
+
+def _police(t):
+    try:
+        return ImageFont.truetype(POLICE, t)
+    except OSError:
+        return ImageFont.load_default()
+
+
+def _etiquette(d, x, y, lignes, coul, f):
+    """Étiquette à fond plein au-dessus de la boîte (lisible sur n'importe quel fond)."""
+    h = f.size + 4
+    y = max(0, y - h * len(lignes) - 2)
+    for i, t in enumerate(lignes):
+        l, tp, r, b = d.textbbox((0, 0), t, font=f)
+        d.rectangle([x, y + i * h, x + r - l + 8, y + (i + 1) * h], fill=(20, 20, 20) if i == 0 else coul)
+        d.text((x + 4 - l, y + i * h + 2 - tp), t, font=f, fill=(255, 255, 255) if i == 0 else (0, 0, 0))
+
 
 COLORES = [(230, 25, 75), (60, 180, 75), (255, 225, 25), (0, 130, 200), (245, 130, 48), (145, 30, 180), (70, 240, 240), (240, 50, 230),
            (210, 245, 60), (250, 190, 212)]
@@ -49,28 +74,32 @@ def main():
             sombra[:, :bx] = sombra[:, -bx:] = 0
             sombra[:by] = sombra[-by:] = 0
             img = cv2.addWeighted(img, 0.75, sombra, 0.25, 0)
+        pil = Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
+        d = ImageDraw.Draw(pil)
+        f = _police(15)
         for p in s.todas:
             if k not in p.detectada or len(p.detectada) < PV.N_MIN:
                 continue
             media = p.suma / len(p.detectada)
             ca = int(np.argmax(media))
-            col = COLORES[p.id % len(COLORES)][::-1]
+            col = COLORES[p.id % len(COLORES)]
             x0, y0, x1, y1 = [int(v) for v in p.cajas[k]]
-            cv2.rectangle(img, (x0, y0), (x1, y1), col, 2)
-            inst = f"Inst: {DET.SKUS[p.ultima_clase]} [{p.ultima_conf:.2f}]"
-            avg = f"Avg: {DET.SKUS[ca]} [{media[ca]:.2f}]"
+            d.rectangle([x0, y0, x1, y1], outline=col, width=4)
+            v = lambda c: f"{c:.2f}".replace(".", ",")
+            inst = f"image : {PIECE_FR.get(DET.SKUS[p.ultima_clase], DET.SKUS[p.ultima_clase])} {v(p.ultima_conf)}"
+            avg = f"moyenne : {PIECE_FR.get(DET.SKUS[ca], DET.SKUS[ca])} {v(media[ca])}"
             if p.ultima_clase != ca:
                 cambios += 1
-            for i, t in enumerate((f"ID {p.id}", inst, avg)):
-                y = max(14, y0 - 6 - 16 * (2 - i))
-                cv2.putText(img, t, (x0, y), cv2.FONT_HERSHEY_SIMPLEX, 0.45, (0, 0, 0), 3, cv2.LINE_AA)
-                cv2.putText(img, t, (x0, y), cv2.FONT_HERSHEY_SIMPLEX, 0.45, col if i else (255, 255, 255), 1, cv2.LINE_AA)
-        cv2.putText(img, f"cuadro {k}  ·  {verdad['fps']:.1f} cuadros/s  ·  franja gris: sin pistas nuevas", (10, PV.ALTO - 12),
-                    cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2, cv2.LINE_AA)
+            _etiquette(d, x0, y0, (f"no {p.id}", inst, avg), col, f)
+        fb = _police(18)
+        t = f"image {k}  ·  {verdad['fps']:.1f} images/s  ·  bande grise : aucune nouvelle piste".replace(".", ",", 1)
+        d.rectangle([0, PV.ALTO - 34, PV.ANCHO, PV.ALTO], fill=(20, 20, 20))
+        d.text((10, PV.ALTO - 30), t, font=fb, fill=(255, 255, 255))
+        img = cv2.cvtColor(np.asarray(pil), cv2.COLOR_RGB2BGR)
         vw.write(cv2.resize(img, (W, H), interpolation=cv2.INTER_AREA))
     vw.release()
     print(json.dumps(dict(video=a.video, cuadros=len(dets), pistas=sum(len(p.detectada) >= PV.N_MIN for p in s.todas),
-                          cuadros_en_que_inst_distinto_de_avg=cambios, salida=a.salida)))
+                          images_ou_image_differe_de_moyenne=cambios, salida=a.salida)))
 
 
 if __name__ == "__main__":

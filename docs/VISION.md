@@ -3,8 +3,12 @@
 On demande au robot une pièce de rechange par son nom (« roulement 6204 », « vis M8 × 30 ») : il doit parcourir l'allée d'un entrepôt, la reconnaître parmi d'autres semblables, calculer où elle se trouve dans l'espace et s'arrêter devant. Tout tourne sur le P1 en marche avec sa politique, avec la caméra de la tête (Gemini 335L simulée : couleur, profondeur avec le bruit de sa fiche technique et effets du capteur).
 
 <p align="center">
-  <img src="../media/vision/seguimiento.gif" width="460" alt="Suivi : identité, classe de l'image et classe moyennée">
+  <img src="../media/vision/suivi_pieces.gif" width="460" alt="Suivi : identité, classe de l'image et classe moyennée">
 </p>
+
+*Chaque pièce suivie porte un numéro, la classe vue dans **cette image** et la classe **moyenne** sur toute sa piste; c'est la moyenne qui décide. Vidéo complète (415 images) : [`media/vision/suivi_annote.mp4`](../media/vision/suivi_annote.mp4).*
+
+Explication détaillée de l'entraînement, étape par étape, avec les photos réelles : [ENTRAINEMENT_PIECES.md](ENTRAINEMENT_PIECES.md).
 
 ## La chaîne
 
@@ -34,7 +38,7 @@ caméra RGB-D de la tête ──► YOLO11n (TensorRT FP16) ──► boîtes + 
 - **Paires critiques** (`pares_criticos.py`) : matrice de confusion par appariement; l'erreur dominante est de ne pas voir la petite pièce, pas de la confondre.
 - **Taille mesurée avec la profondeur** (`tamano_profundidad.py`) comme second critère : sépare la vis M5 de la M8 dans **95,6 %** des cas et poulie / accouplement dans 93,9 %.
 
-<p align="center"><img src="../vision/resultats/tasa_base_kaggle_t4_80ep.png" width="560" alt="Précision selon la prévalence"></p>
+<p align="center"><img src="../media/vision/taux_de_base.png" width="560" alt="Précision selon la prévalence"></p>
 
 ## Exportation vers TensorRT : FP32, FP16 et INT8 mesurés
 
@@ -87,8 +91,8 @@ caméra RGB-D de la tête ──► YOLO11n (TensorRT FP16) ──► boîtes + 
 - **Cycle d'amélioration** (`ciclo_mejora.py`) : file de révision (cas douteux, conflits et 2 % au hasard), registre des modèles, barrière de promotion et mode fantôme.
 
 <p align="center">
-  <img src="../media/vision/vista_operador_encontrada.png" width="300" alt="Trouvée">
-  <img src="../media/vision/vista_operador_no_se_pudo_ver.png" width="300" alt="Impossible de voir">
+  <img src="../media/vision/vue_operateur_trouvee.png" width="300" alt="Trouvée">
+  <img src="../media/vision/vue_operateur_impossible_de_voir.png" width="300" alt="Impossible de voir">
 </p>
 
 ## Ce qui n'atteint pas encore l'objectif
@@ -112,4 +116,5 @@ caméra RGB-D de la tête ──► YOLO11n (TensorRT FP16) ──► boîtes + 
 | `vision/code/generar_dataset.py`, `almacen.py`, `piezas.py`, `camara_rgb.py` | données synthétiques |
 | `vision/code/kaggle_yolo.py`, `kaggle/` | entraînement sur la T4 par API |
 | `vision/service/` | service FastAPI et Dockerfiles |
+| `vision/photos_reelles/` | premier détecteur sur photos réelles d'atelier (séances jamais vues : mAP50 0,76) |
 | `vision/resultats/` | un JSON par mesure |

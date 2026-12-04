@@ -324,7 +324,7 @@ def figura(nombre, mesh, res):
     tri = mesh.facets[:, caras].T
     col = np.clip(vm[tri].mean(axis=1) / ADMISIBLE, 0, 1.5)
     fig = plt.figure(figsize=(12, 5), dpi=110)
-    vistas = [("frente (−x)", (0, 180)), ("lado (−y)", (0, -90)), ("perspectiva", (20, -135))]
+    vistas = [("face (−x)", (0, 180)), ("côté (−y)", (0, -90)), ("perspective", (20, -135))]
     from mpl_toolkits.mplot3d.art3d import Poly3DCollection
     cmap = plt.get_cmap("turbo")
     for k, (tit, (el, az)) in enumerate(vistas):
@@ -340,8 +340,12 @@ def figura(nombre, mesh, res):
         ax.set_axis_off()
         ax.set_title(tit, fontsize=9)
     sm = plt.cm.ScalarMappable(cmap=cmap, norm=plt.Normalize(0, 1.5 * ADMISIBLE))
-    fig.colorbar(sm, ax=fig.axes, shrink=0.6, label=f"von Mises (MPa); admisible {ADMISIBLE:g}")
-    fig.suptitle(f"P1 · {nombre} · caso {caso}: p99.5 lejos de las uniones {res[caso]['vm_lejos_p995']} MPa, flecha {res[caso]['flecha_max_mm']} mm", fontsize=10)
+    fig.colorbar(sm, ax=fig.axes, shrink=0.6, label=f"contrainte de von Mises (MPa); admissible {ADMISIBLE:g}")
+    NF = {"pelvis": "bassin", "femur": "fémur", "tibia": "tibia", "cabeceo_a_balanceo": "pièce tangage → roulis", "balanceo_a_guinada": "pièce roulis → lacet"}
+    CF = {"motor_salida": "couple de sortie du moteur", "motor_entrada": "couple d'entrée du moteur", "apoyo_2.5g": "appui au sol à 2,5 g"}
+    v = lambda x: f"{x:g}".replace(".", ",")
+    fig.suptitle(f"BX7-170-P1 · {NF.get(nombre, nombre)} · cas « {CF.get(caso, caso)} » : 99,5e centile loin des jonctions "
+                 f"{v(res[caso]['vm_lejos_p995'])} MPa, flèche {v(res[caso]['flecha_max_mm'])} mm", fontsize=10)
     out = P1 / "renders" / f"fem_p1{MAT['sufijo']}_{nombre}.png"
     fig.savefig(out)
     plt.close(fig)
