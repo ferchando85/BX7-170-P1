@@ -1,0 +1,355 @@
+{
+ "fecha": "2026-11-12 16:03",
+ "onnx": "../../../herramientas/21-rl-mjlab/politicas/P1-Terreno-Brazos_08-BX7-170-P1_2026-11-12.onnx",
+ "tarea": "P1-Terreno-Brazos",
+ "vx": 2.5,
+ "casos": {
+  "curso": {
+   "ok": true,
+   "dist": 6.41,
+   "t": 30.0,
+   "pasos": 1500,
+   "masa": 52.37,
+   "wall_s": 9.6,
+   "tobillo_motores": {
+    "tobillo_gim_sup": {
+     "p995": 121.5094385532885,
+     "rms": 32.324885266659784
+    },
+    "tobillo_gim_inf": {
+     "p995": 110.10835473928464,
+     "rms": 28.64059183164398
+    }
+   },
+   "brazos_recorrido": {
+    "hombro_pitch_der": 0.64,
+    "hombro_pitch_izq": 0.767,
+    "hombro_roll_der": 0.443,
+    "hombro_roll_izq": 0.633
+   },
+   "pelvis_z_media": 0.914,
+   "rodilla_media_rad": 1.09
+  },
+  "plano": {
+   "ok": true,
+   "dist": 12.99,
+   "t": 30.0,
+   "pasos": 1500,
+   "masa": 52.37,
+   "wall_s": 9.1,
+   "tobillo_motores": {
+    "tobillo_gim_sup": {
+     "p995": 121.7054298635852,
+     "rms": 32.14376962228121
+    },
+    "tobillo_gim_inf": {
+     "p995": 106.13311355995671,
+     "rms": 28.483170119121993
+    }
+   },
+   "brazos_recorrido": {
+    "hombro_pitch_der": 0.528,
+    "hombro_pitch_izq": 0.77,
+    "hombro_roll_der": 0.408,
+    "hombro_roll_izq": 0.632
+   },
+   "pelvis_z_media": 1.014,
+   "rodilla_media_rad": 1.093
+  },
+  "losas": {
+   "ok": false,
+   "dist": 6.2,
+   "t": 4.2,
+   "pasos": 209,
+   "masa": 52.37,
+   "wall_s": 1.4,
+   "tobillo_motores": {
+    "tobillo_gim_sup": {
+     "p995": 124.87373092362508,
+     "rms": 29.79625547303541
+    },
+    "tobillo_gim_inf": {
+     "p995": 124.41784893818982,
+     "rms": 34.472568372033415
+    }
+   },
+   "brazos_recorrido": {
+    "hombro_pitch_der": 0.633,
+    "hombro_pitch_izq": 0.973,
+    "hombro_roll_der": 0.41,
+    "hombro_roll_izq": 0.948
+   },
+   "pelvis_z_media": 0.993,
+   "rodilla_media_rad": 1.094
+  }
+ },
+ "demanda": {
+  "cadera_pitch": {
+   "motor": "ENCOS13715",
+   "monta": [
+    320.0,
+    110.0
+   ],
+   "pide": [
+    185.4,
+    61.3
+   ],
+   "margen": [
+    1.73,
+    1.8
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "cadera_roll": {
+   "motor": "ENCOS13715",
+   "monta": [
+    320.0,
+    110.0
+   ],
+   "pide": [
+    249.3,
+    85.6
+   ],
+   "margen": [
+    1.28,
+    1.28
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "cadera_yaw": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    114.4,
+    39.3
+   ],
+   "margen": [
+    1.15,
+    1.15
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "rodilla": {
+   "motor": "ENCOS13715",
+   "monta": [
+    320.0,
+    110.0
+   ],
+   "pide": [
+    218.7,
+    80.2
+   ],
+   "margen": [
+    1.46,
+    1.37
+   ],
+   "manda": [
+    "plano",
+    "curso"
+   ]
+  },
+  "cintura_roll": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    39.1,
+    8.4
+   ],
+   "margen": [
+    3.38,
+    5.35
+   ],
+   "manda": [
+    "plano",
+    "curso"
+   ]
+  },
+  "cintura_yaw": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    69.8,
+    24.7
+   ],
+   "margen": [
+    1.89,
+    1.82
+   ],
+   "manda": [
+    "plano",
+    "plano"
+   ]
+  },
+  "hombro_pitch": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    62.5,
+    23.8
+   ],
+   "margen": [
+    2.11,
+    1.89
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "hombro_roll": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    93.8,
+    32.1
+   ],
+   "margen": [
+    1.41,
+    1.4
+   ],
+   "manda": [
+    "curso",
+    "plano"
+   ]
+  },
+  "hombro_yaw": {
+   "motor": "RS10P",
+   "monta": [
+    42.0,
+    14.0
+   ],
+   "pide": [
+    17.5,
+    5.1
+   ],
+   "margen": [
+    2.4,
+    2.72
+   ],
+   "manda": [
+    "curso",
+    "plano"
+   ]
+  },
+  "codo": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    37.0,
+    12.7
+   ],
+   "margen": [
+    3.57,
+    3.54
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "muneca": {
+   "motor": "RS10P",
+   "monta": [
+    42.0,
+    14.0
+   ],
+   "pide": [
+    15.3,
+    4.6
+   ],
+   "margen": [
+    2.74,
+    3.06
+   ],
+   "manda": [
+    "curso",
+    "plano"
+   ]
+  },
+  "cuello": {
+   "motor": "RS10P",
+   "monta": [
+    42.0,
+    14.0
+   ],
+   "pide": [
+    0.1,
+    0.0
+   ],
+   "margen": [
+    387.83,
+    429.9
+   ],
+   "manda": [
+    "plano",
+    "curso"
+   ]
+  },
+  "tobillo_gim_sup": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    182.6,
+    40.4
+   ],
+   "margen": [
+    0.72,
+    1.11
+   ],
+   "manda": [
+    "plano",
+    "curso"
+   ]
+  },
+  "tobillo_gim_inf": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    165.2,
+    35.8
+   ],
+   "margen": [
+    0.8,
+    1.26
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  }
+ },
+ "criterio": "como qp_cargas.py: 1.5 \u00d7 p99.5 / 1.25 \u00d7 RMS 30 s, peor caso de los que no caen; envolvente y rombo activos; modelo de mallas"
+}

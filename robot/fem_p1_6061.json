@@ -1,0 +1,267 @@
+{
+ "fecha": "2026-11-26 07:32",
+ "material": "Al 6061-T6: E 68 900 MPa, ν 0.33, límite elástico 276 MPa",
+ "admisible_MPa": 138.0,
+ "criterio": "von Mises p99.5 nodal a más de 8 mm de las uniones ≤ 276 / 2",
+ "F_apoyo_N": 2020.1,
+ "piezas": {
+  "pelvis": {
+   "info": {
+    "malla": {
+     "remallada": false
+    },
+    "nodos_entrada": 10489,
+    "nodos_salida": [
+     17138
+    ],
+    "nodos_pivote": null,
+    "tetraedros": 445473,
+    "dofs": 317226,
+    "segundos": 217.0
+   },
+   "casos": {
+    "motor_salida": {
+     "vm_lejos_p995": 47.83,
+     "vm_lejos_p999": 61.95,
+     "vm_lejos_max": 92.54,
+     "vm_p999": 78.94,
+     "vm_max": 759.47,
+     "flecha_max_mm": 1.836,
+     "desplaz_union_salida_mm": 1.104,
+     "factor": 2.88,
+     "nodos_lejos": 64903
+    },
+    "motor_entrada": {
+     "vm_lejos_p995": 9.57,
+     "vm_lejos_p999": 11.82,
+     "vm_lejos_max": 26.16,
+     "vm_p999": 96.5,
+     "vm_max": 287.8,
+     "flecha_max_mm": 0.66,
+     "desplaz_union_salida_mm": 0.22,
+     "factor": 14.42,
+     "nodos_lejos": 64903
+    },
+    "apoyo_2.5g": {
+     "vm_lejos_p995": 69.98,
+     "vm_lejos_p999": 87.04,
+     "vm_lejos_max": 144.52,
+     "vm_p999": 236.82,
+     "vm_max": 824.99,
+     "flecha_max_mm": 2.496,
+     "desplaz_union_salida_mm": 1.593,
+     "factor": 1.97,
+     "nodos_lejos": 64903
+    }
+   },
+   "figura": "renders/fem_p1_6061_pelvis.png"
+  },
+  "balanceo_a_guinada": {
+   "info": {
+    "malla": {
+     "remallada": false
+    },
+    "nodos_entrada": 6925,
+    "nodos_salida": [
+     15323
+    ],
+    "nodos_pivote": null,
+    "tetraedros": 314694,
+    "dofs": 225585,
+    "segundos": 97.8
+   },
+   "casos": {
+    "motor_salida": {
+     "vm_lejos_p995": 11.59,
+     "vm_lejos_p999": 19.54,
+     "vm_lejos_max": 26.36,
+     "vm_p999": 73.75,
+     "vm_max": 98.39,
+     "flecha_max_mm": 0.365,
+     "desplaz_union_salida_mm": 0.209,
+     "factor": 11.91,
+     "nodos_lejos": 33011
+    },
+    "motor_entrada": {
+     "vm_lejos_p995": 34.64,
+     "vm_lejos_p999": 45.77,
+     "vm_lejos_max": 67.54,
+     "vm_p999": 99.09,
+     "vm_max": 120.54,
+     "flecha_max_mm": 0.576,
+     "desplaz_union_salida_mm": 0.36,
+     "factor": 3.98,
+     "nodos_lejos": 33011
+    },
+    "apoyo_2.5g": {
+     "vm_lejos_p995": 19.07,
+     "vm_lejos_p999": 29.52,
+     "vm_lejos_max": 47.25,
+     "vm_p999": 131.21,
+     "vm_max": 180.9,
+     "flecha_max_mm": 0.93,
+     "desplaz_union_salida_mm": 0.568,
+     "factor": 7.24,
+     "nodos_lejos": 33011
+    }
+   },
+   "figura": "renders/fem_p1_6061_balanceo_a_guinada.png"
+  },
+  "femur": {
+   "info": {
+    "malla": {
+     "remallada": false
+    },
+    "nodos_entrada": 17775,
+    "nodos_salida": [
+     11603
+    ],
+    "nodos_pivote": null,
+    "tetraedros": 274961,
+    "dofs": 313869,
+    "segundos": 993.0
+   },
+   "casos": {
+    "motor_salida": {
+     "vm_lejos_p995": 68.37,
+     "vm_lejos_p999": 70.39,
+     "vm_lejos_max": 72.6,
+     "vm_p999": 124.33,
+     "vm_max": 218.96,
+     "flecha_max_mm": 0.872,
+     "desplaz_union_salida_mm": 0.678,
+     "factor": 2.02,
+     "nodos_lejos": 36204
+    },
+    "motor_entrada": {
+     "vm_lejos_p995": 47.54,
+     "vm_lejos_p999": 59.11,
+     "vm_lejos_max": 91.01,
+     "vm_p999": 62.83,
+     "vm_max": 92.73,
+     "flecha_max_mm": 0.735,
+     "desplaz_union_salida_mm": 0.434,
+     "factor": 2.9,
+     "nodos_lejos": 36204
+    },
+    "apoyo_2.5g": {
+     "vm_lejos_p995": 68.62,
+     "vm_lejos_p999": 71.72,
+     "vm_lejos_max": 73.95,
+     "vm_p999": 125.26,
+     "vm_max": 215.02,
+     "flecha_max_mm": 0.883,
+     "desplaz_union_salida_mm": 0.683,
+     "factor": 2.01,
+     "nodos_lejos": 36204
+    }
+   },
+   "figura": "renders/fem_p1_6061_femur.png"
+  },
+  "tibia": {
+   "info": {
+    "malla": {
+     "remallada": false
+    },
+    "nodos_entrada": 6821,
+    "nodos_salida": [
+     9639,
+     9566
+    ],
+    "nodos_pivote": 55521,
+    "tetraedros": 381474,
+    "dofs": 314781,
+    "segundos": 156.7
+   },
+   "casos": {
+    "motor_salida": {
+     "vm_lejos_p995": 127.63,
+     "vm_lejos_p999": 185.91,
+     "vm_lejos_max": 221.0,
+     "vm_p999": 40.17,
+     "vm_max": 221.0,
+     "flecha_max_mm": 0.613,
+     "desplaz_union_salida_mm": 0.308,
+     "factor": 1.08,
+     "nodos_lejos": 652
+    },
+    "motor_entrada": {
+     "vm_lejos_p995": 313.6,
+     "vm_lejos_p999": 456.78,
+     "vm_lejos_max": 542.9,
+     "vm_p999": 64.71,
+     "vm_max": 542.9,
+     "flecha_max_mm": 1.008,
+     "desplaz_union_salida_mm": 0.436,
+     "factor": 0.44,
+     "nodos_lejos": 652
+    },
+    "apoyo_2.5g": {
+     "vm_lejos_p995": 128.23,
+     "vm_lejos_p999": 146.88,
+     "vm_lejos_max": 162.39,
+     "vm_p999": 92.11,
+     "vm_max": 162.39,
+     "flecha_max_mm": 1.043,
+     "desplaz_union_salida_mm": 1.002,
+     "factor": 1.08,
+     "nodos_lejos": 652
+    }
+   },
+   "figura": "renders/fem_p1_6061_tibia.png"
+  },
+  "cabeceo_a_balanceo": {
+   "info": {
+    "malla": {
+     "remallada": "piel gmsh h=3.0 mm",
+     "volumen_stl_cm3": 254.52,
+     "volumen_malla_cm3": 255.06
+    },
+    "nodos_entrada": 6407,
+    "nodos_salida": [
+     7746
+    ],
+    "nodos_pivote": null,
+    "tetraedros": 108038,
+    "dofs": 84411,
+    "segundos": 915.3
+   },
+   "casos": {
+    "motor_salida": {
+     "vm_lejos_p995": 87.31,
+     "vm_lejos_p999": 92.61,
+     "vm_lejos_max": 429.48,
+     "vm_p999": 162.94,
+     "vm_max": 429.48,
+     "flecha_max_mm": 0.842,
+     "desplaz_union_salida_mm": 0.495,
+     "factor": 1.58,
+     "nodos_lejos": 3833
+    },
+    "motor_entrada": {
+     "vm_lejos_p995": 57.87,
+     "vm_lejos_p999": 78.92,
+     "vm_lejos_max": 3199.29,
+     "vm_p999": 716.76,
+     "vm_max": 3199.29,
+     "flecha_max_mm": 9.061,
+     "desplaz_union_salida_mm": 3.625,
+     "factor": 2.38,
+     "nodos_lejos": 3833
+    },
+    "apoyo_2.5g": {
+     "vm_lejos_p995": 44.46,
+     "vm_lejos_p999": 47.21,
+     "vm_lejos_max": 533.31,
+     "vm_p999": 198.78,
+     "vm_max": 533.31,
+     "flecha_max_mm": 1.8,
+     "desplaz_union_salida_mm": 0.752,
+     "factor": 3.1,
+     "nodos_lejos": 3833
+    }
+   },
+   "figura": "renders/fem_p1_6061_cabeceo_a_balanceo.png"
+  }
+ }
+}

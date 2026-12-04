@@ -1,0 +1,58 @@
+{
+ "pesos": "kaggle_t4_80ep.pt",
+ "imagenes": 750,
+ "enviadas": 158,
+ "frac_enviadas": 0.2107,
+ "errores_total": 2609,
+ "errores_en_enviadas": 534,
+ "frac_errores_cazados": 0.2047,
+ "imagenes_con_error": 667,
+ "imagenes_con_error_enviadas": 138,
+ "errores_por_imagen_enviada": 3.38,
+ "errores_por_imagen_no_enviada": 3.505,
+ "motivos": {
+  "no apta": 85,
+  "dudosa": 64,
+  "conflicto": 24
+ },
+ "no_vistas": {
+  "total": 1482,
+  "en_enviadas": 298,
+  "frac_cazados": 0.2011
+ },
+ "falsas": {
+  "total": 887,
+  "en_enviadas": 166,
+  "frac_cazados": 0.1871
+ },
+ "confundidas": {
+  "total": 240,
+  "en_enviadas": 70,
+  "frac_cazados": 0.2917
+ },
+ "por_motivo": {
+  "no apta": {
+   "imagenes": 85,
+   "no_vistas": 1.706,
+   "falsas": 1.118,
+   "confundidas": 0.294
+  },
+  "dudosa": {
+   "imagenes": 64,
+   "no_vistas": 2.109,
+   "falsas": 1.0,
+   "confundidas": 0.312
+  },
+  "conflicto": {
+   "imagenes": 24,
+   "no_vistas": 1.625,
+   "falsas": 0.958,
+   "confundidas": 1.375
+  }
+ },
+ "media_por_imagen": {
+  "no_vistas": 1.976,
+  "falsas": 1.183,
+  "confundidas": 0.32
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "pelvis": {
+  "volumen_cm3": 841.65,
+  "caras": 2710,
+  "valido": true,
+  "pieza": "pelvis",
+  "conchas": 1,
+  "volumen_stl_cm3": 841.65,
+  "dif_volumen": 0.0,
+  "masa_kg_6061": 2.272
+ },
+ "cabeceo_a_balanceo": {
+  "volumen_cm3": 254.35,
+  "caras": 2925,
+  "valido": true,
+  "pieza": "cabeceo_a_balanceo",
+  "conchas": 1,
+  "volumen_stl_cm3": 254.52,
+  "dif_volumen": -0.00067,
+  "masa_kg_6061": 0.687
+ },
+ "balanceo_a_guinada": {
+  "volumen_cm3": 272.9,
+  "caras": 2152,
+  "valido": true,
+  "pieza": "balanceo_a_guinada",
+  "conchas": 1,
+  "volumen_stl_cm3": 272.9,
+  "dif_volumen": 0.0,
+  "masa_kg_6061": 0.737
+ },
+ "femur": {
+  "volumen_cm3": 265.04,
+  "caras": 2467,
+  "valido": true,
+  "pieza": "femur",
+  "conchas": 1,
+  "volumen_stl_cm3": 265.04,
+  "dif_volumen": 0.0,
+  "masa_kg_6061": 0.716
+ },
+ "tibia": {
+  "volumen_cm3": 397.11,
+  "caras": 2457,
+  "valido": true,
+  "pieza": "tibia",
+  "conchas": 1,
+  "volumen_stl_cm3": 397.11,
+  "dif_volumen": 0.0,
+  "masa_kg_6061": 1.072
+ }
+}

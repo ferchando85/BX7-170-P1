@@ -1,0 +1,107 @@
+{
+ "cuadros": 3596,
+ "aptos": 3596,
+ "percentiles": {
+  "nitidez": {
+   "p0": 93.9763,
+   "p1": 190.6365,
+   "p50": 565.2853,
+   "p99": 1083.1678,
+   "p100": 1280.5776
+  },
+  "brillo": {
+   "p0": 69.5608,
+   "p1": 85.785,
+   "p50": 119.8756,
+   "p99": 158.561,
+   "p100": 177.0018
+  },
+  "oscuros": {
+   "p0": 0.0,
+   "p1": 0.0,
+   "p50": 0.0055,
+   "p99": 0.0541,
+   "p100": 0.0807
+  },
+  "quemados": {
+   "p0": 0.0,
+   "p1": 0.0,
+   "p50": 0.0017,
+   "p99": 0.0235,
+   "p100": 0.1062
+  }
+ },
+ "degradaciones": {
+  "desenfoque_s1": {
+   "n": 120,
+   "rechazados": 0,
+   "motivos": {
+    "None": 120
+   }
+  },
+  "desenfoque_s2": {
+   "n": 120,
+   "rechazados": 94,
+   "motivos": {
+    "None": 26,
+    "movida": 94
+   }
+  },
+  "desenfoque_s4": {
+   "n": 120,
+   "rechazados": 120,
+   "motivos": {
+    "movida": 120
+   }
+  },
+  "apagon_x0.08": {
+   "n": 120,
+   "rechazados": 120,
+   "motivos": {
+    "oscura": 120
+   }
+  },
+  "poca_luz_x0.3": {
+   "n": 120,
+   "rechazados": 79,
+   "motivos": {
+    "None": 41,
+    "oscura": 1,
+    "movida": 78
+   }
+  },
+  "sobreexpuesta_x4": {
+   "n": 120,
+   "rechazados": 120,
+   "motivos": {
+    "quemada": 120
+   }
+  }
+ },
+ "umbrales": {
+  "nitidez_min": 60.0,
+  "brillo": [
+   25.0,
+   230.0
+  ],
+  "frac_max": 0.5
+ },
+ "referencia": {
+  "nitidez": [
+   578.960884578116,
+   207.86667121491584
+  ],
+  "brillo": [
+   120.40519671379658,
+   16.450858438755244
+  ],
+  "oscuros": [
+   0.010244018962041157,
+   0.011974015537998197
+  ],
+  "quemados": [
+   0.003283143379796997,
+   0.006321974756357644
+  ]
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "right_hip_pitch_joint": {
+  "primo": [
+   -2.88,
+   2.53
+  ],
+  "hi": 2.53,
+  "hi_choque": null,
+  "lo": -2.8000000000000003,
+  "lo_choque": "right_hip_yaw_link_01 × torso_link_00"
+ },
+ "right_hip_roll_joint": {
+  "primo": [
+   -0.52,
+   2.97
+  ],
+  "hi": 2.805,
+  "hi_choque": "right_hip_yaw_link_00 × right_elbow_link_00",
+  "lo": -0.23,
+  "lo_choque": "right_knee_link_06 × left_knee_link_04"
+ },
+ "right_hip_yaw_joint": {
+  "primo": [
+   -2.76,
+   2.76
+  ],
+  "hi": 2.76,
+  "hi_choque": null,
+  "lo": -2.76,
+  "lo_choque": null
+ },
+ "right_knee_joint": {
+  "primo": [
+   -0.09,
+   2.88
+  ],
+  "hi": 2.23625,
+  "hi_choque": "right_knee_link_07 × right_hip_yaw_link_00",
+  "lo": -0.09,
+  "lo_choque": null
+ },
+ "right_ankle_pitch_joint": {
+  "primo": [
+   -0.52,
+   0.87
+  ],
+  "hi": 0.87,
+  "hi_choque": null,
+  "lo": -0.52,
+  "lo_choque": null
+ },
+ "right_ankle_roll_joint": {
+  "primo": [
+   -0.26,
+   0.26
+  ],
+  "hi": 0.26,
+  "hi_choque": null,
+  "lo": -0.26,
+  "lo_choque": null
+ },
+ "waist_roll_joint": {
+  "primo": [
+   -0.52,
+   0.52
+  ],
+  "hi": 0.52,
+  "hi_choque": null,
+  "lo": -0.52,
+  "lo_choque": null
+ },
+ "waist_yaw_joint": {
+  "primo": [
+   -2.62,
+   2.62
+  ],
+  "hi": 2.62,
+  "hi_choque": null,
+  "lo": -2.62,
+  "lo_choque": null
+ },
+ "neck_yaw_joint": {
+  "primo": [
+   -1.57,
+   1.57
+  ],
+  "hi": 1.57,
+  "hi_choque": null,
+  "lo": -1.57,
+  "lo_choque": null
+ },
+ "neck_pitch_joint": {
+  "primo": [
+   -0.7,
+   0.7
+  ],
+  "hi": 0.7,
+  "hi_choque": null,
+  "lo": -0.7,
+  "lo_choque": null
+ },
+ "right_shoulder_pitch_joint": {
+  "primo": [
+   -2.67,
+   3.09
+  ],
+  "hi": 3.09,
+  "hi_choque": null,
+  "lo": -2.67,
+  "lo_choque": null
+ },
+ "right_shoulder_roll_joint": {
+  "primo": [
+   -1.59,
+   2.25
+  ],
+  "hi": 2.25,
+  "hi_choque": null,
+  "lo": -0.19250000000000003,
+  "lo_choque": "right_shoulder_yaw_link_01 × torso_link_00"
+ },
+ "right_shoulder_yaw_joint": {
+  "primo": [
+   -2.62,
+   2.62
+  ],
+  "hi": 2.62,
+  "hi_choque": null,
+  "lo": -0.88625,
+  "lo_choque": "right_elbow_link_01 × torso_link_00"
+ },
+ "right_elbow_joint": {
+  "primo": [
+   -1.05,
+   2.09
+  ],
+  "hi": 2.09,
+  "hi_choque": null,
+  "lo": -0.84875,
+  "lo_choque": "right_elbow_link_01 × right_shoulder_yaw_link_00"
+ },
+ "right_wrist_roll_joint": {
+  "primo": [
+   -1.97,
+   1.97
+  ],
+  "hi": 1.97,
+  "hi_choque": null,
+  "lo": -1.97,
+  "lo_choque": null
+ },
+ "right_wrist_pitch_joint": {
+  "primo": [
+   -1.61,
+   1.61
+  ],
+  "hi": 1.61,
+  "hi_choque": null,
+  "lo": -1.61,
+  "lo_choque": null
+ },
+ "right_wrist_yaw_joint": {
+  "primo": [
+   -1.61,
+   1.61
+  ],
+  "hi": 1.0237500000000002,
+  "hi_choque": "right_wrist_yaw_link_00 × right_wrist_pitch_link_00",
+  "lo": -1.61,
+  "lo_choque": null
+ },
+ "left_hip_pitch_joint": {
+  "primo": [
+   -2.88,
+   2.53
+  ],
+  "hi": 2.53,
+  "hi_choque": null,
+  "lo": -2.8000000000000003,
+  "lo_choque": "right_hip_yaw_link_01 × torso_link_00",
+  "espejo_de": "right_hip_pitch_joint"
+ },
+ "left_hip_roll_joint": {
+  "primo": [
+   -0.52,
+   2.97
+  ],
+  "hi": 2.805,
+  "hi_choque": "right_hip_yaw_link_00 × right_elbow_link_00",
+  "lo": -0.23,
+  "lo_choque": "right_knee_link_06 × left_knee_link_04",
+  "espejo_de": "right_hip_roll_joint"
+ },
+ "left_hip_yaw_joint": {
+  "primo": [
+   -2.76,
+   2.76
+  ],
+  "hi": 2.76,
+  "hi_choque": null,
+  "lo": -2.76,
+  "lo_choque": null,
+  "espejo_de": "right_hip_yaw_joint"
+ },
+ "left_knee_joint": {
+  "primo": [
+   -0.09,
+   2.88
+  ],
+  "hi": 2.23625,
+  "hi_choque": "right_knee_link_07 × right_hip_yaw_link_00",
+  "lo": -0.09,
+  "lo_choque": null,
+  "espejo_de": "right_knee_joint"
+ },
+ "left_ankle_pitch_joint": {
+  "primo": [
+   -0.52,
+   0.87
+  ],
+  "hi": 0.87,
+  "hi_choque": null,
+  "lo": -0.52,
+  "lo_choque": null,
+  "espejo_de": "right_ankle_pitch_joint"
+ },
+ "left_ankle_roll_joint": {
+  "primo": [
+   -0.26,
+   0.26
+  ],
+  "hi": 0.26,
+  "hi_choque": null,
+  "lo": -0.26,
+  "lo_choque": null,
+  "espejo_de": "right_ankle_roll_joint"
+ },
+ "left_shoulder_pitch_joint": {
+  "primo": [
+   -2.67,
+   3.09
+  ],
+  "hi": 3.09,
+  "hi_choque": null,
+  "lo": -2.67,
+  "lo_choque": null,
+  "espejo_de": "right_shoulder_pitch_joint"
+ },
+ "left_shoulder_roll_joint": {
+  "primo": [
+   -1.59,
+   2.25
+  ],
+  "hi": 2.25,
+  "hi_choque": null,
+  "lo": -0.19250000000000003,
+  "lo_choque": "right_shoulder_yaw_link_01 × torso_link_00",
+  "espejo_de": "right_shoulder_roll_joint"
+ },
+ "left_shoulder_yaw_joint": {
+  "primo": [
+   -2.62,
+   2.62
+  ],
+  "hi": 2.62,
+  "hi_choque": null,
+  "lo": -0.88625,
+  "lo_choque": "right_elbow_link_01 × torso_link_00",
+  "espejo_de": "right_shoulder_yaw_joint"
+ },
+ "left_elbow_joint": {
+  "primo": [
+   -1.05,
+   2.09
+  ],
+  "hi": 2.09,
+  "hi_choque": null,
+  "lo": -0.84875,
+  "lo_choque": "right_elbow_link_01 × right_shoulder_yaw_link_00",
+  "espejo_de": "right_elbow_joint"
+ },
+ "left_wrist_roll_joint": {
+  "primo": [
+   -1.97,
+   1.97
+  ],
+  "hi": 1.97,
+  "hi_choque": null,
+  "lo": -1.97,
+  "lo_choque": null,
+  "espejo_de": "right_wrist_roll_joint"
+ },
+ "left_wrist_pitch_joint": {
+  "primo": [
+   -1.61,
+   1.61
+  ],
+  "hi": 1.61,
+  "hi_choque": null,
+  "lo": -1.61,
+  "lo_choque": null,
+  "espejo_de": "right_wrist_pitch_joint"
+ },
+ "left_wrist_yaw_joint": {
+  "primo": [
+   -1.61,
+   1.61
+  ],
+  "hi": 1.0237500000000002,
+  "hi_choque": "right_wrist_yaw_link_00 × right_wrist_pitch_link_00",
+  "lo": -1.61,
+  "lo_choque": null,
+  "espejo_de": "right_wrist_yaw_joint"
+ }
+}

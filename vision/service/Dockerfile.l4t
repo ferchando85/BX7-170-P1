@@ -1,0 +1,14 @@
+# Service du détecteur sur le Jetson Orin Nano Super (JetPack 6, L4T r36), avec TensorRT. À ESSAYER : pas encore de Jetson.
+# L'image de base est celle d'Ultralytics pour JetPack 6 (elle contient torch, TensorRT et onnxruntime-gpu pour le Jetson).
+#   docker build -f service/Dockerfile.l4t -t bx7-vision-piezas:l4t .
+#   docker run --rm --runtime nvidia -p 8022:8022 -e P22_PESOS=/modelo/best.engine -e P22_DISPOSITIVO=0 \
+#              -v $PWD/cache/modelos:/modelo bx7-vision-piezas:l4t
+# Le .engine est généré SUR le Jetson (TensorRT est propre à chaque GPU) :
+#   yolo export model=/modelo/best.pt format=engine half=True imgsz=1280
+FROM ultralytics/ultralytics:8.4.219-jetson-jetpack6
+WORKDIR /app
+RUN pip install --no-cache-dir fastapi==0.165.0 uvicorn==0.54.0 python-multipart==0.0.34
+COPY catalogo.json detector.py localizar_3d.py seguimiento.py ./
+COPY servicio/ servicio/
+EXPOSE 8022
+CMD ["uvicorn", "servicio.app:app", "--host", "0.0.0.0", "--port", "8022"]

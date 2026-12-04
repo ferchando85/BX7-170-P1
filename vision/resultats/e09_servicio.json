@@ -1,0 +1,37 @@
+{
+ "ejercicio": "E9",
+ "fecha": "2026-11-30 23:54",
+ "modelo": "cache/modelos/kaggle_t4_80ep.pt",
+ "hardware": {
+  "cpu": "x86_64",
+  "hilos": 4,
+  "gpu": null
+ },
+ "cuadros": 30,
+ "imagen": "1280×800 jpg + profundidad png 16 bits",
+ "detectar": {
+  "total": {
+   "mediana_ms": 116.7,
+   "p90_ms": 148.3
+  },
+  "detector": {
+   "mediana_ms": 100.6,
+   "p90_ms": 132.4
+  }
+ },
+ "buscar": {
+  "total": {
+   "mediana_ms": 139.4,
+   "p90_ms": 157.5
+  },
+  "detector": {
+   "mediana_ms": 100.1,
+   "p90_ms": 113.3
+  }
+ },
+ "vista": {
+  "mediana_ms": 30.8,
+  "p90_ms": 31.7
+ },
+ "nota": "CPU, sin TensorRT: no es H6 (Jetson). El resto del camino (total − detector) es lo que se suma al detector en cualquier máquina."
+}

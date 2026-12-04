@@ -1,0 +1,24 @@
+{
+ "hito": "H5",
+ "fecha": "2026-11-26 16:10",
+ "detector": "cache/modelos/cpu_640_teselas.pt",
+ "casos": 10,
+ "ok": 9,
+ "caidas": 0,
+ "choques": 0,
+ "umbral": "\u2265 9/10",
+ "cumple": true,
+ "dist_final_m": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "segundos": 1054.7
+}

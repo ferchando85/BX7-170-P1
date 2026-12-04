@@ -1,0 +1,10 @@
+{
+ "servicio": "cpu_640_teselas.pt",
+ "candidato": "kaggle_t4_80ep.pt",
+ "imagenes": 100,
+ "coinciden": 320,
+ "clase_distinta": 28,
+ "solo_servicio": 142,
+ "solo_candidato": 129,
+ "frac_acuerdo": 0.517
+}

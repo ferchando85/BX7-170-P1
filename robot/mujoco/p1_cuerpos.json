@@ -1,0 +1,570 @@
+{
+ "masa_total_kg": 52.371,
+ "n_gdl": 30,
+ "excluidos_en_reposo": [
+  [
+   "left_ankle_roll_link",
+   "left_knee_link"
+  ],
+  [
+   "right_ankle_roll_link",
+   "right_knee_link"
+  ]
+ ],
+ "cuerpos": {
+  "pelvis": {
+   "masa_kg": 7.9221,
+   "com_m": [
+    0.0052,
+    0.0,
+    -0.135
+   ],
+   "inercia_principal_kgm2": [
+    0.02663,
+    0.04577,
+    0.04779
+   ],
+   "contenido": [
+    "pelvis (impresa, 1.052 kg)",
+    "motor (motor C, 2.695 kg)",
+    "motor (izq) (motor C, 2.695 kg)",
+    "cableado de extremidades, tornillería y rótulas (Mk2) (extra, 0.730 kg)",
+    "encoders y conectores (0.025 por motor, modelo del barrido) (extra, 0.750 kg)"
+   ]
+  },
+  "right_hip_pitch_link": {
+   "masa_kg": 2.9632,
+   "com_m": [
+    0.0078,
+    -0.1718,
+    -0.2095
+   ],
+   "inercia_principal_kgm2": [
+    0.00579,
+    0.00734,
+    0.01107
+   ],
+   "contenido": [
+    "cabeceo→balanceo (impresa, 0.268 kg)",
+    "motor (motor C, 2.695 kg)"
+   ]
+  },
+  "right_hip_roll_link": {
+   "masa_kg": 1.0504,
+   "com_m": [
+    0.0101,
+    -0.1763,
+    -0.3265
+   ],
+   "inercia_principal_kgm2": [
+    0.00119,
+    0.00224,
+    0.00227
+   ],
+   "contenido": [
+    "balanceo→guiñada (impresa, 0.270 kg)",
+    "motor (motor B, 0.780 kg)"
+   ]
+  },
+  "right_hip_yaw_link": {
+   "masa_kg": 3.0018,
+   "com_m": [
+    0.0,
+    -0.1571,
+    -0.5877
+   ],
+   "inercia_principal_kgm2": [
+    0.00586,
+    0.01032,
+    0.01415
+   ],
+   "contenido": [
+    "fémur (impresa, 0.307 kg)",
+    "motor (motor C, 2.695 kg)"
+   ]
+  },
+  "right_knee_link": {
+   "masa_kg": 2.4133,
+   "com_m": [
+    0.0042,
+    -0.1778,
+    -0.8162
+   ],
+   "inercia_principal_kgm2": [
+    0.00333,
+    0.02075,
+    0.02124
+   ],
+   "contenido": [
+    "tibia (impresa, 0.496 kg)",
+    "manivela sup (impresa, 0.081 kg)",
+    "manivela inf (impresa, 0.081 kg)",
+    "pasador (compra, 0.014 kg)",
+    "pasador (compra, 0.014 kg)",
+    "biela (compra, 0.110 kg)",
+    "biela (compra, 0.055 kg)",
+    "motor (motor B, 0.780 kg)",
+    "motor (motor B, 0.780 kg)"
+   ]
+  },
+  "right_ankle_roll_link": {
+   "masa_kg": 0.6012,
+   "com_m": [
+    0.0384,
+    -0.1757,
+    -1.0568
+   ],
+   "inercia_principal_kgm2": [
+    0.00087,
+    0.00232,
+    0.00288
+   ],
+   "contenido": [
+    "pie (impresa, 0.572 kg)",
+    "pasador (compra, 0.014 kg)",
+    "pasador (compra, 0.014 kg)"
+   ]
+  },
+  "right_ankle_pitch_link": {
+   "masa_kg": 0.1551,
+   "com_m": [
+    0.0027,
+    -0.1779,
+    -1.0124
+   ],
+   "inercia_principal_kgm2": [
+    4e-05,
+    4e-05,
+    6e-05
+   ],
+   "contenido": [
+    "cardán (impresa, 0.020 kg)",
+    "pasador (compra, 0.068 kg)",
+    "pasador (compra, 0.068 kg)"
+   ]
+  },
+  "left_hip_pitch_link": {
+   "masa_kg": 2.9632,
+   "com_m": [
+    0.0078,
+    0.1718,
+    -0.2095
+   ],
+   "inercia_principal_kgm2": [
+    0.00579,
+    0.00734,
+    0.01107
+   ],
+   "contenido": [
+    "cabeceo→balanceo (izq) (impresa, 0.268 kg)",
+    "motor (izq) (motor C, 2.695 kg)"
+   ]
+  },
+  "left_hip_roll_link": {
+   "masa_kg": 1.0504,
+   "com_m": [
+    0.0101,
+    0.1763,
+    -0.3265
+   ],
+   "inercia_principal_kgm2": [
+    0.00119,
+    0.00224,
+    0.00227
+   ],
+   "contenido": [
+    "balanceo→guiñada (izq) (impresa, 0.270 kg)",
+    "motor (izq) (motor B, 0.780 kg)"
+   ]
+  },
+  "left_hip_yaw_link": {
+   "masa_kg": 3.0018,
+   "com_m": [
+    0.0,
+    0.1571,
+    -0.5877
+   ],
+   "inercia_principal_kgm2": [
+    0.00586,
+    0.01032,
+    0.01415
+   ],
+   "contenido": [
+    "fémur (izq) (impresa, 0.307 kg)",
+    "motor (izq) (motor C, 2.695 kg)"
+   ]
+  },
+  "left_knee_link": {
+   "masa_kg": 2.4133,
+   "com_m": [
+    0.0042,
+    0.1778,
+    -0.8162
+   ],
+   "inercia_principal_kgm2": [
+    0.00333,
+    0.02075,
+    0.02124
+   ],
+   "contenido": [
+    "tibia (izq) (impresa, 0.496 kg)",
+    "manivela sup (izq) (impresa, 0.081 kg)",
+    "manivela inf (izq) (impresa, 0.081 kg)",
+    "pasador (izq) (compra, 0.014 kg)",
+    "pasador (izq) (compra, 0.014 kg)",
+    "biela (izq) (compra, 0.110 kg)",
+    "biela (izq) (compra, 0.055 kg)",
+    "motor (izq) (motor B, 0.780 kg)",
+    "motor (izq) (motor B, 0.780 kg)"
+   ]
+  },
+  "left_ankle_roll_link": {
+   "masa_kg": 0.6012,
+   "com_m": [
+    0.0384,
+    0.1757,
+    -1.0568
+   ],
+   "inercia_principal_kgm2": [
+    0.00087,
+    0.00232,
+    0.00288
+   ],
+   "contenido": [
+    "pie (izq) (impresa, 0.572 kg)",
+    "pasador (izq) (compra, 0.014 kg)",
+    "pasador (izq) (compra, 0.014 kg)"
+   ]
+  },
+  "left_ankle_pitch_link": {
+   "masa_kg": 0.1551,
+   "com_m": [
+    0.0027,
+    0.1779,
+    -1.0124
+   ],
+   "inercia_principal_kgm2": [
+    4e-05,
+    4e-05,
+    6e-05
+   ],
+   "contenido": [
+    "cardán (izq) (impresa, 0.020 kg)",
+    "pasador (izq) (compra, 0.068 kg)",
+    "pasador (izq) (compra, 0.068 kg)"
+   ]
+  },
+  "waist_roll_link": {
+   "masa_kg": 1.8888,
+   "com_m": [
+    -0.0025,
+    -0.0,
+    0.0569
+   ],
+   "inercia_principal_kgm2": [
+    0.00222,
+    0.00752,
+    0.0076
+   ],
+   "contenido": [
+    "brida de cintura (impresa, 0.328 kg)",
+    "motor cintura_balanceo (motor B, 0.780 kg)",
+    "motor cintura_guinada (motor B, 0.780 kg)"
+   ]
+  },
+  "torso_link": {
+   "masa_kg": 13.11,
+   "com_m": [
+    -0.0,
+    0.0,
+    0.298
+   ],
+   "inercia_principal_kgm2": [
+    0.04214,
+    0.10853,
+    0.14514
+   ],
+   "contenido": [
+    "caja torácica (impresa, 1.439 kg)",
+    "motor hombro_cabeceo_der (motor B, 0.780 kg)",
+    "motor hombro_cabeceo_izq (motor B, 0.780 kg)",
+    "motor cuello_guinada (motor A, 0.460 kg)",
+    "electronica (cómputo, sensores, protección, DC-DC, refrigeración) (extra, 4.130 kg)",
+    "batería 13S5P P45B (Mk2) (extra, 5.520 kg)"
+   ]
+  },
+  "neck_yaw_link": {
+   "masa_kg": 0.514,
+   "com_m": [
+    0.0,
+    0.0072,
+    0.5578
+   ],
+   "inercia_principal_kgm2": [
+    0.00025,
+    0.0003,
+    0.00033
+   ],
+   "contenido": [
+    "cuello (impresa, 0.054 kg)",
+    "motor cuello_cabeceo (motor A, 0.460 kg)"
+   ]
+  },
+  "head_link": {
+   "masa_kg": 0.0894,
+   "com_m": [
+    0.0015,
+    -0.0088,
+    0.6367
+   ],
+   "inercia_principal_kgm2": [
+    4e-05,
+    0.00015,
+    0.00018
+   ],
+   "contenido": [
+    "cabeza (impresa, 0.032 kg)",
+    "cámara (D435i de Primo, PENDIENTE) (compra, 0.000 kg)",
+    "cámara (D435i de Primo, PENDIENTE) (compra, 0.057 kg)"
+   ]
+  },
+  "right_shoulder_pitch_link": {
+   "masa_kg": 0.8623,
+   "com_m": [
+    -0.0043,
+    -0.2146,
+    0.4518
+   ],
+   "inercia_principal_kgm2": [
+    0.00069,
+    0.00078,
+    0.00095
+   ],
+   "contenido": [
+    "brazo hombro_cab_bal (impresa, 0.082 kg)",
+    "motor brazo (motor B, 0.780 kg)"
+   ]
+  },
+  "right_shoulder_roll_link": {
+   "masa_kg": 0.5955,
+   "com_m": [
+    0.0083,
+    -0.2167,
+    0.3487
+   ],
+   "inercia_principal_kgm2": [
+    0.00031,
+    0.00099,
+    0.00105
+   ],
+   "contenido": [
+    "brazo hombro_bal_gui (impresa, 0.135 kg)",
+    "motor brazo (motor A, 0.460 kg)"
+   ]
+  },
+  "right_shoulder_yaw_link": {
+   "masa_kg": 0.8858,
+   "com_m": [
+    0.0,
+    -0.2213,
+    0.2028
+   ],
+   "inercia_principal_kgm2": [
+    0.00071,
+    0.001,
+    0.00119
+   ],
+   "contenido": [
+    "brazo codo (impresa, 0.105 kg)",
+    "motor brazo (motor B, 0.780 kg)"
+   ]
+  },
+  "right_elbow_link": {
+   "masa_kg": 0.5952,
+   "com_m": [
+    0.0957,
+    -0.2435,
+    0.1981
+   ],
+   "inercia_principal_kgm2": [
+    0.00028,
+    0.00095,
+    0.00098
+   ],
+   "contenido": [
+    "brazo antebrazo (impresa, 0.135 kg)",
+    "motor brazo (motor A, 0.460 kg)"
+   ]
+  },
+  "right_wrist_roll_link": {
+   "masa_kg": 0.5179,
+   "com_m": [
+    0.1991,
+    -0.2351,
+    0.1981
+   ],
+   "inercia_principal_kgm2": [
+    0.00026,
+    0.00033,
+    0.00037
+   ],
+   "contenido": [
+    "brazo muneca_rot_cab (impresa, 0.058 kg)",
+    "motor brazo (motor A, 0.460 kg)"
+   ]
+  },
+  "right_wrist_pitch_link": {
+   "masa_kg": 0.5338,
+   "com_m": [
+    0.278,
+    -0.2412,
+    0.1959
+   ],
+   "inercia_principal_kgm2": [
+    0.00028,
+    0.00045,
+    0.0005
+   ],
+   "contenido": [
+    "brazo muneca_cab_gui (impresa, 0.074 kg)",
+    "motor brazo (motor A, 0.460 kg)"
+   ]
+  },
+  "right_wrist_yaw_link": {
+   "masa_kg": 0.2479,
+   "com_m": [
+    0.3244,
+    -0.2372,
+    0.2116
+   ],
+   "inercia_principal_kgm2": [
+    1e-05,
+    5e-05,
+    5e-05
+   ],
+   "contenido": [
+    "brazo muneca (impresa, 0.043 kg)",
+    "pinzas ST-3215 ×2 (Mk2 s10) (extra, 0.205 kg)"
+   ]
+  },
+  "left_shoulder_pitch_link": {
+   "masa_kg": 0.8621,
+   "com_m": [
+    -0.0043,
+    0.2146,
+    0.4518
+   ],
+   "inercia_principal_kgm2": [
+    0.00069,
+    0.00078,
+    0.00095
+   ],
+   "contenido": [
+    "brazo hombro_cab_bal (izq) (impresa, 0.082 kg)",
+    "motor brazo (izq) (motor B, 0.780 kg)"
+   ]
+  },
+  "left_shoulder_roll_link": {
+   "masa_kg": 0.5955,
+   "com_m": [
+    0.0083,
+    0.2167,
+    0.3487
+   ],
+   "inercia_principal_kgm2": [
+    0.00031,
+    0.00099,
+    0.00105
+   ],
+   "contenido": [
+    "brazo hombro_bal_gui (izq) (impresa, 0.135 kg)",
+    "motor brazo (izq) (motor A, 0.460 kg)"
+   ]
+  },
+  "left_shoulder_yaw_link": {
+   "masa_kg": 0.8858,
+   "com_m": [
+    0.0,
+    0.2213,
+    0.2028
+   ],
+   "inercia_principal_kgm2": [
+    0.00071,
+    0.001,
+    0.00119
+   ],
+   "contenido": [
+    "brazo codo (izq) (impresa, 0.105 kg)",
+    "motor brazo (izq) (motor B, 0.780 kg)"
+   ]
+  },
+  "left_elbow_link": {
+   "masa_kg": 0.5952,
+   "com_m": [
+    0.0957,
+    0.2435,
+    0.1981
+   ],
+   "inercia_principal_kgm2": [
+    0.00028,
+    0.00095,
+    0.00098
+   ],
+   "contenido": [
+    "brazo antebrazo (izq) (impresa, 0.135 kg)",
+    "motor brazo (izq) (motor A, 0.460 kg)"
+   ]
+  },
+  "left_wrist_roll_link": {
+   "masa_kg": 0.5179,
+   "com_m": [
+    0.1991,
+    0.2351,
+    0.1981
+   ],
+   "inercia_principal_kgm2": [
+    0.00026,
+    0.00033,
+    0.00037
+   ],
+   "contenido": [
+    "brazo muneca_rot_cab (izq) (impresa, 0.058 kg)",
+    "motor brazo (izq) (motor A, 0.460 kg)"
+   ]
+  },
+  "left_wrist_pitch_link": {
+   "masa_kg": 0.5338,
+   "com_m": [
+    0.278,
+    0.2412,
+    0.1959
+   ],
+   "inercia_principal_kgm2": [
+    0.00028,
+    0.00045,
+    0.0005
+   ],
+   "contenido": [
+    "brazo muneca_cab_gui (izq) (impresa, 0.074 kg)",
+    "motor brazo (izq) (motor A, 0.460 kg)"
+   ]
+  },
+  "left_wrist_yaw_link": {
+   "masa_kg": 0.2479,
+   "com_m": [
+    0.3244,
+    0.2372,
+    0.2116
+   ],
+   "inercia_principal_kgm2": [
+    1e-05,
+    5e-05,
+    5e-05
+   ],
+   "contenido": [
+    "brazo muneca (izq) (impresa, 0.043 kg)",
+    "pinzas ST-3215 ×2 (Mk2 s10) (extra, 0.205 kg)"
+   ]
+  }
+ }
+}

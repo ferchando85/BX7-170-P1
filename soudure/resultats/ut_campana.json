@@ -1,0 +1,819 @@
+{
+ "fecha": "2026-12-03 22:35",
+ "semillas": [
+  1000,
+  1199
+ ],
+ "segundos": 887,
+ "modelo": {
+  "f_mhz": 5.0,
+  "angulos": [
+   40.0,
+   70.0
+  ],
+  "ruido_grano_db": -26.0,
+  "registro_db": -12.0,
+  "regla": "BX7-UT-1 (provisional)",
+  "criterio_verdad": "BX7-S1 (provisional)"
+ },
+ "resumen": {
+  "ideal": {
+   "probetas": 200,
+   "malas": 119,
+   "buenas": 81,
+   "malas_rechazadas": 89,
+   "malas_aceptadas": 30,
+   "malas_no_concluyente": 0,
+   "buenas_aceptadas": 79,
+   "buenas_rechazadas": 2,
+   "buenas_no_concluyente": 0,
+   "cobertura_min": 0.9995,
+   "indicaciones_rechazables_sin_defecto": 0,
+   "por_defecto_mm": {
+    "escoria": {
+     "1-2": {
+      "n": 30,
+      "registrados": 25,
+      "rechazados": 14,
+      "rechazables": 12
+     },
+     "<1": {
+      "n": 45,
+      "registrados": 7,
+      "rechazados": 3,
+      "rechazables": 7
+     },
+     "2-3": {
+      "n": 11,
+      "registrados": 9,
+      "rechazados": 8,
+      "rechazables": 6
+     }
+    },
+    "poro": {
+     "<1": {
+      "n": 47,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 0
+     },
+     "1-2": {
+      "n": 21,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 0
+     },
+     "≥3": {
+      "n": 15,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 15
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 2
+     }
+    },
+    "falta_fusion": {
+     "≥3": {
+      "n": 9,
+      "registrados": 9,
+      "rechazados": 9,
+      "rechazables": 9
+     },
+     "<1": {
+      "n": 19,
+      "registrados": 16,
+      "rechazados": 16,
+      "rechazables": 19
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 9,
+      "rechazados": 9,
+      "rechazables": 9
+     },
+     "1-2": {
+      "n": 18,
+      "registrados": 17,
+      "rechazados": 17,
+      "rechazables": 18
+     }
+    },
+    "grieta": {
+     "<1": {
+      "n": 14,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 14
+     },
+     "≥3": {
+      "n": 10,
+      "registrados": 4,
+      "rechazados": 0,
+      "rechazables": 10
+     },
+     "1-2": {
+      "n": 16,
+      "registrados": 2,
+      "rechazados": 1,
+      "rechazables": 16
+     },
+     "2-3": {
+      "n": 7,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 7
+     }
+    },
+    "falta_penetracion": {
+     "<1": {
+      "n": 16,
+      "registrados": 3,
+      "rechazados": 2,
+      "rechazables": 16
+     },
+     "1-2": {
+      "n": 26,
+      "registrados": 22,
+      "rechazados": 20,
+      "rechazables": 26
+     },
+     "2-3": {
+      "n": 15,
+      "registrados": 15,
+      "rechazados": 15,
+      "rechazables": 15
+     }
+    }
+   }
+  },
+  "lateral_1": {
+   "probetas": 200,
+   "malas": 119,
+   "buenas": 81,
+   "malas_rechazadas": 83,
+   "malas_aceptadas": 36,
+   "malas_no_concluyente": 0,
+   "buenas_aceptadas": 75,
+   "buenas_rechazadas": 6,
+   "buenas_no_concluyente": 0,
+   "cobertura_min": 0.9995,
+   "indicaciones_rechazables_sin_defecto": 19,
+   "por_defecto_mm": {
+    "escoria": {
+     "1-2": {
+      "n": 30,
+      "registrados": 24,
+      "rechazados": 14,
+      "rechazables": 12
+     },
+     "<1": {
+      "n": 45,
+      "registrados": 12,
+      "rechazados": 4,
+      "rechazables": 7
+     },
+     "2-3": {
+      "n": 11,
+      "registrados": 10,
+      "rechazados": 8,
+      "rechazables": 6
+     }
+    },
+    "poro": {
+     "<1": {
+      "n": 47,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 0
+     },
+     "1-2": {
+      "n": 21,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 0
+     },
+     "≥3": {
+      "n": 15,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 15
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 2
+     }
+    },
+    "falta_fusion": {
+     "≥3": {
+      "n": 9,
+      "registrados": 9,
+      "rechazados": 9,
+      "rechazables": 9
+     },
+     "<1": {
+      "n": 19,
+      "registrados": 17,
+      "rechazados": 17,
+      "rechazables": 19
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 9,
+      "rechazados": 9,
+      "rechazables": 9
+     },
+     "1-2": {
+      "n": 18,
+      "registrados": 16,
+      "rechazados": 16,
+      "rechazables": 18
+     }
+    },
+    "grieta": {
+     "<1": {
+      "n": 14,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 14
+     },
+     "≥3": {
+      "n": 10,
+      "registrados": 4,
+      "rechazados": 0,
+      "rechazables": 10
+     },
+     "1-2": {
+      "n": 16,
+      "registrados": 2,
+      "rechazados": 1,
+      "rechazables": 16
+     },
+     "2-3": {
+      "n": 7,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 7
+     }
+    },
+    "falta_penetracion": {
+     "<1": {
+      "n": 16,
+      "registrados": 2,
+      "rechazados": 2,
+      "rechazables": 16
+     },
+     "1-2": {
+      "n": 26,
+      "registrados": 20,
+      "rechazados": 16,
+      "rechazables": 26
+     },
+     "2-3": {
+      "n": 15,
+      "registrados": 14,
+      "rechazados": 14,
+      "rechazables": 15
+     }
+    }
+   }
+  },
+  "lateral_2": {
+   "probetas": 200,
+   "malas": 119,
+   "buenas": 81,
+   "malas_rechazadas": 95,
+   "malas_aceptadas": 24,
+   "malas_no_concluyente": 0,
+   "buenas_aceptadas": 18,
+   "buenas_rechazadas": 63,
+   "buenas_no_concluyente": 0,
+   "cobertura_min": 0.9995,
+   "indicaciones_rechazables_sin_defecto": 340,
+   "por_defecto_mm": {
+    "escoria": {
+     "1-2": {
+      "n": 30,
+      "registrados": 26,
+      "rechazados": 17,
+      "rechazables": 12
+     },
+     "<1": {
+      "n": 45,
+      "registrados": 17,
+      "rechazados": 12,
+      "rechazables": 7
+     },
+     "2-3": {
+      "n": 11,
+      "registrados": 9,
+      "rechazados": 7,
+      "rechazables": 6
+     }
+    },
+    "poro": {
+     "<1": {
+      "n": 47,
+      "registrados": 11,
+      "rechazados": 11,
+      "rechazables": 0
+     },
+     "1-2": {
+      "n": 21,
+      "registrados": 8,
+      "rechazados": 7,
+      "rechazables": 0
+     },
+     "≥3": {
+      "n": 15,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 15
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 4,
+      "rechazados": 4,
+      "rechazables": 2
+     }
+    },
+    "falta_fusion": {
+     "≥3": {
+      "n": 9,
+      "registrados": 9,
+      "rechazados": 9,
+      "rechazables": 9
+     },
+     "<1": {
+      "n": 19,
+      "registrados": 13,
+      "rechazados": 10,
+      "rechazables": 19
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 9,
+      "rechazados": 9,
+      "rechazables": 9
+     },
+     "1-2": {
+      "n": 18,
+      "registrados": 16,
+      "rechazados": 16,
+      "rechazables": 18
+     }
+    },
+    "grieta": {
+     "<1": {
+      "n": 14,
+      "registrados": 4,
+      "rechazados": 4,
+      "rechazables": 14
+     },
+     "≥3": {
+      "n": 10,
+      "registrados": 4,
+      "rechazados": 1,
+      "rechazables": 10
+     },
+     "1-2": {
+      "n": 16,
+      "registrados": 2,
+      "rechazados": 2,
+      "rechazables": 16
+     },
+     "2-3": {
+      "n": 7,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 7
+     }
+    },
+    "falta_penetracion": {
+     "<1": {
+      "n": 16,
+      "registrados": 10,
+      "rechazados": 10,
+      "rechazables": 16
+     },
+     "1-2": {
+      "n": 26,
+      "registrados": 17,
+      "rechazados": 17,
+      "rechazables": 26
+     },
+     "2-3": {
+      "n": 15,
+      "registrados": 11,
+      "rechazados": 11,
+      "rechazables": 15
+     }
+    }
+   }
+  },
+  "lateral_4": {
+   "probetas": 200,
+   "malas": 119,
+   "buenas": 81,
+   "malas_rechazadas": 97,
+   "malas_aceptadas": 22,
+   "malas_no_concluyente": 0,
+   "buenas_aceptadas": 20,
+   "buenas_rechazadas": 61,
+   "buenas_no_concluyente": 0,
+   "cobertura_min": 0.9995,
+   "indicaciones_rechazables_sin_defecto": 509,
+   "por_defecto_mm": {
+    "escoria": {
+     "1-2": {
+      "n": 30,
+      "registrados": 10,
+      "rechazados": 10,
+      "rechazables": 12
+     },
+     "<1": {
+      "n": 45,
+      "registrados": 14,
+      "rechazados": 14,
+      "rechazables": 7
+     },
+     "2-3": {
+      "n": 11,
+      "registrados": 4,
+      "rechazados": 4,
+      "rechazables": 6
+     }
+    },
+    "poro": {
+     "<1": {
+      "n": 47,
+      "registrados": 11,
+      "rechazados": 11,
+      "rechazables": 0
+     },
+     "1-2": {
+      "n": 21,
+      "registrados": 8,
+      "rechazados": 8,
+      "rechazables": 0
+     },
+     "≥3": {
+      "n": 15,
+      "registrados": 5,
+      "rechazados": 5,
+      "rechazables": 15
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 3,
+      "rechazados": 3,
+      "rechazables": 2
+     }
+    },
+    "falta_fusion": {
+     "≥3": {
+      "n": 9,
+      "registrados": 4,
+      "rechazados": 4,
+      "rechazables": 9
+     },
+     "<1": {
+      "n": 19,
+      "registrados": 4,
+      "rechazados": 4,
+      "rechazables": 19
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 5,
+      "rechazados": 4,
+      "rechazables": 9
+     },
+     "1-2": {
+      "n": 18,
+      "registrados": 6,
+      "rechazados": 6,
+      "rechazables": 18
+     }
+    },
+    "grieta": {
+     "<1": {
+      "n": 14,
+      "registrados": 2,
+      "rechazados": 2,
+      "rechazables": 14
+     },
+     "≥3": {
+      "n": 10,
+      "registrados": 2,
+      "rechazados": 2,
+      "rechazables": 10
+     },
+     "1-2": {
+      "n": 16,
+      "registrados": 3,
+      "rechazados": 3,
+      "rechazables": 16
+     },
+     "2-3": {
+      "n": 7,
+      "registrados": 2,
+      "rechazados": 2,
+      "rechazables": 7
+     }
+    },
+    "falta_penetracion": {
+     "<1": {
+      "n": 16,
+      "registrados": 9,
+      "rechazados": 9,
+      "rechazables": 16
+     },
+     "1-2": {
+      "n": 26,
+      "registrados": 17,
+      "rechazados": 17,
+      "rechazables": 26
+     },
+     "2-3": {
+      "n": 15,
+      "registrados": 7,
+      "rechazados": 7,
+      "rechazables": 15
+     }
+    }
+   }
+  },
+  "acople_irregular": {
+   "probetas": 200,
+   "malas": 119,
+   "buenas": 81,
+   "malas_rechazadas": 71,
+   "malas_aceptadas": 42,
+   "malas_no_concluyente": 6,
+   "buenas_aceptadas": 80,
+   "buenas_rechazadas": 0,
+   "buenas_no_concluyente": 1,
+   "cobertura_min": 0.9995,
+   "indicaciones_rechazables_sin_defecto": 0,
+   "por_defecto_mm": {
+    "escoria": {
+     "1-2": {
+      "n": 30,
+      "registrados": 17,
+      "rechazados": 7,
+      "rechazables": 12
+     },
+     "<1": {
+      "n": 45,
+      "registrados": 3,
+      "rechazados": 1,
+      "rechazables": 7
+     },
+     "2-3": {
+      "n": 11,
+      "registrados": 8,
+      "rechazados": 6,
+      "rechazables": 6
+     }
+    },
+    "poro": {
+     "<1": {
+      "n": 47,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 0
+     },
+     "1-2": {
+      "n": 21,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 0
+     },
+     "≥3": {
+      "n": 15,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 15
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 2
+     }
+    },
+    "falta_fusion": {
+     "≥3": {
+      "n": 9,
+      "registrados": 9,
+      "rechazados": 9,
+      "rechazables": 9
+     },
+     "<1": {
+      "n": 19,
+      "registrados": 15,
+      "rechazados": 12,
+      "rechazables": 19
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 9,
+      "rechazados": 9,
+      "rechazables": 9
+     },
+     "1-2": {
+      "n": 18,
+      "registrados": 17,
+      "rechazados": 17,
+      "rechazables": 18
+     }
+    },
+    "grieta": {
+     "<1": {
+      "n": 14,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 14
+     },
+     "≥3": {
+      "n": 10,
+      "registrados": 2,
+      "rechazados": 0,
+      "rechazables": 10
+     },
+     "1-2": {
+      "n": 16,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 16
+     },
+     "2-3": {
+      "n": 7,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 7
+     }
+    },
+    "falta_penetracion": {
+     "<1": {
+      "n": 16,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 16
+     },
+     "1-2": {
+      "n": 26,
+      "registrados": 15,
+      "rechazados": 14,
+      "rechazables": 26
+     },
+     "2-3": {
+      "n": 15,
+      "registrados": 14,
+      "rechazados": 14,
+      "rechazables": 15
+     }
+    }
+   }
+  },
+  "sin_acoplante": {
+   "probetas": 200,
+   "malas": 119,
+   "buenas": 81,
+   "malas_rechazadas": 0,
+   "malas_aceptadas": 0,
+   "malas_no_concluyente": 119,
+   "buenas_aceptadas": 0,
+   "buenas_rechazadas": 0,
+   "buenas_no_concluyente": 81,
+   "cobertura_min": 0.9995,
+   "indicaciones_rechazables_sin_defecto": 0,
+   "por_defecto_mm": {
+    "escoria": {
+     "1-2": {
+      "n": 30,
+      "registrados": 24,
+      "rechazados": 13,
+      "rechazables": 12
+     },
+     "<1": {
+      "n": 45,
+      "registrados": 6,
+      "rechazados": 2,
+      "rechazables": 7
+     },
+     "2-3": {
+      "n": 11,
+      "registrados": 9,
+      "rechazados": 8,
+      "rechazables": 6
+     }
+    },
+    "poro": {
+     "<1": {
+      "n": 47,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 0
+     },
+     "1-2": {
+      "n": 21,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 0
+     },
+     "≥3": {
+      "n": 15,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 15
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 1,
+      "rechazados": 0,
+      "rechazables": 2
+     }
+    },
+    "falta_fusion": {
+     "≥3": {
+      "n": 9,
+      "registrados": 8,
+      "rechazados": 8,
+      "rechazables": 9
+     },
+     "<1": {
+      "n": 19,
+      "registrados": 15,
+      "rechazados": 15,
+      "rechazables": 19
+     },
+     "2-3": {
+      "n": 9,
+      "registrados": 7,
+      "rechazados": 7,
+      "rechazables": 9
+     },
+     "1-2": {
+      "n": 18,
+      "registrados": 15,
+      "rechazados": 15,
+      "rechazables": 18
+     }
+    },
+    "grieta": {
+     "<1": {
+      "n": 14,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 14
+     },
+     "≥3": {
+      "n": 10,
+      "registrados": 3,
+      "rechazados": 0,
+      "rechazables": 10
+     },
+     "1-2": {
+      "n": 16,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 16
+     },
+     "2-3": {
+      "n": 7,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 7
+     }
+    },
+    "falta_penetracion": {
+     "<1": {
+      "n": 16,
+      "registrados": 4,
+      "rechazados": 4,
+      "rechazables": 16
+     },
+     "1-2": {
+      "n": 26,
+      "registrados": 18,
+      "rechazados": 18,
+      "rechazables": 26
+     },
+     "2-3": {
+      "n": 15,
+      "registrados": 13,
+      "rechazados": 11,
+      "rechazables": 15
+     }
+    }
+   }
+  }
+ }
+}

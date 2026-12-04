@@ -1,0 +1,154 @@
+{
+ "fecha": "2026-12-01 11:41",
+ "semillas": [
+  0,
+  39
+ ],
+ "segundos": 72,
+ "modelo": {
+  "f_mhz": 5.0,
+  "angulos": [
+   40.0,
+   70.0
+  ],
+  "ruido_grano_db": -26.0,
+  "registro_db": -12.0,
+  "regla": "BX7-UT-1 (provisional)",
+  "criterio_verdad": "BX7-S1 (provisional)"
+ },
+ "resumen": {
+  "ideal": {
+   "probetas": 40,
+   "malas": 21,
+   "buenas": 19,
+   "malas_rechazadas": 15,
+   "malas_aceptadas": 6,
+   "malas_no_concluyente": 0,
+   "buenas_aceptadas": 19,
+   "buenas_rechazadas": 0,
+   "buenas_no_concluyente": 0,
+   "cobertura_min": 0.9991,
+   "indicaciones_rechazables_sin_defecto": 0,
+   "por_defecto_mm": {
+    "falta_penetracion": {
+     "1-2": {
+      "n": 4,
+      "registrados": 4,
+      "rechazados": 4,
+      "rechazables": 4
+     },
+     "<1": {
+      "n": 3,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 3
+     },
+     "2-3": {
+      "n": 3,
+      "registrados": 3,
+      "rechazados": 3,
+      "rechazables": 3
+     }
+    },
+    "grieta": {
+     "≥3": {
+      "n": 5,
+      "registrados": 3,
+      "rechazados": 0,
+      "rechazables": 5
+     },
+     "<1": {
+      "n": 3,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 3
+     },
+     "2-3": {
+      "n": 1,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 1
+     },
+     "1-2": {
+      "n": 2,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 2
+     }
+    },
+    "poro": {
+     "<1": {
+      "n": 17,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 0
+     },
+     "1-2": {
+      "n": 6,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 0
+     },
+     "≥3": {
+      "n": 4,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 4
+     },
+     "2-3": {
+      "n": 3,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 2
+     }
+    },
+    "escoria": {
+     "1-2": {
+      "n": 5,
+      "registrados": 4,
+      "rechazados": 3,
+      "rechazables": 2
+     },
+     "2-3": {
+      "n": 2,
+      "registrados": 2,
+      "rechazados": 0,
+      "rechazables": 0
+     },
+     "<1": {
+      "n": 3,
+      "registrados": 0,
+      "rechazados": 0,
+      "rechazables": 0
+     }
+    },
+    "falta_fusion": {
+     "1-2": {
+      "n": 3,
+      "registrados": 3,
+      "rechazados": 3,
+      "rechazables": 3
+     },
+     "<1": {
+      "n": 2,
+      "registrados": 2,
+      "rechazados": 2,
+      "rechazables": 2
+     },
+     "≥3": {
+      "n": 1,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 1
+     },
+     "2-3": {
+      "n": 1,
+      "registrados": 1,
+      "rechazados": 1,
+      "rechazables": 1
+     }
+    }
+   }
+  }
+ }
+}

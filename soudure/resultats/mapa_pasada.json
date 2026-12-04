@@ -1,0 +1,215 @@
+{
+ "nota": "Para cada posición del cordón respecto a la pelvis (dx delante, dy a la derecha), recorre las dos pasadas (±75 mm a lo largo del cordón: el tramo de 15 cm de una parada,\nzapata plana, haz hacia el cordón) con la IK de `brazo.py` como en la misión (postura anterior como partida; si se atasca, postura\nnueva desde cero) y cuenta la fracción recorrida en la que la IK llega (3 mm, 3°) **y el brazo no se toca con el cuerpo** (el antebrazo\ncontra la cintura y el codo contra el torso son los choques que aparecieron en la misión con dx = 0.19 m). Solo cinemática, con el P1\nen la postura de pie que deja la marcha junto a la mesa (`cache/postura_parada.npy`, la guarda la misión).",
+ "filas": [
+  {
+   "dx": 0.18,
+   "dy": -0.12,
+   "A": 0.45,
+   "B": 1.0
+  },
+  {
+   "dx": 0.18,
+   "dy": -0.15,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.18,
+   "dy": -0.18,
+   "A": 0.82,
+   "B": 1.0
+  },
+  {
+   "dx": 0.18,
+   "dy": -0.21,
+   "A": 0.91,
+   "B": 1.0
+  },
+  {
+   "dx": 0.18,
+   "dy": -0.24,
+   "A": 0.73,
+   "B": 1.0
+  },
+  {
+   "dx": 0.18,
+   "dy": -0.27,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.18,
+   "dy": -0.3,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.21,
+   "dy": -0.12,
+   "A": 0.45,
+   "B": 1.0
+  },
+  {
+   "dx": 0.21,
+   "dy": -0.15,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.21,
+   "dy": -0.18,
+   "A": 0.82,
+   "B": 1.0
+  },
+  {
+   "dx": 0.21,
+   "dy": -0.21,
+   "A": 0.91,
+   "B": 1.0
+  },
+  {
+   "dx": 0.21,
+   "dy": -0.24,
+   "A": 0.73,
+   "B": 1.0
+  },
+  {
+   "dx": 0.21,
+   "dy": -0.27,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.21,
+   "dy": -0.3,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.24,
+   "dy": -0.12,
+   "A": 0.45,
+   "B": 1.0
+  },
+  {
+   "dx": 0.24,
+   "dy": -0.15,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.24,
+   "dy": -0.18,
+   "A": 0.82,
+   "B": 1.0
+  },
+  {
+   "dx": 0.24,
+   "dy": -0.21,
+   "A": 0.82,
+   "B": 1.0
+  },
+  {
+   "dx": 0.24,
+   "dy": -0.24,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.24,
+   "dy": -0.27,
+   "A": 0.55,
+   "B": 1.0
+  },
+  {
+   "dx": 0.24,
+   "dy": -0.3,
+   "A": 0.55,
+   "B": 1.0
+  },
+  {
+   "dx": 0.27,
+   "dy": -0.12,
+   "A": 0.45,
+   "B": 1.0
+  },
+  {
+   "dx": 0.27,
+   "dy": -0.15,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.27,
+   "dy": -0.18,
+   "A": 0.82,
+   "B": 1.0
+  },
+  {
+   "dx": 0.27,
+   "dy": -0.21,
+   "A": 0.82,
+   "B": 1.0
+  },
+  {
+   "dx": 0.27,
+   "dy": -0.24,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.27,
+   "dy": -0.27,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.27,
+   "dy": -0.3,
+   "A": 0.64,
+   "B": 1.0
+  },
+  {
+   "dx": 0.3,
+   "dy": -0.12,
+   "A": 0.64,
+   "B": 0.82
+  },
+  {
+   "dx": 0.3,
+   "dy": -0.15,
+   "A": 0.82,
+   "B": 1.0
+  },
+  {
+   "dx": 0.3,
+   "dy": -0.18,
+   "A": 0.82,
+   "B": 1.0
+  },
+  {
+   "dx": 0.3,
+   "dy": -0.21,
+   "A": 0.73,
+   "B": 1.0
+  },
+  {
+   "dx": 0.3,
+   "dy": -0.24,
+   "A": 0.73,
+   "B": 1.0
+  },
+  {
+   "dx": 0.3,
+   "dy": -0.27,
+   "A": 0.73,
+   "B": 0.91
+  },
+  {
+   "dx": 0.3,
+   "dy": -0.3,
+   "A": 0.73,
+   "B": 0.73
+  }
+ ]
+}

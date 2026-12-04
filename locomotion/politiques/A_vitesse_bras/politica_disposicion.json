@@ -1,0 +1,387 @@
+{
+ "tarea": "P1-Velocidad-Brazos",
+ "robot_dir": "08-BX7-170-P1",
+ "modelo": "modelos/08-BX7-170-P1/modelos/bx7_170_autocol.xml",
+ "fecha": "2026-11-12 03:59",
+ "entornos": 4,
+ "construir_s": 0.2,
+ "dt_politica": 0.02,
+ "dt_fisica": 0.005,
+ "decimacion": 4,
+ "obs": {
+  "actor": [
+   [
+    "base_lin_vel",
+    3
+   ],
+   [
+    "base_ang_vel",
+    3
+   ],
+   [
+    "projected_gravity",
+    3
+   ],
+   [
+    "joint_pos",
+    30
+   ],
+   [
+    "joint_vel",
+    30
+   ],
+   [
+    "actions",
+    20
+   ],
+   [
+    "command",
+    3
+   ]
+  ],
+  "critic": [
+   [
+    "base_lin_vel",
+    3
+   ],
+   [
+    "base_ang_vel",
+    3
+   ],
+   [
+    "projected_gravity",
+    3
+   ],
+   [
+    "joint_pos",
+    30
+   ],
+   [
+    "joint_vel",
+    30
+   ],
+   [
+    "actions",
+    20
+   ],
+   [
+    "command",
+    3
+   ],
+   [
+    "foot_height",
+    2
+   ],
+   [
+    "foot_air_time",
+    2
+   ],
+   [
+    "foot_contact",
+    2
+   ],
+   [
+    "foot_contact_forces",
+    6
+   ]
+  ]
+ },
+ "articulaciones_robot": [
+  "cadera_pitch_der",
+  "cadera_roll_der",
+  "cadera_yaw_der",
+  "rodilla_pitch_der",
+  "tobillo_pitch_der",
+  "tobillo_roll_der",
+  "cadera_pitch_izq",
+  "cadera_roll_izq",
+  "cadera_yaw_izq",
+  "rodilla_pitch_izq",
+  "tobillo_pitch_izq",
+  "tobillo_roll_izq",
+  "cintura_roll",
+  "cintura_yaw",
+  "cuello_yaw",
+  "cuello_pitch",
+  "hombro_pitch_der",
+  "hombro_roll_der",
+  "hombro_yaw_der",
+  "codo_pitch_der",
+  "muneca_roll_der",
+  "muneca_pitch_der",
+  "muneca_yaw_der",
+  "hombro_pitch_izq",
+  "hombro_roll_izq",
+  "hombro_yaw_izq",
+  "codo_pitch_izq",
+  "muneca_roll_izq",
+  "muneca_pitch_izq",
+  "muneca_yaw_izq"
+ ],
+ "accion": {
+  "termino": "joint_pos",
+  "dim": 20,
+  "articulaciones": [
+   "cadera_pitch_der",
+   "cadera_roll_der",
+   "cadera_yaw_der",
+   "rodilla_pitch_der",
+   "tobillo_pitch_der",
+   "tobillo_roll_der",
+   "cadera_pitch_izq",
+   "cadera_roll_izq",
+   "cadera_yaw_izq",
+   "rodilla_pitch_izq",
+   "tobillo_pitch_izq",
+   "tobillo_roll_izq",
+   "hombro_pitch_der",
+   "hombro_roll_der",
+   "hombro_yaw_der",
+   "codo_pitch_der",
+   "hombro_pitch_izq",
+   "hombro_roll_izq",
+   "hombro_yaw_izq",
+   "codo_pitch_izq"
+  ],
+  "escala": [
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23205223679542542,
+   0.33821702003479004,
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23205223679542542,
+   0.33821702003479004,
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23453977704048157,
+   0.23453977704048157
+  ],
+  "offset_por_defecto": [
+   -0.25,
+   0.0,
+   0.0,
+   0.5,
+   -0.25,
+   0.0,
+   -0.25,
+   0.0,
+   0.0,
+   0.5,
+   -0.25,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.5707999467849731,
+   0.0,
+   0.0,
+   0.0,
+   1.5707999467849731
+  ]
+ },
+ "default_joint_pos": [
+  -0.25,
+  0.0,
+  0.0,
+  0.5,
+  -0.25,
+  0.0,
+  -0.25,
+  0.0,
+  0.0,
+  0.5,
+  -0.25,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  1.5707999467849731,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  1.5707999467849731,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "masa_kg": 52.371,
+ "masa_manos_kg": [
+  0.248,
+  0.248
+ ],
+ "pares_autocolision": 6,
+ "pd": {
+  "cadera_pitch_der": {
+   "kp": 341.09352808215,
+   "kd": 14.476458947328002,
+   "par": 320.0
+  },
+  "cadera_roll_der": {
+   "kp": 341.09352808215,
+   "kd": 14.476458947328002,
+   "par": 320.0
+  },
+  "cadera_yaw_der": {
+   "kp": 140.70108033388686,
+   "kd": 5.971539315772801,
+   "par": 132.0
+  },
+  "rodilla_pitch_der": {
+   "kp": 341.09352808215,
+   "kd": 14.476458947328002,
+   "par": 320.0
+  },
+  "tobillo_pitch_der": {
+   "kp": 281.4021606677737,
+   "kd": 11.943078631545601,
+   "par": 261.2
+  },
+  "tobillo_roll_der": {
+   "kp": 281.4021606677737,
+   "kd": 11.943078631545601,
+   "par": 380.7
+  },
+  "cadera_pitch_izq": {
+   "kp": 341.09352808215,
+   "kd": 14.476458947328002,
+   "par": 320.0
+  },
+  "cadera_roll_izq": {
+   "kp": 341.09352808215,
+   "kd": 14.476458947328002,
+   "par": 320.0
+  },
+  "cadera_yaw_izq": {
+   "kp": 140.70108033388686,
+   "kd": 5.971539315772801,
+   "par": 132.0
+  },
+  "rodilla_pitch_izq": {
+   "kp": 341.09352808215,
+   "kd": 14.476458947328002,
+   "par": 320.0
+  },
+  "tobillo_pitch_izq": {
+   "kp": 281.4021606677737,
+   "kd": 11.943078631545601,
+   "par": 261.2
+  },
+  "tobillo_roll_izq": {
+   "kp": 281.4021606677737,
+   "kd": 11.943078631545601,
+   "par": 380.7
+  },
+  "cintura_roll": {
+   "kp": 140.70108033388686,
+   "kd": 5.971539315772801,
+   "par": 132.0
+  },
+  "cintura_yaw": {
+   "kp": 140.70108033388686,
+   "kd": 5.971539315772801,
+   "par": 132.0
+  },
+  "cuello_yaw": {
+   "kp": 44.76852556078218,
+   "kd": 1.9000352368368,
+   "par": 42.0
+  },
+  "cuello_pitch": {
+   "kp": 44.76852556078218,
+   "kd": 1.9000352368368,
+   "par": 42.0
+  },
+  "hombro_pitch_der": {
+   "kp": 140.70108033388686,
+   "kd": 5.971539315772801,
+   "par": 132.0
+  },
+  "hombro_roll_der": {
+   "kp": 140.70108033388686,
+   "kd": 5.971539315772801,
+   "par": 132.0
+  },
+  "hombro_yaw_der": {
+   "kp": 44.76852556078218,
+   "kd": 1.9000352368368,
+   "par": 42.0
+  },
+  "codo_pitch_der": {
+   "kp": 140.70108033388686,
+   "kd": 5.971539315772801,
+   "par": 132.0
+  },
+  "muneca_roll_der": {
+   "kp": 44.76852556078218,
+   "kd": 1.9000352368368,
+   "par": 42.0
+  },
+  "muneca_pitch_der": {
+   "kp": 44.76852556078218,
+   "kd": 1.9000352368368,
+   "par": 42.0
+  },
+  "muneca_yaw_der": {
+   "kp": 44.76852556078218,
+   "kd": 1.9000352368368,
+   "par": 42.0
+  },
+  "hombro_pitch_izq": {
+   "kp": 140.70108033388686,
+   "kd": 5.971539315772801,
+   "par": 132.0
+  },
+  "hombro_roll_izq": {
+   "kp": 140.70108033388686,
+   "kd": 5.971539315772801,
+   "par": 132.0
+  },
+  "hombro_yaw_izq": {
+   "kp": 44.76852556078218,
+   "kd": 1.9000352368368,
+   "par": 42.0
+  },
+  "codo_pitch_izq": {
+   "kp": 140.70108033388686,
+   "kd": 5.971539315772801,
+   "par": 132.0
+  },
+  "muneca_roll_izq": {
+   "kp": 44.76852556078218,
+   "kd": 1.9000352368368,
+   "par": 42.0
+  },
+  "muneca_pitch_izq": {
+   "kp": 44.76852556078218,
+   "kd": 1.9000352368368,
+   "par": 42.0
+  },
+  "muneca_yaw_izq": {
+   "kp": 44.76852556078218,
+   "kd": 1.9000352368368,
+   "par": 42.0
+  }
+ },
+ "dt_fisica_mjlab": 0.005,
+ "pasos": 30,
+ "s_por_paso_cpu": 0.0168,
+ "nan": false,
+ "terminaciones_con_accion_cero": 0,
+ "contactos_activos_max": 32
+}

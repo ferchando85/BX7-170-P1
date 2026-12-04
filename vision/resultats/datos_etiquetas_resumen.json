@@ -1,0 +1,49 @@
+{
+ "poligonos": 118,
+ "fotos_etiquetadas": 49,
+ "dudosas": 2,
+ "negativas": 1,
+ "por_clase": {
+  "caja_reductora": 21,
+  "engranaje_fibra": 10,
+  "engranaje_metalico": 20,
+  "engranaje_salida": 8,
+  "motorreductor": 39,
+  "motor_ventilador": 12,
+  "reten": 6,
+  "sensor_temp_humedad": 2
+ },
+ "sesiones_por_clase": {
+  "caja_reductora": {
+   "1": 12,
+   "2": 9
+  },
+  "engranaje_fibra": {
+   "1": 5,
+   "2": 5
+  },
+  "engranaje_metalico": {
+   "1": 9,
+   "2": 11
+  },
+  "engranaje_salida": {
+   "1": 3,
+   "2": 5
+  },
+  "motorreductor": {
+   "3": 20,
+   "4": 19
+  },
+  "motor_ventilador": {
+   "3": 6,
+   "4": 6
+  },
+  "reten": {
+   "5": 3,
+   "6": 3
+  },
+  "sensor_temp_humedad": {
+   "7": 2
+  }
+ }
+}

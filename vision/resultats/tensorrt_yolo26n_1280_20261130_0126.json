@@ -1,0 +1,150 @@
+{
+ "fecha": "2026-11-30 11:49",
+ "pesos": "yolo26n_1280_20261130_0126.pt",
+ "gpu": "Tesla T4",
+ "imgsz": 1280,
+ "lote": 1,
+ "n_calib_int8": 500,
+ "calibracion": "imágenes de train (almacenes ≠ val)",
+ "formatos": {
+  "pytorch_fp32": {
+   "map50": 0.7006,
+   "map50_95": 0.4605,
+   "p": 0.7346,
+   "r": 0.6374,
+   "recall_por_clase": {
+    "rodamiento_608": 0.3109,
+    "rodamiento_6204": 0.8325,
+    "tornillo_m5x16": 0.5248,
+    "tornillo_m8x30": 0.7244,
+    "tuerca_m8": 0.522,
+    "arandela_m8": 0.6939,
+    "polea_gt2_20t": 0.5988,
+    "acoplamiento_5_8": 0.735,
+    "correa_gt2_200": 0.7516,
+    "engranaje_m1_z20": 0.6802
+   },
+   "ms": {
+    "preprocess": 2.49,
+    "inference": 13.04,
+    "loss": 0.01,
+    "postprocess": 1.32
+   }
+  },
+  "tensorrt_fp32": {
+   "map50": 0.7045,
+   "map50_95": 0.4618,
+   "p": 0.731,
+   "r": 0.6417,
+   "recall_por_clase": {
+    "rodamiento_608": 0.3226,
+    "rodamiento_6204": 0.8337,
+    "tornillo_m5x16": 0.519,
+    "tornillo_m8x30": 0.7189,
+    "tuerca_m8": 0.51,
+    "arandela_m8": 0.7257,
+    "polea_gt2_20t": 0.6127,
+    "acoplamiento_5_8": 0.716,
+    "correa_gt2_200": 0.7748,
+    "engranaje_m1_z20": 0.6836
+   },
+   "ms": {
+    "preprocess": 3.28,
+    "inference": 10.91,
+    "loss": 0.02,
+    "postprocess": 1.65
+   },
+   "s_construir": 153.9,
+   "mb": 309.9,
+   "caida_recall_vs_pytorch": {
+    "rodamiento_608": 0.0117,
+    "rodamiento_6204": 0.0012,
+    "tornillo_m5x16": -0.0058,
+    "tornillo_m8x30": -0.0055,
+    "tuerca_m8": -0.012,
+    "arandela_m8": 0.0318,
+    "polea_gt2_20t": 0.0139,
+    "acoplamiento_5_8": -0.019,
+    "correa_gt2_200": 0.0232,
+    "engranaje_m1_z20": 0.0034
+   }
+  },
+  "tensorrt_fp16": {
+   "map50": 0.7002,
+   "map50_95": 0.451,
+   "p": 0.719,
+   "r": 0.6412,
+   "recall_por_clase": {
+    "rodamiento_608": 0.318,
+    "rodamiento_6204": 0.8373,
+    "tornillo_m5x16": 0.516,
+    "tornillo_m8x30": 0.7161,
+    "tuerca_m8": 0.516,
+    "arandela_m8": 0.7257,
+    "polea_gt2_20t": 0.6127,
+    "acoplamiento_5_8": 0.7131,
+    "correa_gt2_200": 0.7748,
+    "engranaje_m1_z20": 0.682
+   },
+   "ms": {
+    "preprocess": 3.63,
+    "inference": 4.71,
+    "loss": 0.01,
+    "postprocess": 1.39
+   },
+   "s_construir": 195.0,
+   "mb": 209.4,
+   "caida_recall_vs_pytorch": {
+    "rodamiento_608": 0.0071,
+    "rodamiento_6204": 0.0048,
+    "tornillo_m5x16": -0.0088,
+    "tornillo_m8x30": -0.0083,
+    "tuerca_m8": -0.006,
+    "arandela_m8": 0.0318,
+    "polea_gt2_20t": 0.0139,
+    "acoplamiento_5_8": -0.0219,
+    "correa_gt2_200": 0.0232,
+    "engranaje_m1_z20": 0.0018
+   }
+  },
+  "tensorrt_int8": {
+   "map50": 0.6855,
+   "map50_95": 0.4311,
+   "p": 0.7262,
+   "r": 0.6175,
+   "recall_por_clase": {
+    "rodamiento_608": 0.2782,
+    "rodamiento_6204": 0.8194,
+    "tornillo_m5x16": 0.484,
+    "tornillo_m8x30": 0.6837,
+    "tuerca_m8": 0.488,
+    "arandela_m8": 0.7212,
+    "polea_gt2_20t": 0.5734,
+    "acoplamiento_5_8": 0.6839,
+    "correa_gt2_200": 0.782,
+    "engranaje_m1_z20": 0.6612
+   },
+   "ms": {
+    "preprocess": 3.78,
+    "inference": 4.68,
+    "loss": 0.01,
+    "postprocess": 1.46
+   },
+   "s_construir": 1580.1,
+   "mb": 135.7,
+   "caida_recall_vs_pytorch": {
+    "rodamiento_608": -0.0327,
+    "rodamiento_6204": -0.0131,
+    "tornillo_m5x16": -0.0408,
+    "tornillo_m8x30": -0.0407,
+    "tuerca_m8": -0.034,
+    "arandela_m8": 0.0273,
+    "polea_gt2_20t": -0.0254,
+    "acoplamiento_5_8": -0.0511,
+    "correa_gt2_200": 0.0304,
+    "engranaje_m1_z20": -0.019
+   }
+  }
+ },
+ "tensorrt": null
+}

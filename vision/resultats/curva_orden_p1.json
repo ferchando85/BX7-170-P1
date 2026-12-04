@@ -1,0 +1,26 @@
+{
+ "nota": "Curva orden vx \u2192 velocidad medida de la pol\u00edtica A de terreno del P1 en p1_casa.xml (6 s tras 3 s de arranque, rumbo 0) y lo que avanza en 3 s tras mandar vx = 0. Por debajo de 0.25 no anda: buscar_pieza usa 0.35 como m\u00ednimo (regla 87).",
+ "fecha": "2026-11-26",
+ "puntos": {
+  "0.25": {
+   "v_medida": -0.003,
+   "frenada_m": -0.03
+  },
+  "0.3": {
+   "v_medida": 0.193,
+   "frenada_m": -0.0
+  },
+  "0.35": {
+   "v_medida": 0.261,
+   "frenada_m": 0.041
+  },
+  "0.4": {
+   "v_medida": 0.32,
+   "frenada_m": 0.074
+  },
+  "0.5": {
+   "v_medida": 0.406,
+   "frenada_m": 0.091
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "hito": "H6 (sustituto en CPU: NO es H6)",
+ "fecha": "2026-11-26 16:11",
+ "pesos": "cpu_640_teselas.pt",
+ "imgsz": 1280,
+ "hilos": 4,
+ "cpu": "x86_64",
+ "umbral_H6": "≤ 50 ms en Jetson TensorRT FP16",
+ "H6": "PENDIENTE (no hay Jetson)",
+ "pytorch": {
+  "n": 50,
+  "mediana_ms": 125.0,
+  "p90_ms": 151.3,
+  "media_ms": 134.3
+ },
+ "onnx": {
+  "n": 50,
+  "mediana_ms": 156.6,
+  "p90_ms": 185.8,
+  "media_ms": 163.5
+ }
+}

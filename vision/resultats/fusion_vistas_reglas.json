@@ -1,0 +1,43 @@
+{
+ "pesos": "kaggle_t4_80ep.pt",
+ "pares": 249,
+ "separacion_cuadros": 17,
+ "umbral_seguro": 0.75,
+ "vista_b_deja_de_ver_con_brillo": 212,
+ "resultados": {
+  "limpio": {
+   "acuerdo": {
+    "bien": 121,
+    "mal": 1,
+    "bloqueado": 127
+   },
+   "votacion": {
+    "bien": 242,
+    "mal": 7,
+    "bloqueado": 0
+   },
+   "segura": {
+    "bien": 171,
+    "mal": 1,
+    "bloqueado": 77
+   }
+  },
+  "brillo": {
+   "acuerdo": {
+    "bien": 6,
+    "mal": 0,
+    "bloqueado": 243
+   },
+   "votacion": {
+    "bien": 152,
+    "mal": 16,
+    "bloqueado": 81
+   },
+   "segura": {
+    "bien": 59,
+    "mal": 0,
+    "bloqueado": 190
+   }
+  }
+ }
+}

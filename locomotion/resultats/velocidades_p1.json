@@ -1,0 +1,1942 @@
+{
+ "fecha": "2026-11-25 03:53",
+ "criterio": "p99.5 y máximo de |velocidad| (rad/s), envolvente y rombo activos",
+ "casos": {
+  "P1-Terreno-Brazos@0.5:plano": {
+   "ok": true,
+   "dist": 11.94,
+   "t": 30.0,
+   "v_media": 0.43,
+   "art": {
+    "cadera_pitch_der": {
+     "w_p995": 1.95,
+     "w_max": 2.21,
+     "w_rms": 0.84
+    },
+    "cadera_roll_der": {
+     "w_p995": 0.93,
+     "w_max": 1.32,
+     "w_rms": 0.29
+    },
+    "cadera_yaw_der": {
+     "w_p995": 1.85,
+     "w_max": 2.34,
+     "w_rms": 0.67
+    },
+    "rodilla_pitch_der": {
+     "w_p995": 6.79,
+     "w_max": 7.54,
+     "w_rms": 1.92
+    },
+    "tobillo_pitch_der": {
+     "w_p995": 3.46,
+     "w_max": 3.9,
+     "w_rms": 1.15
+    },
+    "tobillo_roll_der": {
+     "w_p995": 3.28,
+     "w_max": 3.7,
+     "w_rms": 0.95
+    },
+    "cadera_pitch_izq": {
+     "w_p995": 0.71,
+     "w_max": 0.78,
+     "w_rms": 0.29
+    },
+    "cadera_roll_izq": {
+     "w_p995": 0.93,
+     "w_max": 1.33,
+     "w_rms": 0.34
+    },
+    "cadera_yaw_izq": {
+     "w_p995": 1.56,
+     "w_max": 2.06,
+     "w_rms": 0.54
+    },
+    "rodilla_pitch_izq": {
+     "w_p995": 2.25,
+     "w_max": 2.63,
+     "w_rms": 0.88
+    },
+    "tobillo_pitch_izq": {
+     "w_p995": 4.46,
+     "w_max": 4.94,
+     "w_rms": 1.53
+    },
+    "tobillo_roll_izq": {
+     "w_p995": 2.5,
+     "w_max": 2.98,
+     "w_rms": 1.05
+    },
+    "cintura_roll": {
+     "w_p995": 0.72,
+     "w_max": 0.98,
+     "w_rms": 0.26
+    },
+    "cintura_yaw": {
+     "w_p995": 1.59,
+     "w_max": 1.95,
+     "w_rms": 0.71
+    },
+    "cuello_yaw": {
+     "w_p995": 0.01,
+     "w_max": 0.01,
+     "w_rms": 0.0
+    },
+    "cuello_pitch": {
+     "w_p995": 0.02,
+     "w_max": 0.02,
+     "w_rms": 0.01
+    },
+    "hombro_pitch_der": {
+     "w_p995": 0.76,
+     "w_max": 0.95,
+     "w_rms": 0.3
+    },
+    "hombro_roll_der": {
+     "w_p995": 1.6,
+     "w_max": 1.66,
+     "w_rms": 0.8
+    },
+    "hombro_yaw_der": {
+     "w_p995": 0.96,
+     "w_max": 1.08,
+     "w_rms": 0.48
+    },
+    "codo_pitch_der": {
+     "w_p995": 0.75,
+     "w_max": 0.97,
+     "w_rms": 0.29
+    },
+    "muneca_roll_der": {
+     "w_p995": 0.18,
+     "w_max": 0.24,
+     "w_rms": 0.03
+    },
+    "muneca_pitch_der": {
+     "w_p995": 0.42,
+     "w_max": 0.71,
+     "w_rms": 0.12
+    },
+    "muneca_yaw_der": {
+     "w_p995": 0.75,
+     "w_max": 0.9,
+     "w_rms": 0.16
+    },
+    "hombro_pitch_izq": {
+     "w_p995": 2.36,
+     "w_max": 2.56,
+     "w_rms": 1.01
+    },
+    "hombro_roll_izq": {
+     "w_p995": 2.05,
+     "w_max": 2.2,
+     "w_rms": 0.88
+    },
+    "hombro_yaw_izq": {
+     "w_p995": 0.84,
+     "w_max": 1.08,
+     "w_rms": 0.3
+    },
+    "codo_pitch_izq": {
+     "w_p995": 1.79,
+     "w_max": 1.98,
+     "w_rms": 0.68
+    },
+    "muneca_roll_izq": {
+     "w_p995": 0.34,
+     "w_max": 0.49,
+     "w_rms": 0.06
+    },
+    "muneca_pitch_izq": {
+     "w_p995": 0.98,
+     "w_max": 1.56,
+     "w_rms": 0.33
+    },
+    "muneca_yaw_izq": {
+     "w_p995": 1.32,
+     "w_max": 1.55,
+     "w_rms": 0.21
+    }
+   },
+   "tobillo_motores": {
+    "gim_sup_der": {
+     "w_p995": 5.23,
+     "w_max": 5.53
+    },
+    "gim_inf_der": {
+     "w_p995": 5.47,
+     "w_max": 5.89
+    },
+    "gim_sup_izq": {
+     "w_p995": 3.92,
+     "w_max": 4.62
+    },
+    "gim_inf_izq": {
+     "w_p995": 5.54,
+     "w_max": 5.55
+    }
+   }
+  },
+  "P1-Terreno-Brazos@0.5:losas": {
+   "ok": true,
+   "dist": 14.13,
+   "t": 30.0,
+   "v_media": 0.5,
+   "art": {
+    "cadera_pitch_der": {
+     "w_p995": 2.09,
+     "w_max": 2.29,
+     "w_rms": 0.96
+    },
+    "cadera_roll_der": {
+     "w_p995": 1.17,
+     "w_max": 1.67,
+     "w_rms": 0.36
+    },
+    "cadera_yaw_der": {
+     "w_p995": 2.02,
+     "w_max": 2.47,
+     "w_rms": 0.68
+    },
+    "rodilla_pitch_der": {
+     "w_p995": 7.71,
+     "w_max": 8.49,
+     "w_rms": 2.56
+    },
+    "tobillo_pitch_der": {
+     "w_p995": 4.23,
+     "w_max": 4.87,
+     "w_rms": 1.42
+    },
+    "tobillo_roll_der": {
+     "w_p995": 3.5,
+     "w_max": 3.86,
+     "w_rms": 1.09
+    },
+    "cadera_pitch_izq": {
+     "w_p995": 0.72,
+     "w_max": 0.77,
+     "w_rms": 0.36
+    },
+    "cadera_roll_izq": {
+     "w_p995": 1.02,
+     "w_max": 1.49,
+     "w_rms": 0.41
+    },
+    "cadera_yaw_izq": {
+     "w_p995": 2.06,
+     "w_max": 2.41,
+     "w_rms": 0.85
+    },
+    "rodilla_pitch_izq": {
+     "w_p995": 2.0,
+     "w_max": 2.64,
+     "w_rms": 0.67
+    },
+    "tobillo_pitch_izq": {
+     "w_p995": 4.82,
+     "w_max": 5.17,
+     "w_rms": 1.81
+    },
+    "tobillo_roll_izq": {
+     "w_p995": 2.67,
+     "w_max": 3.05,
+     "w_rms": 1.2
+    },
+    "cintura_roll": {
+     "w_p995": 0.75,
+     "w_max": 1.11,
+     "w_rms": 0.24
+    },
+    "cintura_yaw": {
+     "w_p995": 1.72,
+     "w_max": 1.92,
+     "w_rms": 0.69
+    },
+    "cuello_yaw": {
+     "w_p995": 0.01,
+     "w_max": 0.01,
+     "w_rms": 0.0
+    },
+    "cuello_pitch": {
+     "w_p995": 0.02,
+     "w_max": 0.02,
+     "w_rms": 0.01
+    },
+    "hombro_pitch_der": {
+     "w_p995": 0.75,
+     "w_max": 1.0,
+     "w_rms": 0.31
+    },
+    "hombro_roll_der": {
+     "w_p995": 1.52,
+     "w_max": 1.68,
+     "w_rms": 0.77
+    },
+    "hombro_yaw_der": {
+     "w_p995": 1.01,
+     "w_max": 1.13,
+     "w_rms": 0.54
+    },
+    "codo_pitch_der": {
+     "w_p995": 0.76,
+     "w_max": 1.0,
+     "w_rms": 0.27
+    },
+    "muneca_roll_der": {
+     "w_p995": 0.09,
+     "w_max": 0.23,
+     "w_rms": 0.02
+    },
+    "muneca_pitch_der": {
+     "w_p995": 0.38,
+     "w_max": 0.6,
+     "w_rms": 0.11
+    },
+    "muneca_yaw_der": {
+     "w_p995": 0.78,
+     "w_max": 1.02,
+     "w_rms": 0.18
+    },
+    "hombro_pitch_izq": {
+     "w_p995": 2.28,
+     "w_max": 2.53,
+     "w_rms": 1.03
+    },
+    "hombro_roll_izq": {
+     "w_p995": 2.35,
+     "w_max": 2.74,
+     "w_rms": 1.18
+    },
+    "hombro_yaw_izq": {
+     "w_p995": 1.04,
+     "w_max": 1.34,
+     "w_rms": 0.35
+    },
+    "codo_pitch_izq": {
+     "w_p995": 1.7,
+     "w_max": 1.96,
+     "w_rms": 0.88
+    },
+    "muneca_roll_izq": {
+     "w_p995": 0.35,
+     "w_max": 0.49,
+     "w_rms": 0.07
+    },
+    "muneca_pitch_izq": {
+     "w_p995": 1.64,
+     "w_max": 1.9,
+     "w_rms": 0.52
+    },
+    "muneca_yaw_izq": {
+     "w_p995": 0.96,
+     "w_max": 1.39,
+     "w_rms": 0.23
+    }
+   },
+   "tobillo_motores": {
+    "gim_sup_der": {
+     "w_p995": 5.3,
+     "w_max": 5.58
+    },
+    "gim_inf_der": {
+     "w_p995": 5.54,
+     "w_max": 6.18
+    },
+    "gim_sup_izq": {
+     "w_p995": 4.42,
+     "w_max": 5.31
+    },
+    "gim_inf_izq": {
+     "w_p995": 5.54,
+     "w_max": 5.83
+    }
+   }
+  },
+  "P1-Terreno-Brazos@0.5:curso": {
+   "ok": true,
+   "dist": 12.39,
+   "t": 30.0,
+   "v_media": 0.44,
+   "art": {
+    "cadera_pitch_der": {
+     "w_p995": 2.0,
+     "w_max": 2.29,
+     "w_rms": 0.86
+    },
+    "cadera_roll_der": {
+     "w_p995": 1.11,
+     "w_max": 1.65,
+     "w_rms": 0.31
+    },
+    "cadera_yaw_der": {
+     "w_p995": 2.02,
+     "w_max": 2.45,
+     "w_rms": 0.67
+    },
+    "rodilla_pitch_der": {
+     "w_p995": 7.07,
+     "w_max": 8.49,
+     "w_rms": 2.06
+    },
+    "tobillo_pitch_der": {
+     "w_p995": 3.96,
+     "w_max": 5.07,
+     "w_rms": 1.22
+    },
+    "tobillo_roll_der": {
+     "w_p995": 3.48,
+     "w_max": 4.03,
+     "w_rms": 1.03
+    },
+    "cadera_pitch_izq": {
+     "w_p995": 0.84,
+     "w_max": 0.99,
+     "w_rms": 0.33
+    },
+    "cadera_roll_izq": {
+     "w_p995": 1.01,
+     "w_max": 1.43,
+     "w_rms": 0.37
+    },
+    "cadera_yaw_izq": {
+     "w_p995": 1.98,
+     "w_max": 2.41,
+     "w_rms": 0.64
+    },
+    "rodilla_pitch_izq": {
+     "w_p995": 2.48,
+     "w_max": 3.04,
+     "w_rms": 0.86
+    },
+    "tobillo_pitch_izq": {
+     "w_p995": 4.8,
+     "w_max": 5.26,
+     "w_rms": 1.62
+    },
+    "tobillo_roll_izq": {
+     "w_p995": 2.62,
+     "w_max": 4.29,
+     "w_rms": 1.09
+    },
+    "cintura_roll": {
+     "w_p995": 0.81,
+     "w_max": 1.13,
+     "w_rms": 0.27
+    },
+    "cintura_yaw": {
+     "w_p995": 1.69,
+     "w_max": 1.92,
+     "w_rms": 0.7
+    },
+    "cuello_yaw": {
+     "w_p995": 0.01,
+     "w_max": 0.01,
+     "w_rms": 0.0
+    },
+    "cuello_pitch": {
+     "w_p995": 0.02,
+     "w_max": 0.02,
+     "w_rms": 0.01
+    },
+    "hombro_pitch_der": {
+     "w_p995": 0.89,
+     "w_max": 1.24,
+     "w_rms": 0.31
+    },
+    "hombro_roll_der": {
+     "w_p995": 1.65,
+     "w_max": 1.71,
+     "w_rms": 0.78
+    },
+    "hombro_yaw_der": {
+     "w_p995": 1.01,
+     "w_max": 1.25,
+     "w_rms": 0.51
+    },
+    "codo_pitch_der": {
+     "w_p995": 0.82,
+     "w_max": 1.14,
+     "w_rms": 0.29
+    },
+    "muneca_roll_der": {
+     "w_p995": 0.17,
+     "w_max": 0.25,
+     "w_rms": 0.03
+    },
+    "muneca_pitch_der": {
+     "w_p995": 0.4,
+     "w_max": 0.6,
+     "w_rms": 0.11
+    },
+    "muneca_yaw_der": {
+     "w_p995": 0.78,
+     "w_max": 1.55,
+     "w_rms": 0.17
+    },
+    "hombro_pitch_izq": {
+     "w_p995": 2.38,
+     "w_max": 2.58,
+     "w_rms": 1.0
+    },
+    "hombro_roll_izq": {
+     "w_p995": 2.26,
+     "w_max": 2.92,
+     "w_rms": 0.97
+    },
+    "hombro_yaw_izq": {
+     "w_p995": 0.95,
+     "w_max": 1.5,
+     "w_rms": 0.33
+    },
+    "codo_pitch_izq": {
+     "w_p995": 1.87,
+     "w_max": 2.19,
+     "w_rms": 0.75
+    },
+    "muneca_roll_izq": {
+     "w_p995": 0.33,
+     "w_max": 0.55,
+     "w_rms": 0.06
+    },
+    "muneca_pitch_izq": {
+     "w_p995": 1.42,
+     "w_max": 1.79,
+     "w_rms": 0.39
+    },
+    "muneca_yaw_izq": {
+     "w_p995": 1.16,
+     "w_max": 1.46,
+     "w_rms": 0.2
+    }
+   },
+   "tobillo_motores": {
+    "gim_sup_der": {
+     "w_p995": 5.47,
+     "w_max": 6.72
+    },
+    "gim_inf_der": {
+     "w_p995": 5.53,
+     "w_max": 6.18
+    },
+    "gim_sup_izq": {
+     "w_p995": 4.3,
+     "w_max": 6.8
+    },
+    "gim_inf_izq": {
+     "w_p995": 5.54,
+     "w_max": 5.59
+    }
+   }
+  },
+  "P1-Terreno-Brazos@0.5:empujon_frente_8.0": {
+   "ok": true,
+   "dist": 14.76,
+   "t": 30.0,
+   "v_media": 0.53,
+   "art": {
+    "cadera_pitch_der": {
+     "w_p995": 1.96,
+     "w_max": 2.21,
+     "w_rms": 0.95
+    },
+    "cadera_roll_der": {
+     "w_p995": 1.15,
+     "w_max": 1.32,
+     "w_rms": 0.34
+    },
+    "cadera_yaw_der": {
+     "w_p995": 1.76,
+     "w_max": 2.34,
+     "w_rms": 0.64
+    },
+    "rodilla_pitch_der": {
+     "w_p995": 7.72,
+     "w_max": 8.24,
+     "w_rms": 2.52
+    },
+    "tobillo_pitch_der": {
+     "w_p995": 3.93,
+     "w_max": 4.19,
+     "w_rms": 1.38
+    },
+    "tobillo_roll_der": {
+     "w_p995": 3.35,
+     "w_max": 3.7,
+     "w_rms": 1.03
+    },
+    "cadera_pitch_izq": {
+     "w_p995": 0.71,
+     "w_max": 0.78,
+     "w_rms": 0.34
+    },
+    "cadera_roll_izq": {
+     "w_p995": 0.91,
+     "w_max": 1.33,
+     "w_rms": 0.4
+    },
+    "cadera_yaw_izq": {
+     "w_p995": 1.74,
+     "w_max": 1.93,
+     "w_rms": 0.79
+    },
+    "rodilla_pitch_izq": {
+     "w_p995": 1.88,
+     "w_max": 2.35,
+     "w_rms": 0.66
+    },
+    "tobillo_pitch_izq": {
+     "w_p995": 4.94,
+     "w_max": 5.14,
+     "w_rms": 1.79
+    },
+    "tobillo_roll_izq": {
+     "w_p995": 2.59,
+     "w_max": 3.48,
+     "w_rms": 1.21
+    },
+    "cintura_roll": {
+     "w_p995": 0.63,
+     "w_max": 0.98,
+     "w_rms": 0.23
+    },
+    "cintura_yaw": {
+     "w_p995": 1.64,
+     "w_max": 2.0,
+     "w_rms": 0.7
+    },
+    "cuello_yaw": {
+     "w_p995": 0.01,
+     "w_max": 0.01,
+     "w_rms": 0.0
+    },
+    "cuello_pitch": {
+     "w_p995": 0.02,
+     "w_max": 0.02,
+     "w_rms": 0.01
+    },
+    "hombro_pitch_der": {
+     "w_p995": 0.72,
+     "w_max": 0.95,
+     "w_rms": 0.31
+    },
+    "hombro_roll_der": {
+     "w_p995": 1.55,
+     "w_max": 1.62,
+     "w_rms": 0.78
+    },
+    "hombro_yaw_der": {
+     "w_p995": 0.93,
+     "w_max": 1.1,
+     "w_rms": 0.5
+    },
+    "codo_pitch_der": {
+     "w_p995": 0.71,
+     "w_max": 0.95,
+     "w_rms": 0.28
+    },
+    "muneca_roll_der": {
+     "w_p995": 0.12,
+     "w_max": 0.22,
+     "w_rms": 0.02
+    },
+    "muneca_pitch_der": {
+     "w_p995": 0.36,
+     "w_max": 0.85,
+     "w_rms": 0.11
+    },
+    "muneca_yaw_der": {
+     "w_p995": 0.82,
+     "w_max": 0.98,
+     "w_rms": 0.21
+    },
+    "hombro_pitch_izq": {
+     "w_p995": 2.31,
+     "w_max": 2.56,
+     "w_rms": 0.99
+    },
+    "hombro_roll_izq": {
+     "w_p995": 2.12,
+     "w_max": 2.72,
+     "w_rms": 1.11
+    },
+    "hombro_yaw_izq": {
+     "w_p995": 0.88,
+     "w_max": 1.01,
+     "w_rms": 0.33
+    },
+    "codo_pitch_izq": {
+     "w_p995": 1.69,
+     "w_max": 1.98,
+     "w_rms": 0.86
+    },
+    "muneca_roll_izq": {
+     "w_p995": 0.41,
+     "w_max": 0.48,
+     "w_rms": 0.08
+    },
+    "muneca_pitch_izq": {
+     "w_p995": 1.58,
+     "w_max": 1.69,
+     "w_rms": 0.48
+    },
+    "muneca_yaw_izq": {
+     "w_p995": 1.11,
+     "w_max": 1.55,
+     "w_rms": 0.24
+    }
+   },
+   "tobillo_motores": {
+    "gim_sup_der": {
+     "w_p995": 4.86,
+     "w_max": 5.53
+    },
+    "gim_inf_der": {
+     "w_p995": 5.43,
+     "w_max": 5.54
+    },
+    "gim_sup_izq": {
+     "w_p995": 3.99,
+     "w_max": 5.82
+    },
+    "gim_inf_izq": {
+     "w_p995": 5.54,
+     "w_max": 5.56
+    }
+   }
+  },
+  "P1-Terreno-Brazos@0.5:empujon_frente_8.25": {
+   "ok": true,
+   "dist": 14.7,
+   "t": 30.0,
+   "v_media": 0.53,
+   "art": {
+    "cadera_pitch_der": {
+     "w_p995": 1.97,
+     "w_max": 2.21,
+     "w_rms": 0.95
+    },
+    "cadera_roll_der": {
+     "w_p995": 1.13,
+     "w_max": 1.35,
+     "w_rms": 0.34
+    },
+    "cadera_yaw_der": {
+     "w_p995": 1.76,
+     "w_max": 2.34,
+     "w_rms": 0.65
+    },
+    "rodilla_pitch_der": {
+     "w_p995": 7.69,
+     "w_max": 8.2,
+     "w_rms": 2.51
+    },
+    "tobillo_pitch_der": {
+     "w_p995": 3.85,
+     "w_max": 4.28,
+     "w_rms": 1.39
+    },
+    "tobillo_roll_der": {
+     "w_p995": 3.36,
+     "w_max": 3.7,
+     "w_rms": 1.02
+    },
+    "cadera_pitch_izq": {
+     "w_p995": 0.71,
+     "w_max": 0.78,
+     "w_rms": 0.34
+    },
+    "cadera_roll_izq": {
+     "w_p995": 0.95,
+     "w_max": 1.33,
+     "w_rms": 0.4
+    },
+    "cadera_yaw_izq": {
+     "w_p995": 1.75,
+     "w_max": 1.93,
+     "w_rms": 0.79
+    },
+    "rodilla_pitch_izq": {
+     "w_p995": 1.85,
+     "w_max": 2.35,
+     "w_rms": 0.67
+    },
+    "tobillo_pitch_izq": {
+     "w_p995": 4.92,
+     "w_max": 5.18,
+     "w_rms": 1.79
+    },
+    "tobillo_roll_izq": {
+     "w_p995": 2.56,
+     "w_max": 2.98,
+     "w_rms": 1.2
+    },
+    "cintura_roll": {
+     "w_p995": 0.66,
+     "w_max": 0.98,
+     "w_rms": 0.23
+    },
+    "cintura_yaw": {
+     "w_p995": 1.63,
+     "w_max": 1.95,
+     "w_rms": 0.7
+    },
+    "cuello_yaw": {
+     "w_p995": 0.01,
+     "w_max": 0.01,
+     "w_rms": 0.0
+    },
+    "cuello_pitch": {
+     "w_p995": 0.02,
+     "w_max": 0.03,
+     "w_rms": 0.01
+    },
+    "hombro_pitch_der": {
+     "w_p995": 0.72,
+     "w_max": 0.95,
+     "w_rms": 0.31
+    },
+    "hombro_roll_der": {
+     "w_p995": 1.54,
+     "w_max": 1.62,
+     "w_rms": 0.78
+    },
+    "hombro_yaw_der": {
+     "w_p995": 0.95,
+     "w_max": 1.08,
+     "w_rms": 0.5
+    },
+    "codo_pitch_der": {
+     "w_p995": 0.71,
+     "w_max": 0.95,
+     "w_rms": 0.28
+    },
+    "muneca_roll_der": {
+     "w_p995": 0.11,
+     "w_max": 0.21,
+     "w_rms": 0.02
+    },
+    "muneca_pitch_der": {
+     "w_p995": 0.36,
+     "w_max": 0.68,
+     "w_rms": 0.1
+    },
+    "muneca_yaw_der": {
+     "w_p995": 0.81,
+     "w_max": 0.96,
+     "w_rms": 0.21
+    },
+    "hombro_pitch_izq": {
+     "w_p995": 2.33,
+     "w_max": 2.82,
+     "w_rms": 0.99
+    },
+    "hombro_roll_izq": {
+     "w_p995": 2.11,
+     "w_max": 2.17,
+     "w_rms": 1.11
+    },
+    "hombro_yaw_izq": {
+     "w_p995": 0.87,
+     "w_max": 1.01,
+     "w_rms": 0.33
+    },
+    "codo_pitch_izq": {
+     "w_p995": 1.69,
+     "w_max": 1.98,
+     "w_rms": 0.85
+    },
+    "muneca_roll_izq": {
+     "w_p995": 0.4,
+     "w_max": 0.47,
+     "w_rms": 0.08
+    },
+    "muneca_pitch_izq": {
+     "w_p995": 1.54,
+     "w_max": 1.81,
+     "w_rms": 0.48
+    },
+    "muneca_yaw_izq": {
+     "w_p995": 1.08,
+     "w_max": 1.55,
+     "w_rms": 0.24
+    }
+   },
+   "tobillo_motores": {
+    "gim_sup_der": {
+     "w_p995": 4.85,
+     "w_max": 5.53
+    },
+    "gim_inf_der": {
+     "w_p995": 5.44,
+     "w_max": 5.54
+    },
+    "gim_sup_izq": {
+     "w_p995": 3.93,
+     "w_max": 4.62
+    },
+    "gim_inf_izq": {
+     "w_p995": 5.54,
+     "w_max": 5.55
+    }
+   }
+  },
+  "P1-Terreno-Brazos@0.5:empujon_lado_8.0": {
+   "ok": true,
+   "dist": 12.08,
+   "t": 30.0,
+   "v_media": 0.43,
+   "art": {
+    "cadera_pitch_der": {
+     "w_p995": 2.03,
+     "w_max": 2.21,
+     "w_rms": 0.87
+    },
+    "cadera_roll_der": {
+     "w_p995": 1.01,
+     "w_max": 1.32,
+     "w_rms": 0.29
+    },
+    "cadera_yaw_der": {
+     "w_p995": 1.99,
+     "w_max": 2.34,
+     "w_rms": 0.66
+    },
+    "rodilla_pitch_der": {
+     "w_p995": 6.67,
+     "w_max": 7.54,
+     "w_rms": 2.0
+    },
+    "tobillo_pitch_der": {
+     "w_p995": 3.57,
+     "w_max": 3.96,
+     "w_rms": 1.18
+    },
+    "tobillo_roll_der": {
+     "w_p995": 3.39,
+     "w_max": 3.73,
+     "w_rms": 1.01
+    },
+    "cadera_pitch_izq": {
+     "w_p995": 0.74,
+     "w_max": 0.84,
+     "w_rms": 0.3
+    },
+    "cadera_roll_izq": {
+     "w_p995": 1.05,
+     "w_max": 1.33,
+     "w_rms": 0.36
+    },
+    "cadera_yaw_izq": {
+     "w_p995": 1.83,
+     "w_max": 2.19,
+     "w_rms": 0.64
+    },
+    "rodilla_pitch_izq": {
+     "w_p995": 2.23,
+     "w_max": 2.98,
+     "w_rms": 0.77
+    },
+    "tobillo_pitch_izq": {
+     "w_p995": 4.54,
+     "w_max": 5.16,
+     "w_rms": 1.72
+    },
+    "tobillo_roll_izq": {
+     "w_p995": 2.66,
+     "w_max": 3.0,
+     "w_rms": 1.12
+    },
+    "cintura_roll": {
+     "w_p995": 0.8,
+     "w_max": 0.98,
+     "w_rms": 0.26
+    },
+    "cintura_yaw": {
+     "w_p995": 1.72,
+     "w_max": 1.95,
+     "w_rms": 0.74
+    },
+    "cuello_yaw": {
+     "w_p995": 0.01,
+     "w_max": 0.01,
+     "w_rms": 0.0
+    },
+    "cuello_pitch": {
+     "w_p995": 0.02,
+     "w_max": 0.02,
+     "w_rms": 0.01
+    },
+    "hombro_pitch_der": {
+     "w_p995": 0.76,
+     "w_max": 0.95,
+     "w_rms": 0.27
+    },
+    "hombro_roll_der": {
+     "w_p995": 1.6,
+     "w_max": 1.72,
+     "w_rms": 0.78
+    },
+    "hombro_yaw_der": {
+     "w_p995": 0.98,
+     "w_max": 1.1,
+     "w_rms": 0.47
+    },
+    "codo_pitch_der": {
+     "w_p995": 0.78,
+     "w_max": 0.99,
+     "w_rms": 0.32
+    },
+    "muneca_roll_der": {
+     "w_p995": 0.15,
+     "w_max": 0.25,
+     "w_rms": 0.03
+    },
+    "muneca_pitch_der": {
+     "w_p995": 0.47,
+     "w_max": 0.68,
+     "w_rms": 0.12
+    },
+    "muneca_yaw_der": {
+     "w_p995": 0.75,
+     "w_max": 0.95,
+     "w_rms": 0.16
+    },
+    "hombro_pitch_izq": {
+     "w_p995": 2.38,
+     "w_max": 2.56,
+     "w_rms": 1.02
+    },
+    "hombro_roll_izq": {
+     "w_p995": 2.1,
+     "w_max": 2.2,
+     "w_rms": 0.95
+    },
+    "hombro_yaw_izq": {
+     "w_p995": 0.96,
+     "w_max": 1.13,
+     "w_rms": 0.34
+    },
+    "codo_pitch_izq": {
+     "w_p995": 1.84,
+     "w_max": 2.12,
+     "w_rms": 0.7
+    },
+    "muneca_roll_izq": {
+     "w_p995": 0.35,
+     "w_max": 0.49,
+     "w_rms": 0.06
+    },
+    "muneca_pitch_izq": {
+     "w_p995": 1.07,
+     "w_max": 1.56,
+     "w_rms": 0.36
+    },
+    "muneca_yaw_izq": {
+     "w_p995": 1.3,
+     "w_max": 1.55,
+     "w_rms": 0.22
+    }
+   },
+   "tobillo_motores": {
+    "gim_sup_der": {
+     "w_p995": 5.15,
+     "w_max": 5.53
+    },
+    "gim_inf_der": {
+     "w_p995": 5.49,
+     "w_max": 5.95
+    },
+    "gim_sup_izq": {
+     "w_p995": 3.99,
+     "w_max": 5.18
+    },
+    "gim_inf_izq": {
+     "w_p995": 5.54,
+     "w_max": 5.57
+    }
+   }
+  },
+  "P1-Terreno-Brazos@0.5:empujon_lado_8.25": {
+   "ok": true,
+   "dist": 11.94,
+   "t": 30.0,
+   "v_media": 0.43,
+   "art": {
+    "cadera_pitch_der": {
+     "w_p995": 1.98,
+     "w_max": 2.21,
+     "w_rms": 0.85
+    },
+    "cadera_roll_der": {
+     "w_p995": 1.04,
+     "w_max": 1.37,
+     "w_rms": 0.3
+    },
+    "cadera_yaw_der": {
+     "w_p995": 2.05,
+     "w_max": 2.34,
+     "w_rms": 0.68
+    },
+    "rodilla_pitch_der": {
+     "w_p995": 6.67,
+     "w_max": 7.54,
+     "w_rms": 1.95
+    },
+    "tobillo_pitch_der": {
+     "w_p995": 3.55,
+     "w_max": 3.93,
+     "w_rms": 1.16
+    },
+    "tobillo_roll_der": {
+     "w_p995": 3.31,
+     "w_max": 3.72,
+     "w_rms": 0.99
+    },
+    "cadera_pitch_izq": {
+     "w_p995": 0.73,
+     "w_max": 0.78,
+     "w_rms": 0.3
+    },
+    "cadera_roll_izq": {
+     "w_p995": 0.99,
+     "w_max": 1.33,
+     "w_rms": 0.35
+    },
+    "cadera_yaw_izq": {
+     "w_p995": 1.74,
+     "w_max": 2.01,
+     "w_rms": 0.59
+    },
+    "rodilla_pitch_izq": {
+     "w_p995": 2.23,
+     "w_max": 3.0,
+     "w_rms": 0.81
+    },
+    "tobillo_pitch_izq": {
+     "w_p995": 4.52,
+     "w_max": 4.89,
+     "w_rms": 1.65
+    },
+    "tobillo_roll_izq": {
+     "w_p995": 2.61,
+     "w_max": 2.98,
+     "w_rms": 1.09
+    },
+    "cintura_roll": {
+     "w_p995": 0.77,
+     "w_max": 1.04,
+     "w_rms": 0.26
+    },
+    "cintura_yaw": {
+     "w_p995": 1.65,
+     "w_max": 1.95,
+     "w_rms": 0.73
+    },
+    "cuello_yaw": {
+     "w_p995": 0.01,
+     "w_max": 0.01,
+     "w_rms": 0.0
+    },
+    "cuello_pitch": {
+     "w_p995": 0.02,
+     "w_max": 0.02,
+     "w_rms": 0.01
+    },
+    "hombro_pitch_der": {
+     "w_p995": 0.81,
+     "w_max": 0.97,
+     "w_rms": 0.29
+    },
+    "hombro_roll_der": {
+     "w_p995": 1.61,
+     "w_max": 2.04,
+     "w_rms": 0.79
+    },
+    "hombro_yaw_der": {
+     "w_p995": 0.94,
+     "w_max": 1.08,
+     "w_rms": 0.47
+    },
+    "codo_pitch_der": {
+     "w_p995": 0.76,
+     "w_max": 0.95,
+     "w_rms": 0.31
+    },
+    "muneca_roll_der": {
+     "w_p995": 0.16,
+     "w_max": 0.24,
+     "w_rms": 0.03
+    },
+    "muneca_pitch_der": {
+     "w_p995": 0.43,
+     "w_max": 0.73,
+     "w_rms": 0.12
+    },
+    "muneca_yaw_der": {
+     "w_p995": 0.76,
+     "w_max": 1.01,
+     "w_rms": 0.16
+    },
+    "hombro_pitch_izq": {
+     "w_p995": 2.41,
+     "w_max": 2.57,
+     "w_rms": 1.02
+    },
+    "hombro_roll_izq": {
+     "w_p995": 2.09,
+     "w_max": 2.17,
+     "w_rms": 0.93
+    },
+    "hombro_yaw_izq": {
+     "w_p995": 0.9,
+     "w_max": 1.22,
+     "w_rms": 0.32
+    },
+    "codo_pitch_izq": {
+     "w_p995": 1.85,
+     "w_max": 2.17,
+     "w_rms": 0.69
+    },
+    "muneca_roll_izq": {
+     "w_p995": 0.36,
+     "w_max": 0.5,
+     "w_rms": 0.07
+    },
+    "muneca_pitch_izq": {
+     "w_p995": 1.06,
+     "w_max": 1.56,
+     "w_rms": 0.34
+    },
+    "muneca_yaw_izq": {
+     "w_p995": 1.29,
+     "w_max": 1.55,
+     "w_rms": 0.21
+    }
+   },
+   "tobillo_motores": {
+    "gim_sup_der": {
+     "w_p995": 5.26,
+     "w_max": 5.53
+    },
+    "gim_inf_der": {
+     "w_p995": 5.49,
+     "w_max": 6.22
+    },
+    "gim_sup_izq": {
+     "w_p995": 3.95,
+     "w_max": 4.62
+    },
+    "gim_inf_izq": {
+     "w_p995": 5.54,
+     "w_max": 5.55
+    }
+   }
+  },
+  "P1-Terreno-Carga@0.5:carga": {
+   "ok": true,
+   "dist": 14.12,
+   "t": 30.0,
+   "v_media": 0.5,
+   "art": {
+    "cadera_pitch_der": {
+     "w_p995": 1.55,
+     "w_max": 1.8,
+     "w_rms": 0.66
+    },
+    "cadera_roll_der": {
+     "w_p995": 0.94,
+     "w_max": 0.98,
+     "w_rms": 0.4
+    },
+    "cadera_yaw_der": {
+     "w_p995": 1.13,
+     "w_max": 1.33,
+     "w_rms": 0.51
+    },
+    "rodilla_pitch_der": {
+     "w_p995": 3.94,
+     "w_max": 4.29,
+     "w_rms": 1.53
+    },
+    "tobillo_pitch_der": {
+     "w_p995": 2.22,
+     "w_max": 2.41,
+     "w_rms": 0.73
+    },
+    "tobillo_roll_der": {
+     "w_p995": 2.17,
+     "w_max": 2.53,
+     "w_rms": 0.62
+    },
+    "cadera_pitch_izq": {
+     "w_p995": 2.09,
+     "w_max": 2.14,
+     "w_rms": 0.91
+    },
+    "cadera_roll_izq": {
+     "w_p995": 0.99,
+     "w_max": 1.06,
+     "w_rms": 0.43
+    },
+    "cadera_yaw_izq": {
+     "w_p995": 0.88,
+     "w_max": 1.24,
+     "w_rms": 0.4
+    },
+    "rodilla_pitch_izq": {
+     "w_p995": 5.02,
+     "w_max": 5.13,
+     "w_rms": 2.23
+    },
+    "tobillo_pitch_izq": {
+     "w_p995": 3.25,
+     "w_max": 3.45,
+     "w_rms": 0.91
+    },
+    "tobillo_roll_izq": {
+     "w_p995": 2.24,
+     "w_max": 2.52,
+     "w_rms": 0.79
+    },
+    "cintura_roll": {
+     "w_p995": 0.57,
+     "w_max": 0.68,
+     "w_rms": 0.25
+    },
+    "cintura_yaw": {
+     "w_p995": 0.32,
+     "w_max": 0.4,
+     "w_rms": 0.16
+    },
+    "cuello_yaw": {
+     "w_p995": 0.01,
+     "w_max": 0.01,
+     "w_rms": 0.0
+    },
+    "cuello_pitch": {
+     "w_p995": 0.02,
+     "w_max": 0.02,
+     "w_rms": 0.01
+    },
+    "hombro_pitch_der": {
+     "w_p995": 0.06,
+     "w_max": 0.09,
+     "w_rms": 0.03
+    },
+    "hombro_roll_der": {
+     "w_p995": 0.33,
+     "w_max": 0.43,
+     "w_rms": 0.2
+    },
+    "hombro_yaw_der": {
+     "w_p995": 0.06,
+     "w_max": 0.13,
+     "w_rms": 0.03
+    },
+    "codo_pitch_der": {
+     "w_p995": 0.06,
+     "w_max": 0.08,
+     "w_rms": 0.02
+    },
+    "muneca_roll_der": {
+     "w_p995": 0.08,
+     "w_max": 0.08,
+     "w_rms": 0.05
+    },
+    "muneca_pitch_der": {
+     "w_p995": 0.37,
+     "w_max": 0.69,
+     "w_rms": 0.15
+    },
+    "muneca_yaw_der": {
+     "w_p995": 0.33,
+     "w_max": 0.41,
+     "w_rms": 0.23
+    },
+    "hombro_pitch_izq": {
+     "w_p995": 0.06,
+     "w_max": 0.08,
+     "w_rms": 0.02
+    },
+    "hombro_roll_izq": {
+     "w_p995": 0.33,
+     "w_max": 0.41,
+     "w_rms": 0.21
+    },
+    "hombro_yaw_izq": {
+     "w_p995": 0.08,
+     "w_max": 0.09,
+     "w_rms": 0.04
+    },
+    "codo_pitch_izq": {
+     "w_p995": 0.05,
+     "w_max": 0.07,
+     "w_rms": 0.01
+    },
+    "muneca_roll_izq": {
+     "w_p995": 0.09,
+     "w_max": 0.1,
+     "w_rms": 0.06
+    },
+    "muneca_pitch_izq": {
+     "w_p995": 0.32,
+     "w_max": 0.63,
+     "w_rms": 0.13
+    },
+    "muneca_yaw_izq": {
+     "w_p995": 0.43,
+     "w_max": 0.44,
+     "w_rms": 0.25
+    }
+   },
+   "tobillo_motores": {
+    "gim_sup_der": {
+     "w_p995": 3.79,
+     "w_max": 4.32
+    },
+    "gim_inf_der": {
+     "w_p995": 2.52,
+     "w_max": 3.15
+    },
+    "gim_sup_izq": {
+     "w_p995": 2.65,
+     "w_max": 3.17
+    },
+    "gim_inf_izq": {
+     "w_p995": 4.51,
+     "w_max": 4.92
+    }
+   }
+  },
+  "P1-Terreno-Carga@0.5:cursocarga": {
+   "ok": true,
+   "dist": 13.86,
+   "t": 30.0,
+   "v_media": 0.49,
+   "art": {
+    "cadera_pitch_der": {
+     "w_p995": 1.98,
+     "w_max": 3.3,
+     "w_rms": 0.7
+    },
+    "cadera_roll_der": {
+     "w_p995": 1.0,
+     "w_max": 1.32,
+     "w_rms": 0.42
+    },
+    "cadera_yaw_der": {
+     "w_p995": 1.34,
+     "w_max": 3.68,
+     "w_rms": 0.46
+    },
+    "rodilla_pitch_der": {
+     "w_p995": 5.01,
+     "w_max": 8.73,
+     "w_rms": 1.63
+    },
+    "tobillo_pitch_der": {
+     "w_p995": 3.07,
+     "w_max": 4.31,
+     "w_rms": 0.82
+    },
+    "tobillo_roll_der": {
+     "w_p995": 1.98,
+     "w_max": 2.84,
+     "w_rms": 0.72
+    },
+    "cadera_pitch_izq": {
+     "w_p995": 2.17,
+     "w_max": 2.67,
+     "w_rms": 0.92
+    },
+    "cadera_roll_izq": {
+     "w_p995": 1.08,
+     "w_max": 1.61,
+     "w_rms": 0.45
+    },
+    "cadera_yaw_izq": {
+     "w_p995": 1.53,
+     "w_max": 2.61,
+     "w_rms": 0.43
+    },
+    "rodilla_pitch_izq": {
+     "w_p995": 5.27,
+     "w_max": 7.34,
+     "w_rms": 2.25
+    },
+    "tobillo_pitch_izq": {
+     "w_p995": 3.31,
+     "w_max": 5.09,
+     "w_rms": 0.94
+    },
+    "tobillo_roll_izq": {
+     "w_p995": 2.35,
+     "w_max": 4.1,
+     "w_rms": 0.75
+    },
+    "cintura_roll": {
+     "w_p995": 0.63,
+     "w_max": 1.23,
+     "w_rms": 0.26
+    },
+    "cintura_yaw": {
+     "w_p995": 0.35,
+     "w_max": 0.46,
+     "w_rms": 0.16
+    },
+    "cuello_yaw": {
+     "w_p995": 0.01,
+     "w_max": 0.01,
+     "w_rms": 0.0
+    },
+    "cuello_pitch": {
+     "w_p995": 0.02,
+     "w_max": 0.04,
+     "w_rms": 0.01
+    },
+    "hombro_pitch_der": {
+     "w_p995": 0.07,
+     "w_max": 0.09,
+     "w_rms": 0.03
+    },
+    "hombro_roll_der": {
+     "w_p995": 0.37,
+     "w_max": 0.46,
+     "w_rms": 0.2
+    },
+    "hombro_yaw_der": {
+     "w_p995": 0.11,
+     "w_max": 0.17,
+     "w_rms": 0.03
+    },
+    "codo_pitch_der": {
+     "w_p995": 0.06,
+     "w_max": 0.08,
+     "w_rms": 0.02
+    },
+    "muneca_roll_der": {
+     "w_p995": 0.1,
+     "w_max": 0.13,
+     "w_rms": 0.05
+    },
+    "muneca_pitch_der": {
+     "w_p995": 0.38,
+     "w_max": 0.7,
+     "w_rms": 0.16
+    },
+    "muneca_yaw_der": {
+     "w_p995": 0.43,
+     "w_max": 0.55,
+     "w_rms": 0.23
+    },
+    "hombro_pitch_izq": {
+     "w_p995": 0.07,
+     "w_max": 0.08,
+     "w_rms": 0.02
+    },
+    "hombro_roll_izq": {
+     "w_p995": 0.37,
+     "w_max": 0.46,
+     "w_rms": 0.21
+    },
+    "hombro_yaw_izq": {
+     "w_p995": 0.09,
+     "w_max": 0.14,
+     "w_rms": 0.04
+    },
+    "codo_pitch_izq": {
+     "w_p995": 0.05,
+     "w_max": 0.07,
+     "w_rms": 0.01
+    },
+    "muneca_roll_izq": {
+     "w_p995": 0.11,
+     "w_max": 0.17,
+     "w_rms": 0.06
+    },
+    "muneca_pitch_izq": {
+     "w_p995": 0.48,
+     "w_max": 0.64,
+     "w_rms": 0.14
+    },
+    "muneca_yaw_izq": {
+     "w_p995": 0.49,
+     "w_max": 0.53,
+     "w_rms": 0.25
+    }
+   },
+   "tobillo_motores": {
+    "gim_sup_der": {
+     "w_p995": 3.79,
+     "w_max": 5.55
+    },
+    "gim_inf_der": {
+     "w_p995": 3.88,
+     "w_max": 6.3
+    },
+    "gim_sup_izq": {
+     "w_p995": 3.77,
+     "w_max": 5.27
+    },
+    "gim_inf_izq": {
+     "w_p995": 4.85,
+     "w_max": 7.89
+    }
+   }
+  },
+  "P1-Velocidad-Brazos@2.0:plano": {
+   "ok": true,
+   "dist": 51.55,
+   "t": 30.0,
+   "v_media": 1.84,
+   "art": {
+    "cadera_pitch_der": {
+     "w_p995": 3.01,
+     "w_max": 3.97,
+     "w_rms": 1.81
+    },
+    "cadera_roll_der": {
+     "w_p995": 1.52,
+     "w_max": 2.2,
+     "w_rms": 0.7
+    },
+    "cadera_yaw_der": {
+     "w_p995": 3.0,
+     "w_max": 3.95,
+     "w_rms": 0.88
+    },
+    "rodilla_pitch_der": {
+     "w_p995": 8.33,
+     "w_max": 9.73,
+     "w_rms": 2.49
+    },
+    "tobillo_pitch_der": {
+     "w_p995": 5.62,
+     "w_max": 5.68,
+     "w_rms": 2.43
+    },
+    "tobillo_roll_der": {
+     "w_p995": 4.2,
+     "w_max": 4.4,
+     "w_rms": 1.92
+    },
+    "cadera_pitch_izq": {
+     "w_p995": 2.68,
+     "w_max": 2.93,
+     "w_rms": 1.53
+    },
+    "cadera_roll_izq": {
+     "w_p995": 1.54,
+     "w_max": 2.18,
+     "w_rms": 0.75
+    },
+    "cadera_yaw_izq": {
+     "w_p995": 2.18,
+     "w_max": 3.1,
+     "w_rms": 0.81
+    },
+    "rodilla_pitch_izq": {
+     "w_p995": 3.4,
+     "w_max": 3.77,
+     "w_rms": 1.8
+    },
+    "tobillo_pitch_izq": {
+     "w_p995": 5.23,
+     "w_max": 5.97,
+     "w_rms": 2.3
+    },
+    "tobillo_roll_izq": {
+     "w_p995": 4.05,
+     "w_max": 4.6,
+     "w_rms": 1.31
+    },
+    "cintura_roll": {
+     "w_p995": 1.51,
+     "w_max": 1.7,
+     "w_rms": 0.78
+    },
+    "cintura_yaw": {
+     "w_p995": 3.15,
+     "w_max": 3.78,
+     "w_rms": 1.92
+    },
+    "cuello_yaw": {
+     "w_p995": 0.02,
+     "w_max": 0.02,
+     "w_rms": 0.01
+    },
+    "cuello_pitch": {
+     "w_p995": 0.02,
+     "w_max": 0.03,
+     "w_rms": 0.01
+    },
+    "hombro_pitch_der": {
+     "w_p995": 3.82,
+     "w_max": 5.81,
+     "w_rms": 2.36
+    },
+    "hombro_roll_der": {
+     "w_p995": 3.51,
+     "w_max": 3.73,
+     "w_rms": 1.51
+    },
+    "hombro_yaw_der": {
+     "w_p995": 3.57,
+     "w_max": 3.99,
+     "w_rms": 1.8
+    },
+    "codo_pitch_der": {
+     "w_p995": 3.87,
+     "w_max": 4.22,
+     "w_rms": 1.89
+    },
+    "muneca_roll_der": {
+     "w_p995": 0.5,
+     "w_max": 0.89,
+     "w_rms": 0.09
+    },
+    "muneca_pitch_der": {
+     "w_p995": 2.13,
+     "w_max": 4.6,
+     "w_rms": 0.67
+    },
+    "muneca_yaw_der": {
+     "w_p995": 1.64,
+     "w_max": 4.36,
+     "w_rms": 0.37
+    },
+    "hombro_pitch_izq": {
+     "w_p995": 5.13,
+     "w_max": 6.29,
+     "w_rms": 2.7
+    },
+    "hombro_roll_izq": {
+     "w_p995": 5.83,
+     "w_max": 6.05,
+     "w_rms": 3.14
+    },
+    "hombro_yaw_izq": {
+     "w_p995": 3.29,
+     "w_max": 3.66,
+     "w_rms": 1.19
+    },
+    "codo_pitch_izq": {
+     "w_p995": 5.43,
+     "w_max": 5.73,
+     "w_rms": 2.79
+    },
+    "muneca_roll_izq": {
+     "w_p995": 1.09,
+     "w_max": 1.86,
+     "w_rms": 0.18
+    },
+    "muneca_pitch_izq": {
+     "w_p995": 3.52,
+     "w_max": 5.25,
+     "w_rms": 1.29
+    },
+    "muneca_yaw_izq": {
+     "w_p995": 0.79,
+     "w_max": 2.12,
+     "w_rms": 0.26
+    }
+   },
+   "tobillo_motores": {
+    "gim_sup_der": {
+     "w_p995": 7.31,
+     "w_max": 8.17
+    },
+    "gim_inf_der": {
+     "w_p995": 5.82,
+     "w_max": 7.56
+    },
+    "gim_sup_izq": {
+     "w_p995": 8.99,
+     "w_max": 10.35
+    },
+    "gim_inf_izq": {
+     "w_p995": 5.52,
+     "w_max": 5.53
+    }
+   }
+  },
+  "P1-Velocidad-Brazos@2.35:plano": {
+   "ok": true,
+   "dist": 57.11,
+   "t": 30.0,
+   "v_media": 2.04,
+   "art": {
+    "cadera_pitch_der": {
+     "w_p995": 3.47,
+     "w_max": 4.06,
+     "w_rms": 2.09
+    },
+    "cadera_roll_der": {
+     "w_p995": 1.54,
+     "w_max": 2.34,
+     "w_rms": 0.71
+    },
+    "cadera_yaw_der": {
+     "w_p995": 3.89,
+     "w_max": 4.27,
+     "w_rms": 1.19
+    },
+    "rodilla_pitch_der": {
+     "w_p995": 9.18,
+     "w_max": 9.87,
+     "w_rms": 2.97
+    },
+    "tobillo_pitch_der": {
+     "w_p995": 5.54,
+     "w_max": 5.93,
+     "w_rms": 2.75
+    },
+    "tobillo_roll_der": {
+     "w_p995": 4.45,
+     "w_max": 4.61,
+     "w_rms": 1.85
+    },
+    "cadera_pitch_izq": {
+     "w_p995": 3.1,
+     "w_max": 3.36,
+     "w_rms": 1.81
+    },
+    "cadera_roll_izq": {
+     "w_p995": 1.64,
+     "w_max": 2.2,
+     "w_rms": 0.69
+    },
+    "cadera_yaw_izq": {
+     "w_p995": 2.42,
+     "w_max": 3.17,
+     "w_rms": 1.08
+    },
+    "rodilla_pitch_izq": {
+     "w_p995": 3.77,
+     "w_max": 3.88,
+     "w_rms": 1.84
+    },
+    "tobillo_pitch_izq": {
+     "w_p995": 5.63,
+     "w_max": 5.93,
+     "w_rms": 2.63
+    },
+    "tobillo_roll_izq": {
+     "w_p995": 4.33,
+     "w_max": 4.79,
+     "w_rms": 1.28
+    },
+    "cintura_roll": {
+     "w_p995": 1.54,
+     "w_max": 1.68,
+     "w_rms": 0.68
+    },
+    "cintura_yaw": {
+     "w_p995": 3.77,
+     "w_max": 4.16,
+     "w_rms": 2.17
+    },
+    "cuello_yaw": {
+     "w_p995": 0.02,
+     "w_max": 0.02,
+     "w_rms": 0.01
+    },
+    "cuello_pitch": {
+     "w_p995": 0.03,
+     "w_max": 0.03,
+     "w_rms": 0.01
+    },
+    "hombro_pitch_der": {
+     "w_p995": 4.56,
+     "w_max": 6.43,
+     "w_rms": 2.9
+    },
+    "hombro_roll_der": {
+     "w_p995": 4.4,
+     "w_max": 4.47,
+     "w_rms": 2.06
+    },
+    "hombro_yaw_der": {
+     "w_p995": 3.53,
+     "w_max": 4.18,
+     "w_rms": 1.78
+    },
+    "codo_pitch_der": {
+     "w_p995": 5.04,
+     "w_max": 5.47,
+     "w_rms": 2.11
+    },
+    "muneca_roll_der": {
+     "w_p995": 0.82,
+     "w_max": 1.9,
+     "w_rms": 0.16
+    },
+    "muneca_pitch_der": {
+     "w_p995": 3.1,
+     "w_max": 5.96,
+     "w_rms": 1.02
+    },
+    "muneca_yaw_der": {
+     "w_p995": 1.62,
+     "w_max": 4.26,
+     "w_rms": 0.33
+    },
+    "hombro_pitch_izq": {
+     "w_p995": 5.43,
+     "w_max": 6.6,
+     "w_rms": 3.21
+    },
+    "hombro_roll_izq": {
+     "w_p995": 6.37,
+     "w_max": 6.52,
+     "w_rms": 3.39
+    },
+    "hombro_yaw_izq": {
+     "w_p995": 3.84,
+     "w_max": 4.22,
+     "w_rms": 1.69
+    },
+    "codo_pitch_izq": {
+     "w_p995": 6.18,
+     "w_max": 6.38,
+     "w_rms": 3.12
+    },
+    "muneca_roll_izq": {
+     "w_p995": 1.14,
+     "w_max": 1.43,
+     "w_rms": 0.26
+    },
+    "muneca_pitch_izq": {
+     "w_p995": 5.33,
+     "w_max": 6.6,
+     "w_rms": 1.65
+    },
+    "muneca_yaw_izq": {
+     "w_p995": 2.28,
+     "w_max": 2.96,
+     "w_rms": 0.36
+    }
+   },
+   "tobillo_motores": {
+    "gim_sup_der": {
+     "w_p995": 7.62,
+     "w_max": 8.77
+    },
+    "gim_inf_der": {
+     "w_p995": 7.25,
+     "w_max": 8.53
+    },
+    "gim_sup_izq": {
+     "w_p995": 10.37,
+     "w_max": 10.98
+    },
+    "gim_inf_izq": {
+     "w_p995": 5.52,
+     "w_max": 5.53
+    }
+   }
+  }
+ }
+}

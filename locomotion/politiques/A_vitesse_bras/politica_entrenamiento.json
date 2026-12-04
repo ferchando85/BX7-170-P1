@@ -1,0 +1,28 @@
+{
+ "inicio": "2026-11-12 11:48:00",
+ "estado": "terminado",
+ "gpu": "Tesla T4",
+ "driver": "580.178.04",
+ "compute_cap": "7.5",
+ "memoria": "15360 MiB",
+ "segundos": 4611,
+ "version_repo": "f497bc1",
+ "tarea": "P1-Velocidad-Brazos",
+ "robot_dir": "08-BX7-170-P1",
+ "referencia": null,
+ "versiones": "3.11.0 2.11.0+cu130 1.19.0 True",
+ "prueba_corta_s": 185,
+ "reanuda_desde": "model_12996.pt",
+ "num_envs": 2048,
+ "iteraciones_pedidas": 3000,
+ "entrenamiento_rc": 0,
+ "entrenamiento_s": 4340,
+ "cortado_por_tiempo": false,
+ "corrida": "2026-11-12_11-52-45",
+ "ultimo_checkpoint": "model_15995.pt",
+ "iteraciones_vistas": 15996,
+ "s_por_iteracion_media": 1.41,
+ "onnx": [
+  "2026-11-12_11-52-45.onnx"
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "pesos": "cache/modelos/kaggle_t4_80ep.pt",
+ "imagenes": 750,
+ "conf": 0.25,
+ "iou": 0.5,
+ "por_clase": {
+  "rodamiento_608": {
+   "piezas": 481,
+   "bien": 0.3119,
+   "no_vista": 0.5988,
+   "confundida": 0.0894,
+   "falsas_sobre_fondo": 161
+  },
+  "rodamiento_6204": {
+   "piezas": 854,
+   "bien": 0.8326,
+   "no_vista": 0.1628,
+   "confundida": 0.0047,
+   "falsas_sobre_fondo": 97
+  },
+  "tornillo_m5x16": {
+   "piezas": 329,
+   "bien": 0.5076,
+   "no_vista": 0.4711,
+   "confundida": 0.0213,
+   "falsas_sobre_fondo": 70
+  },
+  "tornillo_m8x30": {
+   "piezas": 1097,
+   "bien": 0.7402,
+   "no_vista": 0.2479,
+   "confundida": 0.0119,
+   "falsas_sobre_fondo": 129
+  },
+  "tuerca_m8": {
+   "piezas": 453,
+   "bien": 0.5232,
+   "no_vista": 0.4305,
+   "confundida": 0.0464,
+   "falsas_sobre_fondo": 73
+  },
+  "arandela_m8": {
+   "piezas": 182,
+   "bien": 0.5495,
+   "no_vista": 0.3901,
+   "confundida": 0.0604,
+   "falsas_sobre_fondo": 26
+  },
+  "polea_gt2_20t": {
+   "piezas": 657,
+   "bien": 0.7397,
+   "no_vista": 0.1948,
+   "confundida": 0.0654,
+   "falsas_sobre_fondo": 104
+  },
+  "acoplamiento_5_8": {
+   "piezas": 616,
+   "bien": 0.7386,
+   "no_vista": 0.1396,
+   "confundida": 0.1218,
+   "falsas_sobre_fondo": 82
+  },
+  "correa_gt2_200": {
+   "piezas": 168,
+   "bien": 0.8393,
+   "no_vista": 0.1548,
+   "confundida": 0.006,
+   "falsas_sobre_fondo": 28
+  },
+  "engranaje_m1_z20": {
+   "piezas": 612,
+   "bien": 0.7402,
+   "no_vista": 0.2239,
+   "confundida": 0.0359,
+   "falsas_sobre_fondo": 153
+  }
+ },
+ "pares_criticos": [
+  {
+   "par": "acoplamiento_5_8 / engranaje_m1_z20",
+   "intercambios": 61,
+   "frac_a_como_b": 0.0828,
+   "frac_b_como_a": 0.0163,
+   "peor": 0.0828
+  },
+  {
+   "par": "rodamiento_608 / polea_gt2_20t",
+   "intercambios": 23,
+   "frac_a_como_b": 0.0374,
+   "frac_b_como_a": 0.0076,
+   "peor": 0.0374
+  },
+  {
+   "par": "polea_gt2_20t / acoplamiento_5_8",
+   "intercambios": 33,
+   "frac_a_como_b": 0.0183,
+   "frac_b_como_a": 0.0341,
+   "peor": 0.0341
+  },
+  {
+   "par": "rodamiento_608 / arandela_m8",
+   "intercambios": 8,
+   "frac_a_como_b": 0.0042,
+   "frac_b_como_a": 0.033,
+   "peor": 0.033
+  },
+  {
+   "par": "polea_gt2_20t / engranaje_m1_z20",
+   "intercambios": 28,
+   "frac_a_como_b": 0.032,
+   "frac_b_como_a": 0.0114,
+   "peor": 0.032
+  },
+  {
+   "par": "rodamiento_608 / engranaje_m1_z20",
+   "intercambios": 17,
+   "frac_a_como_b": 0.027,
+   "frac_b_como_a": 0.0065,
+   "peor": 0.027
+  },
+  {
+   "par": "rodamiento_608 / tuerca_m8",
+   "intercambios": 13,
+   "frac_a_como_b": 0.0104,
+   "frac_b_como_a": 0.0177,
+   "peor": 0.0177
+  },
+  {
+   "par": "tornillo_m5x16 / tuerca_m8",
+   "intercambios": 12,
+   "frac_a_como_b": 0.0152,
+   "frac_b_como_a": 0.0155,
+   "peor": 0.0155
+  },
+  {
+   "par": "tuerca_m8 / polea_gt2_20t",
+   "intercambios": 9,
+   "frac_a_como_b": 0.0132,
+   "frac_b_como_a": 0.0046,
+   "peor": 0.0132
+  },
+  {
+   "par": "tuerca_m8 / arandela_m8",
+   "intercambios": 2,
+   "frac_a_como_b": 0.0,
+   "frac_b_como_a": 0.011,
+   "peor": 0.011
+  }
+ ],
+ "peores_imagenes": [
+  {
+   "imagen": "a01008_009.jpg",
+   "errores": 16,
+   "no_vista": 11,
+   "falsa": 5,
+   "piezas": 20
+  },
+  {
+   "imagen": "a01022_016.jpg",
+   "errores": 16,
+   "confundida": 2,
+   "no_vista": 9,
+   "falsa": 5,
+   "piezas": 11
+  },
+  {
+   "imagen": "a01008_016.jpg",
+   "errores": 15,
+   "no_vista": 10,
+   "falsa": 5,
+   "piezas": 23
+  },
+  {
+   "imagen": "a01023_023.jpg",
+   "errores": 15,
+   "confundida": 2,
+   "no_vista": 12,
+   "falsa": 1,
+   "piezas": 19
+  },
+  {
+   "imagen": "a01005_012.jpg",
+   "errores": 14,
+   "no_vista": 11,
+   "falsa": 3,
+   "piezas": 11
+  },
+  {
+   "imagen": "a01006_016.jpg",
+   "errores": 14,
+   "no_vista": 12,
+   "falsa": 2,
+   "piezas": 18
+  },
+  {
+   "imagen": "a01021_002.jpg",
+   "errores": 13,
+   "confundida": 1,
+   "no_vista": 10,
+   "falsa": 2,
+   "piezas": 12
+  },
+  {
+   "imagen": "a01021_009.jpg",
+   "errores": 13,
+   "no_vista": 11,
+   "falsa": 2,
+   "piezas": 12
+  },
+  {
+   "imagen": "a01003_014.jpg",
+   "errores": 12,
+   "confundida": 1,
+   "no_vista": 7,
+   "falsa": 4,
+   "piezas": 22
+  },
+  {
+   "imagen": "a01011_021.jpg",
+   "errores": 12,
+   "confundida": 1,
+   "no_vista": 8,
+   "falsa": 3,
+   "piezas": 16
+  },
+  {
+   "imagen": "a01014_015.jpg",
+   "errores": 12,
+   "confundida": 3,
+   "no_vista": 5,
+   "falsa": 4,
+   "piezas": 18
+  },
+  {
+   "imagen": "a01023_001.jpg",
+   "errores": 12,
+   "no_vista": 10,
+   "falsa": 2,
+   "piezas": 22
+  },
+  {
+   "imagen": "a01023_005.jpg",
+   "errores": 12,
+   "no_vista": 6,
+   "falsa": 6,
+   "piezas": 13
+  },
+  {
+   "imagen": "a01008_010.jpg",
+   "errores": 11,
+   "no_vista": 7,
+   "falsa": 4,
+   "piezas": 17
+  },
+  {
+   "imagen": "a01009_014.jpg",
+   "errores": 11,
+   "confundida": 1,
+   "no_vista": 6,
+   "falsa": 4,
+   "piezas": 13
+  }
+ ],
+ "matriz": {
+  "filas_verdad": [
+   "rodamiento_608",
+   "rodamiento_6204",
+   "tornillo_m5x16",
+   "tornillo_m8x30",
+   "tuerca_m8",
+   "arandela_m8",
+   "polea_gt2_20t",
+   "acoplamiento_5_8",
+   "correa_gt2_200",
+   "engranaje_m1_z20",
+   "fondo"
+  ],
+  "columnas_prediccion": [
+   "rodamiento_608",
+   "rodamiento_6204",
+   "tornillo_m5x16",
+   "tornillo_m8x30",
+   "tuerca_m8",
+   "arandela_m8",
+   "polea_gt2_20t",
+   "acoplamiento_5_8",
+   "correa_gt2_200",
+   "engranaje_m1_z20",
+   "no_vista"
+  ],
+  "valores": [
+   [
+    150,
+    0,
+    1,
+    2,
+    5,
+    2,
+    18,
+    2,
+    0,
+    13,
+    288
+   ],
+   [
+    0,
+    711,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    139
+   ],
+   [
+    0,
+    0,
+    167,
+    2,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    155
+   ],
+   [
+    0,
+    0,
+    4,
+    812,
+    3,
+    0,
+    2,
+    4,
+    0,
+    0,
+    272
+   ],
+   [
+    8,
+    0,
+    7,
+    0,
+    237,
+    0,
+    6,
+    0,
+    0,
+    0,
+    195
+   ],
+   [
+    6,
+    0,
+    1,
+    0,
+    2,
+    100,
+    2,
+    0,
+    0,
+    0,
+    71
+   ],
+   [
+    5,
+    0,
+    0,
+    2,
+    3,
+    0,
+    486,
+    12,
+    0,
+    21,
+    128
+   ],
+   [
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    21,
+    455,
+    0,
+    51,
+    86
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    141,
+    0,
+    26
+   ],
+   [
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    7,
+    10,
+    0,
+    453,
+    137
+   ],
+   [
+    161,
+    97,
+    70,
+    129,
+    73,
+    26,
+    104,
+    82,
+    28,
+    153,
+    0
+   ]
+  ]
+ }
+}

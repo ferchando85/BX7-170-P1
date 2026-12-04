@@ -1,0 +1,228 @@
+{
+ "modelos": {
+  "cpu_640_teselas": {
+   "pesos": "cache/modelos/cpu_640_teselas.pt",
+   "estado": "retirado",
+   "ficha": {
+    "h1": {
+     "fichero": "resultados/h1_cpu_640_teselas.json",
+     "datos": "cache/dataset/data.yaml",
+     "particion": "val",
+     "imgsz": 1280,
+     "map50_95": 0.3299,
+     "por_clase": {
+      "rodamiento_608": 0.1139,
+      "rodamiento_6204": 0.5759,
+      "tornillo_m5x16": 0.1571,
+      "tornillo_m8x30": 0.3814,
+      "tuerca_m8": 0.1854,
+      "arandela_m8": 0.1846,
+      "polea_gt2_20t": 0.3025,
+      "acoplamiento_5_8": 0.4006,
+      "correa_gt2_200": 0.6499,
+      "engranaje_m1_z20": 0.3481
+     }
+    },
+    "h5": {
+     "fichero": "resultados/h5_mision_cpu_640_teselas.json",
+     "casos": 10,
+     "ok": 9
+    },
+    "h6_cpu": {
+     "fichero": "resultados/h6_latencia_cpu.json",
+     "imgsz": 1280,
+     "hilos": 4,
+     "cpu": "x86_64",
+     "mediana_ms": 125.0
+    }
+   }
+  },
+  "kaggle_t4_80ep": {
+   "pesos": "cache/modelos/kaggle_t4_80ep.pt",
+   "estado": "servicio",
+   "ficha": {
+    "h1": {
+     "fichero": "resultados/kaggle/2026-11-26_2058/P22/entrega/h1_yolo11n_1280_20261126_1629.json",
+     "datos": "cache/dataset/data.yaml",
+     "particion": "val",
+     "imgsz": 1280,
+     "map50_95": 0.465,
+     "por_clase": {
+      "rodamiento_608": 0.1931,
+      "rodamiento_6204": 0.6866,
+      "tornillo_m5x16": 0.2862,
+      "tornillo_m8x30": 0.5085,
+      "tuerca_m8": 0.2951,
+      "arandela_m8": 0.4168,
+      "polea_gt2_20t": 0.4875,
+      "acoplamiento_5_8": 0.5934,
+      "correa_gt2_200": 0.6753,
+      "engranaje_m1_z20": 0.5074
+     }
+    },
+    "h5": {
+     "fichero": "resultados/h5_mision_tres_estados.json",
+     "casos": 30,
+     "ok": 22
+    },
+    "h6_cpu": {
+     "fichero": "resultados/h6_latencia_cpu_kaggle_t4_80ep.json",
+     "imgsz": 1280,
+     "hilos": 4,
+     "cpu": "x86_64",
+     "mediana_ms": 110.0
+    }
+   }
+  },
+  "prueba_tuberia": {
+   "pesos": "cache/modelos/prueba_tuberia.pt",
+   "estado": "candidato",
+   "ficha": {}
+  },
+  "kaggle_t4_yolo26n": {
+   "pesos": "cache/modelos/kaggle_t4_yolo26n.pt",
+   "estado": "candidato",
+   "ficha": {
+    "h1": {
+     "fichero": "resultados/kaggle/2026-11-30_0752/P22/entrega/h1_yolo26n_1280_20261130_0126.json",
+     "datos": "cache/dataset/data.yaml",
+     "particion": "val",
+     "imgsz": 1280,
+     "map50_95": 0.4605,
+     "por_clase": {
+      "rodamiento_608": 0.2081,
+      "rodamiento_6204": 0.6678,
+      "tornillo_m5x16": 0.2981,
+      "tornillo_m8x30": 0.5137,
+      "tuerca_m8": 0.3026,
+      "arandela_m8": 0.4291,
+      "polea_gt2_20t": 0.4497,
+      "acoplamiento_5_8": 0.5797,
+      "correa_gt2_200": 0.6544,
+      "engranaje_m1_z20": 0.5017
+     }
+    },
+    "h5": {
+     "fichero": "resultados/h5_mision_yolo26n_tres_estados.json",
+     "casos": 30,
+     "ok": 23
+    },
+    "h6_cpu": {
+     "fichero": "resultados/h6_latencia_cpu_kaggle_t4_yolo26n.json",
+     "imgsz": 1280,
+     "hilos": 4,
+     "cpu": "x86_64",
+     "mediana_ms": 110.8
+    }
+   }
+  }
+ },
+ "historia": [
+  {
+   "fecha": "2026-11-30 19:52",
+   "accion": "registrar",
+   "version": "cpu_640_teselas",
+   "estado": "servicio"
+  },
+  {
+   "fecha": "2026-11-30 19:52",
+   "accion": "registrar",
+   "version": "kaggle_t4_80ep",
+   "estado": "candidato"
+  },
+  {
+   "fecha": "2026-11-30 19:52",
+   "accion": "registrar",
+   "version": "prueba_tuberia",
+   "estado": "candidato"
+  },
+  {
+   "fecha": "2026-11-30 19:52",
+   "accion": "puerta",
+   "version": "prueba_tuberia",
+   "frente_a": "cpu_640_teselas",
+   "pasa": false,
+   "razones": [
+    "NO · H1 no comparable (faltan o difieren datos, partición o tamaño de imagen)",
+    "NO · H5 no comparable (faltan o difieren los casos)",
+    "NO · latencia no comparable (otra máquina, hilos o tamaño)"
+   ]
+  },
+  {
+   "fecha": "2026-11-30 19:52",
+   "accion": "puerta",
+   "version": "kaggle_t4_80ep",
+   "frente_a": "cpu_640_teselas",
+   "pasa": true,
+   "razones": [
+    "mAP50-95 0.330 → 0.465 (+0.135)",
+    "ninguna clase cae más de 0.03",
+    "H5 9/10 → 9/10",
+    "latencia 125.0 → 110.0 ms (×0.88)"
+   ]
+  },
+  {
+   "fecha": "2026-11-30 19:52",
+   "accion": "retirar",
+   "version": "cpu_640_teselas",
+   "motivo": "sustituido por kaggle_t4_80ep"
+  },
+  {
+   "fecha": "2026-11-30 19:52",
+   "accion": "servicio",
+   "version": "kaggle_t4_80ep",
+   "motivo": "puerta superada frente a cpu_640_teselas"
+  },
+  {
+   "fecha": "2026-11-30 19:52",
+   "accion": "puerta",
+   "version": "cpu_640_teselas",
+   "frente_a": "kaggle_t4_80ep",
+   "pasa": false,
+   "razones": [
+    "NO · mAP50-95 0.465 → 0.330 (-0.135)",
+    "NO · clases que caen más de 0.03: {'rodamiento_608': -0.079, 'rodamiento_6204': -0.111, 'tornillo_m5x16': -0.129, 'tornillo_m8x30': -0.127, 'tuerca_m8': -0.11, 'arandela_m8': -0.232, 'polea_gt2_20t': -0.185, 'acoplamiento_5_8': -0.193, 'engranaje_m1_z20': -0.159}",
+    "H5 9/10 → 9/10",
+    "NO · latencia 110.0 → 125.0 ms (×1.14)"
+   ]
+  },
+  {
+   "fecha": "2026-11-30 20:52",
+   "accion": "registrar",
+   "version": "kaggle_t4_yolo26n",
+   "estado": "candidato"
+  },
+  {
+   "fecha": "2026-11-30 20:52",
+   "accion": "puerta",
+   "version": "kaggle_t4_yolo26n",
+   "frente_a": "kaggle_t4_80ep",
+   "pasa": false,
+   "razones": [
+    "mAP50-95 0.465 → 0.461 (-0.005)",
+    "NO · clases que caen más de 0.03: {'polea_gt2_20t': -0.038}",
+    "NO · H5 no comparable (faltan o difieren los casos)",
+    "latencia 110.0 → 110.8 ms (×1.01)"
+   ]
+  },
+  {
+   "fecha": "2026-11-30 20:52",
+   "accion": "registrar",
+   "version": "kaggle_t4_80ep",
+   "estado": "servicio"
+  },
+  {
+   "fecha": "2026-11-30 20:52",
+   "accion": "puerta",
+   "version": "kaggle_t4_yolo26n",
+   "frente_a": "kaggle_t4_80ep",
+   "pasa": false,
+   "razones": [
+    "mAP50-95 0.465 → 0.461 (-0.005)",
+    "NO · clases que caen más de 0.03: {'polea_gt2_20t': -0.038}",
+    "H5 22/30 → 23/30",
+    "latencia 110.0 → 110.8 ms (×1.01)"
+   ]
+  }
+ ]
+}

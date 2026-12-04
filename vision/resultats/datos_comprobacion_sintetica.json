@@ -1,0 +1,20 @@
+{
+ "fecha": "2026-11-30 11:19",
+ "escena": "3 figuras de color con polígono (pruebas/test_datos.py)",
+ "aumentar": {
+  "variantes": 200,
+  "rechazadas": 38,
+  "cajas": 451,
+  "iou_mediana": 0.9853,
+  "iou_p5": 0.9653,
+  "iou_min": 0.7967,
+  "figuras_visibles_sin_etiqueta": 0
+ },
+ "componer": {
+  "composiciones": 200,
+  "cajas": 973,
+  "cajas_con_su_figura": 973,
+  "max_px_de_figura_sin_etiqueta": 0,
+  "umbral_px": 64
+ }
+}

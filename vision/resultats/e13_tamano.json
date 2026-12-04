@@ -1,0 +1,178 @@
+{
+ "ejercicio": "E13",
+ "metodo": "lado mayor de la caja de verdad × percentil 20 de la profundidad / focal; mediana por pista",
+ "piezas": 163,
+ "videos": 10,
+ "por_clase": {
+  "rodamiento_608": {
+   "piezas": 13,
+   "cota_mayor_mm": 22,
+   "mediana_mm": 22.9,
+   "p10_mm": 19.9,
+   "p90_mm": 25.2
+  },
+  "rodamiento_6204": {
+   "piezas": 25,
+   "cota_mayor_mm": 47,
+   "mediana_mm": 48.3,
+   "p10_mm": 45.4,
+   "p90_mm": 50.8
+  },
+  "tornillo_m5x16": {
+   "piezas": 15,
+   "cota_mayor_mm": 21,
+   "mediana_mm": 20.1,
+   "p10_mm": 18.0,
+   "p90_mm": 22.2
+  },
+  "tornillo_m8x30": {
+   "piezas": 30,
+   "cota_mayor_mm": 38,
+   "mediana_mm": 34.6,
+   "p10_mm": 24.4,
+   "p90_mm": 38.8
+  },
+  "tuerca_m8": {
+   "piezas": 14,
+   "cota_mayor_mm": 15,
+   "mediana_mm": 15.7,
+   "p10_mm": 11.6,
+   "p90_mm": 16.7
+  },
+  "arandela_m8": {
+   "piezas": 15,
+   "cota_mayor_mm": 17,
+   "mediana_mm": 18.3,
+   "p10_mm": 17.0,
+   "p90_mm": 19.9
+  },
+  "polea_gt2_20t": {
+   "piezas": 19,
+   "cota_mayor_mm": 16,
+   "mediana_mm": 23.0,
+   "p10_mm": 17.1,
+   "p90_mm": 24.2
+  },
+  "acoplamiento_5_8": {
+   "piezas": 14,
+   "cota_mayor_mm": 25,
+   "mediana_mm": 30.7,
+   "p10_mm": 28.2,
+   "p90_mm": 32.4
+  },
+  "correa_gt2_200": {
+   "piezas": 4,
+   "cota_mayor_mm": 64,
+   "mediana_mm": 71.0,
+   "p10_mm": 61.5,
+   "p90_mm": 75.3
+  },
+  "engranaje_m1_z20": {
+   "piezas": 14,
+   "cota_mayor_mm": 22,
+   "mediana_mm": 31.2,
+   "p10_mm": 24.2,
+   "p90_mm": 33.2
+  }
+ },
+ "pares": [
+  {
+   "par": "engranaje_m1_z20 / acoplamiento_5_8",
+   "cotas_mm": [
+    22,
+    25
+   ],
+   "piezas": [
+    14,
+    14
+   ],
+   "umbral_mm": 26.9,
+   "acierto_video_fuera": 0.357,
+   "probadas": 28
+  },
+  {
+   "par": "polea_gt2_20t / rodamiento_608",
+   "cotas_mm": [
+    16,
+    22
+   ],
+   "piezas": [
+    19,
+    13
+   ],
+   "umbral_mm": 24.3,
+   "acierto_video_fuera": 0.438,
+   "probadas": 32
+  },
+  {
+   "par": "polea_gt2_20t / acoplamiento_5_8",
+   "cotas_mm": [
+    16,
+    25
+   ],
+   "piezas": [
+    19,
+    14
+   ],
+   "umbral_mm": 24.3,
+   "acierto_video_fuera": 0.939,
+   "probadas": 33
+  },
+  {
+   "par": "arandela_m8 / rodamiento_608",
+   "cotas_mm": [
+    17,
+    22
+   ],
+   "piezas": [
+    15,
+    13
+   ],
+   "umbral_mm": 20.2,
+   "acierto_video_fuera": 0.821,
+   "probadas": 28
+  },
+  {
+   "par": "tornillo_m5x16 / tornillo_m8x30",
+   "cotas_mm": [
+    21,
+    38
+   ],
+   "piezas": [
+    15,
+    30
+   ],
+   "umbral_mm": 23.5,
+   "acierto_video_fuera": 0.956,
+   "probadas": 45
+  },
+  {
+   "par": "rodamiento_608 / rodamiento_6204",
+   "cotas_mm": [
+    22,
+    47
+   ],
+   "piezas": [
+    13,
+    25
+   ],
+   "umbral_mm": 25.8,
+   "acierto_video_fuera": 0.895,
+   "probadas": 38
+  },
+  {
+   "par": "tuerca_m8 / arandela_m8",
+   "cotas_mm": [
+    15,
+    17
+   ],
+   "piezas": [
+    14,
+    15
+   ],
+   "umbral_mm": 17.4,
+   "acierto_video_fuera": 0.862,
+   "probadas": 29
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "mision": "h4_mision_kaggle_t4_80ep.jsonl",
+ "encontradas": 24,
+ "caja_correcta": 21,
+ "punto_dentro_de_una_caja": 24,
+ "caja_correcta_si_error_le_10cm": 21,
+ "error_le_10cm": 21,
+ "casos": [
+  {
+   "caso": 0,
+   "sku": "engranaje_m1_z20",
+   "caja": 10,
+   "dentro": true,
+   "caja_correcta": false,
+   "error_pieza_m": 0.767
+  },
+  {
+   "caso": 1,
+   "sku": "tornillo_m5x16",
+   "caja": 26,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.002
+  },
+  {
+   "caso": 2,
+   "sku": "engranaje_m1_z20",
+   "caja": 1,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.02
+  },
+  {
+   "caso": 3,
+   "sku": "tuerca_m8",
+   "caja": 11,
+   "dentro": true,
+   "caja_correcta": false,
+   "error_pieza_m": 2.23
+  },
+  {
+   "caso": 6,
+   "sku": "polea_gt2_20t",
+   "caja": 5,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.009
+  },
+  {
+   "caso": 7,
+   "sku": "acoplamiento_5_8",
+   "caja": 22,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.005
+  },
+  {
+   "caso": 8,
+   "sku": "acoplamiento_5_8",
+   "caja": 22,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.005
+  },
+  {
+   "caso": 9,
+   "sku": "polea_gt2_20t",
+   "caja": 37,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.035
+  },
+  {
+   "caso": 10,
+   "sku": "tuerca_m8",
+   "caja": 3,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.023
+  },
+  {
+   "caso": 11,
+   "sku": "engranaje_m1_z20",
+   "caja": 55,
+   "dentro": true,
+   "caja_correcta": false,
+   "error_pieza_m": 1.272
+  },
+  {
+   "caso": 12,
+   "sku": "tornillo_m8x30",
+   "caja": 53,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.004
+  },
+  {
+   "caso": 13,
+   "sku": "correa_gt2_200",
+   "caja": 11,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.014
+  },
+  {
+   "caso": 14,
+   "sku": "tuerca_m8",
+   "caja": 17,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.02
+  },
+  {
+   "caso": 15,
+   "sku": "acoplamiento_5_8",
+   "caja": 40,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.002
+  },
+  {
+   "caso": 16,
+   "sku": "polea_gt2_20t",
+   "caja": 24,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.016
+  },
+  {
+   "caso": 18,
+   "sku": "rodamiento_6204",
+   "caja": 23,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.021
+  },
+  {
+   "caso": 19,
+   "sku": "rodamiento_6204",
+   "caja": 23,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.022
+  },
+  {
+   "caso": 20,
+   "sku": "engranaje_m1_z20",
+   "caja": 20,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.002
+  },
+  {
+   "caso": 21,
+   "sku": "engranaje_m1_z20",
+   "caja": 26,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.006
+  },
+  {
+   "caso": 23,
+   "sku": "correa_gt2_200",
+   "caja": 36,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.001
+  },
+  {
+   "caso": 26,
+   "sku": "polea_gt2_20t",
+   "caja": 25,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.025
+  },
+  {
+   "caso": 27,
+   "sku": "correa_gt2_200",
+   "caja": 15,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.015
+  },
+  {
+   "caso": 28,
+   "sku": "tornillo_m8x30",
+   "caja": 5,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.017
+  },
+  {
+   "caso": 29,
+   "sku": "rodamiento_6204",
+   "caja": 2,
+   "dentro": true,
+   "caja_correcta": true,
+   "error_pieza_m": 0.018
+  }
+ ]
+}

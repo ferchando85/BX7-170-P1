@@ -1,0 +1,28 @@
+{
+ "inicio": "2026-11-12 18:49:28",
+ "estado": "cortado por tiempo",
+ "gpu": "Tesla T4",
+ "driver": "580.178.04",
+ "compute_cap": "7.5",
+ "memoria": "15360 MiB",
+ "segundos": 7505,
+ "version_repo": "732de50",
+ "tarea": "P1-Terreno-Carga",
+ "robot_dir": "08-BX7-170-P1",
+ "referencia": null,
+ "versiones": "3.11.0 2.11.0+cu130 1.19.0 True",
+ "prueba_corta_s": 221,
+ "reanuda_desde": "model_2999.pt",
+ "num_envs": 2048,
+ "iteraciones_pedidas": 2000,
+ "entrenamiento_rc": 124,
+ "entrenamiento_s": 7200,
+ "cortado_por_tiempo": true,
+ "corrida": "2026-11-12_18-54-45",
+ "ultimo_checkpoint": "model_4800.pt",
+ "iteraciones_vistas": 4843,
+ "s_por_iteracion_media": 3.856,
+ "onnx": [
+  "2026-11-12_18-54-45.onnx"
+ ]
+}

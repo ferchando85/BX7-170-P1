@@ -1,0 +1,1879 @@
+{
+ "fecha": "2026-12-01 00:01",
+ "pesos": "kaggle_t4_80ep.pt",
+ "videos": 10,
+ "cuadros": 3596,
+ "parametros": {
+  "borde": 0.15,
+  "conf_det": 0.1,
+  "conf_nueva": 0.25,
+  "iou_min": 0.3,
+  "max_perdidos": 8,
+  "n_min": 3,
+  "iou_verdad": 0.5,
+  "d_centro": 0.75,
+  "cuello": {
+   "yaw": 1.2,
+   "pitch": 0.4
+  },
+  "cada_pasos": 3
+ },
+ "acierto_clase_cuadro_suelto": [
+  7711,
+  7831
+ ],
+ "total": {
+  "iou": {
+   "piezas": 163,
+   "pistas": 1239,
+   "pistas_falsas": 340,
+   "ids_duplicados": 1403,
+   "cambios_id": 1450,
+   "acierto_clase_media": [
+    867,
+    899
+   ],
+   "cubiertas_media": [
+    120,
+    163
+   ],
+   "acierto_clase_voto": [
+    867,
+    899
+   ],
+   "cubiertas_voto": [
+    120,
+    163
+   ],
+   "acierto_clase_ultima": [
+    865,
+    899
+   ],
+   "cubiertas_ultima": [
+    119,
+    163
+   ],
+   "ms_por_cuadro": 17.5
+  },
+  "iou_mf": {
+   "piezas": 163,
+   "pistas": 1403,
+   "pistas_falsas": 464,
+   "ids_duplicados": 1433,
+   "cambios_id": 1523,
+   "acierto_clase_media": [
+    892,
+    939
+   ],
+   "cubiertas_media": [
+    122,
+    163
+   ],
+   "acierto_clase_voto": [
+    886,
+    939
+   ],
+   "cubiertas_voto": [
+    122,
+    163
+   ],
+   "acierto_clase_ultima": [
+    865,
+    939
+   ],
+   "cubiertas_ultima": [
+    124,
+    163
+   ],
+   "ms_por_cuadro": 14.0
+  },
+  "bytetrack": {
+   "piezas": 163,
+   "pistas": 281,
+   "pistas_falsas": 30,
+   "ids_duplicados": 365,
+   "cambios_id": 486,
+   "acierto_clase_media": [
+    251,
+    251
+   ],
+   "cubiertas_media": [
+    59,
+    163
+   ],
+   "acierto_clase_voto": [
+    251,
+    251
+   ],
+   "cubiertas_voto": [
+    59,
+    163
+   ],
+   "acierto_clase_ultima": [
+    247,
+    251
+   ],
+   "cubiertas_ultima": [
+    58,
+    163
+   ],
+   "ms_por_cuadro": 4.3
+  },
+  "botsort": {
+   "piezas": 163,
+   "pistas": 547,
+   "pistas_falsas": 93,
+   "ids_duplicados": 442,
+   "cambios_id": 749,
+   "acierto_clase_media": [
+    445,
+    454
+   ],
+   "cubiertas_media": [
+    124,
+    163
+   ],
+   "acierto_clase_voto": [
+    443,
+    454
+   ],
+   "cubiertas_voto": [
+    123,
+    163
+   ],
+   "acierto_clase_ultima": [
+    434,
+    454
+   ],
+   "cubiertas_ultima": [
+    122,
+    163
+   ],
+   "ms_por_cuadro": 14.3
+  },
+  "mundo_3d": {
+   "piezas": 163,
+   "pistas": 377,
+   "pistas_falsas": 204,
+   "ids_duplicados": 109,
+   "cambios_id": 399,
+   "acierto_clase_media": [
+    169,
+    173
+   ],
+   "cubiertas_media": [
+    133,
+    163
+   ],
+   "acierto_clase_voto": [
+    168,
+    173
+   ],
+   "cubiertas_voto": [
+    133,
+    163
+   ],
+   "acierto_clase_ultima": [
+    141,
+    173
+   ],
+   "cubiertas_ultima": [
+    109,
+    163
+   ],
+   "ms_por_cuadro": 32.0
+  }
+ },
+ "por_video": [
+  {
+   "video": "s7000_der",
+   "cuadros": 413,
+   "fps": 16.67,
+   "por_cuadro": [
+    800,
+    802
+   ],
+   "iou": {
+    "piezas": 19,
+    "pistas": 126,
+    "pistas_falsas": 24,
+    "ids_duplicados": 117,
+    "cambios_id": 117,
+    "acierto_clase_media": [
+     101,
+     102
+    ],
+    "cubiertas_media": [
+     12,
+     19
+    ],
+    "acierto_clase_voto": [
+     101,
+     102
+    ],
+    "cubiertas_voto": [
+     12,
+     19
+    ],
+    "acierto_clase_ultima": [
+     100,
+     102
+    ],
+    "cubiertas_ultima": [
+     12,
+     19
+    ],
+    "ms_por_cuadro": 4.4
+   },
+   "iou_mf": {
+    "piezas": 19,
+    "pistas": 147,
+    "pistas_falsas": 34,
+    "ids_duplicados": 140,
+    "cambios_id": 149,
+    "acierto_clase_media": [
+     111,
+     113
+    ],
+    "cubiertas_media": [
+     12,
+     19
+    ],
+    "acierto_clase_voto": [
+     112,
+     113
+    ],
+    "cubiertas_voto": [
+     12,
+     19
+    ],
+    "acierto_clase_ultima": [
+     108,
+     113
+    ],
+    "cubiertas_ultima": [
+     12,
+     19
+    ],
+    "ms_por_cuadro": 12.1
+   },
+   "bytetrack": {
+    "piezas": 19,
+    "pistas": 21,
+    "pistas_falsas": 2,
+    "ids_duplicados": 23,
+    "cambios_id": 23,
+    "acierto_clase_media": [
+     19,
+     19
+    ],
+    "cubiertas_media": [
+     7,
+     19
+    ],
+    "acierto_clase_voto": [
+     19,
+     19
+    ],
+    "cubiertas_voto": [
+     7,
+     19
+    ],
+    "acierto_clase_ultima": [
+     19,
+     19
+    ],
+    "cubiertas_ultima": [
+     7,
+     19
+    ],
+    "ms_por_cuadro": 4.9
+   },
+   "botsort": {
+    "piezas": 19,
+    "pistas": 43,
+    "pistas_falsas": 7,
+    "ids_duplicados": 30,
+    "cambios_id": 45,
+    "acierto_clase_media": [
+     36,
+     36
+    ],
+    "cubiertas_media": [
+     10,
+     19
+    ],
+    "acierto_clase_voto": [
+     36,
+     36
+    ],
+    "cubiertas_voto": [
+     10,
+     19
+    ],
+    "acierto_clase_ultima": [
+     35,
+     36
+    ],
+    "cubiertas_ultima": [
+     10,
+     19
+    ],
+    "ms_por_cuadro": 14.8
+   },
+   "mundo_3d": {
+    "piezas": 19,
+    "pistas": 33,
+    "pistas_falsas": 16,
+    "ids_duplicados": 5,
+    "cambios_id": 24,
+    "acierto_clase_media": [
+     17,
+     17
+    ],
+    "cubiertas_media": [
+     13,
+     19
+    ],
+    "acierto_clase_voto": [
+     17,
+     17
+    ],
+    "cubiertas_voto": [
+     13,
+     19
+    ],
+    "acierto_clase_ultima": [
+     13,
+     17
+    ],
+    "cubiertas_ultima": [
+     9,
+     19
+    ],
+    "ms_por_cuadro": 17.8
+   }
+  },
+  {
+   "video": "s7000_izq",
+   "cuadros": 415,
+   "fps": 16.67,
+   "por_cuadro": [
+    942,
+    956
+   ],
+   "iou": {
+    "piezas": 18,
+    "pistas": 180,
+    "pistas_falsas": 53,
+    "ids_duplicados": 204,
+    "cambios_id": 212,
+    "acierto_clase_media": [
+     125,
+     127
+    ],
+    "cubiertas_media": [
+     17,
+     18
+    ],
+    "acierto_clase_voto": [
+     125,
+     127
+    ],
+    "cubiertas_voto": [
+     17,
+     18
+    ],
+    "acierto_clase_ultima": [
+     125,
+     127
+    ],
+    "cubiertas_ultima": [
+     17,
+     18
+    ],
+    "ms_por_cuadro": 10.5
+   },
+   "iou_mf": {
+    "piezas": 18,
+    "pistas": 191,
+    "pistas_falsas": 70,
+    "ids_duplicados": 215,
+    "cambios_id": 238,
+    "acierto_clase_media": [
+     116,
+     121
+    ],
+    "cubiertas_media": [
+     17,
+     18
+    ],
+    "acierto_clase_voto": [
+     116,
+     121
+    ],
+    "cubiertas_voto": [
+     17,
+     18
+    ],
+    "acierto_clase_ultima": [
+     114,
+     121
+    ],
+    "cubiertas_ultima": [
+     17,
+     18
+    ],
+    "ms_por_cuadro": 15.3
+   },
+   "bytetrack": {
+    "piezas": 18,
+    "pistas": 14,
+    "pistas_falsas": 3,
+    "ids_duplicados": 16,
+    "cambios_id": 16,
+    "acierto_clase_media": [
+     11,
+     11
+    ],
+    "cubiertas_media": [
+     5,
+     18
+    ],
+    "acierto_clase_voto": [
+     11,
+     11
+    ],
+    "cubiertas_voto": [
+     5,
+     18
+    ],
+    "acierto_clase_ultima": [
+     11,
+     11
+    ],
+    "cubiertas_ultima": [
+     5,
+     18
+    ],
+    "ms_por_cuadro": 4.1
+   },
+   "botsort": {
+    "piezas": 18,
+    "pistas": 99,
+    "pistas_falsas": 13,
+    "ids_duplicados": 92,
+    "cambios_id": 112,
+    "acierto_clase_media": [
+     86,
+     86
+    ],
+    "cubiertas_media": [
+     15,
+     18
+    ],
+    "acierto_clase_voto": [
+     86,
+     86
+    ],
+    "cubiertas_voto": [
+     15,
+     18
+    ],
+    "acierto_clase_ultima": [
+     81,
+     86
+    ],
+    "cubiertas_ultima": [
+     15,
+     18
+    ],
+    "ms_por_cuadro": 14.1
+   },
+   "mundo_3d": {
+    "piezas": 18,
+    "pistas": 38,
+    "pistas_falsas": 19,
+    "ids_duplicados": 11,
+    "cambios_id": 24,
+    "acierto_clase_media": [
+     19,
+     19
+    ],
+    "cubiertas_media": [
+     17,
+     18
+    ],
+    "acierto_clase_voto": [
+     19,
+     19
+    ],
+    "cubiertas_voto": [
+     17,
+     18
+    ],
+    "acierto_clase_ultima": [
+     12,
+     19
+    ],
+    "cubiertas_ultima": [
+     10,
+     18
+    ],
+    "ms_por_cuadro": 34.1
+   }
+  },
+  {
+   "video": "s7001_der",
+   "cuadros": 331,
+   "fps": 16.67,
+   "por_cuadro": [
+    975,
+    1014
+   ],
+   "iou": {
+    "piezas": 21,
+    "pistas": 142,
+    "pistas_falsas": 24,
+    "ids_duplicados": 193,
+    "cambios_id": 204,
+    "acierto_clase_media": [
+     104,
+     118
+    ],
+    "cubiertas_media": [
+     17,
+     21
+    ],
+    "acierto_clase_voto": [
+     103,
+     118
+    ],
+    "cubiertas_voto": [
+     17,
+     21
+    ],
+    "acierto_clase_ultima": [
+     108,
+     118
+    ],
+    "cubiertas_ultima": [
+     17,
+     21
+    ],
+    "ms_por_cuadro": 45.1
+   },
+   "iou_mf": {
+    "piezas": 21,
+    "pistas": 197,
+    "pistas_falsas": 34,
+    "ids_duplicados": 248,
+    "cambios_id": 255,
+    "acierto_clase_media": [
+     138,
+     163
+    ],
+    "cubiertas_media": [
+     18,
+     21
+    ],
+    "acierto_clase_voto": [
+     134,
+     163
+    ],
+    "cubiertas_voto": [
+     18,
+     21
+    ],
+    "acierto_clase_ultima": [
+     137,
+     163
+    ],
+    "cubiertas_ultima": [
+     20,
+     21
+    ],
+    "ms_por_cuadro": 14.9
+   },
+   "bytetrack": {
+    "piezas": 21,
+    "pistas": 22,
+    "pistas_falsas": 3,
+    "ids_duplicados": 21,
+    "cambios_id": 21,
+    "acierto_clase_media": [
+     19,
+     19
+    ],
+    "cubiertas_media": [
+     10,
+     21
+    ],
+    "acierto_clase_voto": [
+     19,
+     19
+    ],
+    "cubiertas_voto": [
+     10,
+     21
+    ],
+    "acierto_clase_ultima": [
+     18,
+     19
+    ],
+    "cubiertas_ultima": [
+     10,
+     21
+    ],
+    "ms_por_cuadro": 4.4
+   },
+   "botsort": {
+    "piezas": 21,
+    "pistas": 74,
+    "pistas_falsas": 3,
+    "ids_duplicados": 68,
+    "cambios_id": 145,
+    "acierto_clase_media": [
+     66,
+     71
+    ],
+    "cubiertas_media": [
+     17,
+     21
+    ],
+    "acierto_clase_voto": [
+     66,
+     71
+    ],
+    "cubiertas_voto": [
+     17,
+     21
+    ],
+    "acierto_clase_ultima": [
+     67,
+     71
+    ],
+    "cubiertas_ultima": [
+     17,
+     21
+    ],
+    "ms_por_cuadro": 14.1
+   },
+   "mundo_3d": {
+    "piezas": 21,
+    "pistas": 38,
+    "pistas_falsas": 11,
+    "ids_duplicados": 17,
+    "cambios_id": 85,
+    "acierto_clase_media": [
+     25,
+     27
+    ],
+    "cubiertas_media": [
+     20,
+     21
+    ],
+    "acierto_clase_voto": [
+     25,
+     27
+    ],
+    "cubiertas_voto": [
+     20,
+     21
+    ],
+    "acierto_clase_ultima": [
+     21,
+     27
+    ],
+    "cubiertas_ultima": [
+     17,
+     21
+    ],
+    "ms_por_cuadro": 59.4
+   }
+  },
+  {
+   "video": "s7001_izq",
+   "cuadros": 332,
+   "fps": 16.67,
+   "por_cuadro": [
+    510,
+    512
+   ],
+   "iou": {
+    "piezas": 14,
+    "pistas": 62,
+    "pistas_falsas": 14,
+    "ids_duplicados": 90,
+    "cambios_id": 92,
+    "acierto_clase_media": [
+     47,
+     48
+    ],
+    "cubiertas_media": [
+     7,
+     14
+    ],
+    "acierto_clase_voto": [
+     48,
+     48
+    ],
+    "cubiertas_voto": [
+     7,
+     14
+    ],
+    "acierto_clase_ultima": [
+     48,
+     48
+    ],
+    "cubiertas_ultima": [
+     7,
+     14
+    ],
+    "ms_por_cuadro": 7.9
+   },
+   "iou_mf": {
+    "piezas": 14,
+    "pistas": 74,
+    "pistas_falsas": 27,
+    "ids_duplicados": 82,
+    "cambios_id": 88,
+    "acierto_clase_media": [
+     46,
+     47
+    ],
+    "cubiertas_media": [
+     8,
+     14
+    ],
+    "acierto_clase_voto": [
+     46,
+     47
+    ],
+    "cubiertas_voto": [
+     8,
+     14
+    ],
+    "acierto_clase_ultima": [
+     43,
+     47
+    ],
+    "cubiertas_ultima": [
+     8,
+     14
+    ],
+    "ms_por_cuadro": 10.3
+   },
+   "bytetrack": {
+    "piezas": 14,
+    "pistas": 25,
+    "pistas_falsas": 1,
+    "ids_duplicados": 47,
+    "cambios_id": 89,
+    "acierto_clase_media": [
+     24,
+     24
+    ],
+    "cubiertas_media": [
+     4,
+     14
+    ],
+    "acierto_clase_voto": [
+     24,
+     24
+    ],
+    "cubiertas_voto": [
+     4,
+     14
+    ],
+    "acierto_clase_ultima": [
+     24,
+     24
+    ],
+    "cubiertas_ultima": [
+     4,
+     14
+    ],
+    "ms_por_cuadro": 4.0
+   },
+   "botsort": {
+    "piezas": 14,
+    "pistas": 21,
+    "pistas_falsas": 4,
+    "ids_duplicados": 9,
+    "cambios_id": 15,
+    "acierto_clase_media": [
+     17,
+     17
+    ],
+    "cubiertas_media": [
+     9,
+     14
+    ],
+    "acierto_clase_voto": [
+     17,
+     17
+    ],
+    "cubiertas_voto": [
+     9,
+     14
+    ],
+    "acierto_clase_ultima": [
+     17,
+     17
+    ],
+    "cubiertas_ultima": [
+     9,
+     14
+    ],
+    "ms_por_cuadro": 14.0
+   },
+   "mundo_3d": {
+    "piezas": 14,
+    "pistas": 31,
+    "pistas_falsas": 18,
+    "ids_duplicados": 9,
+    "cambios_id": 18,
+    "acierto_clase_media": [
+     13,
+     13
+    ],
+    "cubiertas_media": [
+     11,
+     14
+    ],
+    "acierto_clase_voto": [
+     13,
+     13
+    ],
+    "cubiertas_voto": [
+     11,
+     14
+    ],
+    "acierto_clase_ultima": [
+     12,
+     13
+    ],
+    "cubiertas_ultima": [
+     10,
+     14
+    ],
+    "ms_por_cuadro": 27.5
+   }
+  },
+  {
+   "video": "s7002_der",
+   "cuadros": 239,
+   "fps": 16.67,
+   "por_cuadro": [
+    239,
+    255
+   ],
+   "iou": {
+    "piezas": 11,
+    "pistas": 55,
+    "pistas_falsas": 17,
+    "ids_duplicados": 47,
+    "cambios_id": 47,
+    "acierto_clase_media": [
+     35,
+     38
+    ],
+    "cubiertas_media": [
+     7,
+     11
+    ],
+    "acierto_clase_voto": [
+     35,
+     38
+    ],
+    "cubiertas_voto": [
+     7,
+     11
+    ],
+    "acierto_clase_ultima": [
+     36,
+     38
+    ],
+    "cubiertas_ultima": [
+     6,
+     11
+    ],
+    "ms_por_cuadro": 11.8
+   },
+   "iou_mf": {
+    "piezas": 11,
+    "pistas": 69,
+    "pistas_falsas": 29,
+    "ids_duplicados": 51,
+    "cambios_id": 52,
+    "acierto_clase_media": [
+     40,
+     40
+    ],
+    "cubiertas_media": [
+     5,
+     11
+    ],
+    "acierto_clase_voto": [
+     39,
+     40
+    ],
+    "cubiertas_voto": [
+     5,
+     11
+    ],
+    "acierto_clase_ultima": [
+     37,
+     40
+    ],
+    "cubiertas_ultima": [
+     5,
+     11
+    ],
+    "ms_por_cuadro": 13.1
+   },
+   "bytetrack": {
+    "piezas": 11,
+    "pistas": 1,
+    "pistas_falsas": 0,
+    "ids_duplicados": 0,
+    "cambios_id": 0,
+    "acierto_clase_media": [
+     1,
+     1
+    ],
+    "cubiertas_media": [
+     1,
+     11
+    ],
+    "acierto_clase_voto": [
+     1,
+     1
+    ],
+    "cubiertas_voto": [
+     1,
+     11
+    ],
+    "acierto_clase_ultima": [
+     1,
+     1
+    ],
+    "cubiertas_ultima": [
+     1,
+     11
+    ],
+    "ms_por_cuadro": 4.4
+   },
+   "botsort": {
+    "piezas": 11,
+    "pistas": 19,
+    "pistas_falsas": 7,
+    "ids_duplicados": 14,
+    "cambios_id": 41,
+    "acierto_clase_media": [
+     12,
+     12
+    ],
+    "cubiertas_media": [
+     5,
+     11
+    ],
+    "acierto_clase_voto": [
+     12,
+     12
+    ],
+    "cubiertas_voto": [
+     5,
+     11
+    ],
+    "acierto_clase_ultima": [
+     11,
+     12
+    ],
+    "cubiertas_ultima": [
+     5,
+     11
+    ],
+    "ms_por_cuadro": 15.1
+   },
+   "mundo_3d": {
+    "piezas": 11,
+    "pistas": 35,
+    "pistas_falsas": 20,
+    "ids_duplicados": 8,
+    "cambios_id": 52,
+    "acierto_clase_media": [
+     14,
+     15
+    ],
+    "cubiertas_media": [
+     8,
+     11
+    ],
+    "acierto_clase_voto": [
+     14,
+     15
+    ],
+    "cubiertas_voto": [
+     8,
+     11
+    ],
+    "acierto_clase_ultima": [
+     15,
+     15
+    ],
+    "cubiertas_ultima": [
+     8,
+     11
+    ],
+    "ms_por_cuadro": 60.1
+   }
+  },
+  {
+   "video": "s7002_izq",
+   "cuadros": 240,
+   "fps": 16.67,
+   "por_cuadro": [
+    1137,
+    1155
+   ],
+   "iou": {
+    "piezas": 20,
+    "pistas": 194,
+    "pistas_falsas": 47,
+    "ids_duplicados": 237,
+    "cambios_id": 249,
+    "acierto_clase_media": [
+     143,
+     147
+    ],
+    "cubiertas_media": [
+     13,
+     20
+    ],
+    "acierto_clase_voto": [
+     143,
+     147
+    ],
+    "cubiertas_voto": [
+     13,
+     20
+    ],
+    "acierto_clase_ultima": [
+     142,
+     147
+    ],
+    "cubiertas_ultima": [
+     13,
+     20
+    ],
+    "ms_por_cuadro": 29.2
+   },
+   "iou_mf": {
+    "piezas": 20,
+    "pistas": 186,
+    "pistas_falsas": 55,
+    "ids_duplicados": 195,
+    "cambios_id": 212,
+    "acierto_clase_media": [
+     127,
+     131
+    ],
+    "cubiertas_media": [
+     15,
+     20
+    ],
+    "acierto_clase_voto": [
+     126,
+     131
+    ],
+    "cubiertas_voto": [
+     15,
+     20
+    ],
+    "acierto_clase_ultima": [
+     125,
+     131
+    ],
+    "cubiertas_ultima": [
+     15,
+     20
+    ],
+    "ms_por_cuadro": 23.8
+   },
+   "bytetrack": {
+    "piezas": 20,
+    "pistas": 35,
+    "pistas_falsas": 5,
+    "ids_duplicados": 48,
+    "cambios_id": 59,
+    "acierto_clase_media": [
+     30,
+     30
+    ],
+    "cubiertas_media": [
+     7,
+     20
+    ],
+    "acierto_clase_voto": [
+     30,
+     30
+    ],
+    "cubiertas_voto": [
+     7,
+     20
+    ],
+    "acierto_clase_ultima": [
+     29,
+     30
+    ],
+    "cubiertas_ultima": [
+     7,
+     20
+    ],
+    "ms_por_cuadro": 4.6
+   },
+   "botsort": {
+    "piezas": 20,
+    "pistas": 58,
+    "pistas_falsas": 9,
+    "ids_duplicados": 43,
+    "cambios_id": 97,
+    "acierto_clase_media": [
+     47,
+     49
+    ],
+    "cubiertas_media": [
+     15,
+     20
+    ],
+    "acierto_clase_voto": [
+     47,
+     49
+    ],
+    "cubiertas_voto": [
+     15,
+     20
+    ],
+    "acierto_clase_ultima": [
+     47,
+     49
+    ],
+    "cubiertas_ultima": [
+     14,
+     20
+    ],
+    "ms_por_cuadro": 14.8
+   },
+   "mundo_3d": {
+    "piezas": 20,
+    "pistas": 37,
+    "pistas_falsas": 20,
+    "ids_duplicados": 15,
+    "cambios_id": 73,
+    "acierto_clase_media": [
+     17,
+     17
+    ],
+    "cubiertas_media": [
+     13,
+     20
+    ],
+    "acierto_clase_voto": [
+     17,
+     17
+    ],
+    "cubiertas_voto": [
+     13,
+     20
+    ],
+    "acierto_clase_ultima": [
+     15,
+     17
+    ],
+    "cubiertas_ultima": [
+     12,
+     20
+    ],
+    "ms_por_cuadro": 20.3
+   }
+  },
+  {
+   "video": "s7003_der",
+   "cuadros": 398,
+   "fps": 16.67,
+   "por_cuadro": [
+    611,
+    612
+   ],
+   "iou": {
+    "piezas": 10,
+    "pistas": 131,
+    "pistas_falsas": 65,
+    "ids_duplicados": 199,
+    "cambios_id": 207,
+    "acierto_clase_media": [
+     66,
+     66
+    ],
+    "cubiertas_media": [
+     8,
+     10
+    ],
+    "acierto_clase_voto": [
+     66,
+     66
+    ],
+    "cubiertas_voto": [
+     8,
+     10
+    ],
+    "acierto_clase_ultima": [
+     66,
+     66
+    ],
+    "cubiertas_ultima": [
+     8,
+     10
+    ],
+    "ms_por_cuadro": 39.8
+   },
+   "iou_mf": {
+    "piezas": 10,
+    "pistas": 133,
+    "pistas_falsas": 62,
+    "ids_duplicados": 151,
+    "cambios_id": 164,
+    "acierto_clase_media": [
+     71,
+     71
+    ],
+    "cubiertas_media": [
+     8,
+     10
+    ],
+    "acierto_clase_voto": [
+     71,
+     71
+    ],
+    "cubiertas_voto": [
+     8,
+     10
+    ],
+    "acierto_clase_ultima": [
+     71,
+     71
+    ],
+    "cubiertas_ultima": [
+     8,
+     10
+    ],
+    "ms_por_cuadro": 12.0
+   },
+   "bytetrack": {
+    "piezas": 10,
+    "pistas": 38,
+    "pistas_falsas": 9,
+    "ids_duplicados": 57,
+    "cambios_id": 59,
+    "acierto_clase_media": [
+     29,
+     29
+    ],
+    "cubiertas_media": [
+     7,
+     10
+    ],
+    "acierto_clase_voto": [
+     29,
+     29
+    ],
+    "cubiertas_voto": [
+     7,
+     10
+    ],
+    "acierto_clase_ultima": [
+     29,
+     29
+    ],
+    "cubiertas_ultima": [
+     7,
+     10
+    ],
+    "ms_por_cuadro": 4.1
+   },
+   "botsort": {
+    "piezas": 10,
+    "pistas": 39,
+    "pistas_falsas": 13,
+    "ids_duplicados": 44,
+    "cambios_id": 71,
+    "acierto_clase_media": [
+     26,
+     26
+    ],
+    "cubiertas_media": [
+     8,
+     10
+    ],
+    "acierto_clase_voto": [
+     26,
+     26
+    ],
+    "cubiertas_voto": [
+     8,
+     10
+    ],
+    "acierto_clase_ultima": [
+     26,
+     26
+    ],
+    "cubiertas_ultima": [
+     8,
+     10
+    ],
+    "ms_por_cuadro": 14.2
+   },
+   "mundo_3d": {
+    "piezas": 10,
+    "pistas": 29,
+    "pistas_falsas": 21,
+    "ids_duplicados": 10,
+    "cambios_id": 23,
+    "acierto_clase_media": [
+     8,
+     8
+    ],
+    "cubiertas_media": [
+     7,
+     10
+    ],
+    "acierto_clase_voto": [
+     8,
+     8
+    ],
+    "cubiertas_voto": [
+     7,
+     10
+    ],
+    "acierto_clase_ultima": [
+     6,
+     8
+    ],
+    "cubiertas_ultima": [
+     5,
+     10
+    ],
+    "ms_por_cuadro": 40.4
+   }
+  },
+  {
+   "video": "s7003_izq",
+   "cuadros": 400,
+   "fps": 16.67,
+   "por_cuadro": [
+    1163,
+    1169
+   ],
+   "iou": {
+    "piezas": 12,
+    "pistas": 137,
+    "pistas_falsas": 34,
+    "ids_duplicados": 145,
+    "cambios_id": 147,
+    "acierto_clase_media": [
+     103,
+     103
+    ],
+    "cubiertas_media": [
+     12,
+     12
+    ],
+    "acierto_clase_voto": [
+     103,
+     103
+    ],
+    "cubiertas_voto": [
+     12,
+     12
+    ],
+    "acierto_clase_ultima": [
+     102,
+     103
+    ],
+    "cubiertas_ultima": [
+     12,
+     12
+    ],
+    "ms_por_cuadro": 15.1
+   },
+   "iou_mf": {
+    "piezas": 12,
+    "pistas": 149,
+    "pistas_falsas": 57,
+    "ids_duplicados": 152,
+    "cambios_id": 160,
+    "acierto_clase_media": [
+     91,
+     92
+    ],
+    "cubiertas_media": [
+     12,
+     12
+    ],
+    "acierto_clase_voto": [
+     91,
+     92
+    ],
+    "cubiertas_voto": [
+     12,
+     12
+    ],
+    "acierto_clase_ultima": [
+     88,
+     92
+    ],
+    "cubiertas_ultima": [
+     12,
+     12
+    ],
+    "ms_por_cuadro": 14.5
+   },
+   "bytetrack": {
+    "piezas": 12,
+    "pistas": 64,
+    "pistas_falsas": 2,
+    "ids_duplicados": 91,
+    "cambios_id": 138,
+    "acierto_clase_media": [
+     62,
+     62
+    ],
+    "cubiertas_media": [
+     6,
+     12
+    ],
+    "acierto_clase_voto": [
+     62,
+     62
+    ],
+    "cubiertas_voto": [
+     6,
+     12
+    ],
+    "acierto_clase_ultima": [
+     62,
+     62
+    ],
+    "cubiertas_ultima": [
+     6,
+     12
+    ],
+    "ms_por_cuadro": 4.3
+   },
+   "botsort": {
+    "piezas": 12,
+    "pistas": 73,
+    "pistas_falsas": 14,
+    "ids_duplicados": 63,
+    "cambios_id": 99,
+    "acierto_clase_media": [
+     59,
+     59
+    ],
+    "cubiertas_media": [
+     12,
+     12
+    ],
+    "acierto_clase_voto": [
+     59,
+     59
+    ],
+    "cubiertas_voto": [
+     12,
+     12
+    ],
+    "acierto_clase_ultima": [
+     58,
+     59
+    ],
+    "cubiertas_ultima": [
+     12,
+     12
+    ],
+    "ms_por_cuadro": 13.8
+   },
+   "mundo_3d": {
+    "piezas": 12,
+    "pistas": 46,
+    "pistas_falsas": 29,
+    "ids_duplicados": 12,
+    "cambios_id": 26,
+    "acierto_clase_media": [
+     17,
+     17
+    ],
+    "cubiertas_media": [
+     12,
+     12
+    ],
+    "acierto_clase_voto": [
+     16,
+     17
+    ],
+    "cubiertas_voto": [
+     12,
+     12
+    ],
+    "acierto_clase_ultima": [
+     15,
+     17
+    ],
+    "cubiertas_ultima": [
+     11,
+     12
+    ],
+    "ms_por_cuadro": 22.4
+   }
+  },
+  {
+   "video": "s7004_der",
+   "cuadros": 413,
+   "fps": 16.67,
+   "por_cuadro": [
+    983,
+    997
+   ],
+   "iou": {
+    "piezas": 30,
+    "pistas": 148,
+    "pistas_falsas": 50,
+    "ids_duplicados": 108,
+    "cambios_id": 110,
+    "acierto_clase_media": [
+     92,
+     98
+    ],
+    "cubiertas_media": [
+     23,
+     30
+    ],
+    "acierto_clase_voto": [
+     92,
+     98
+    ],
+    "cubiertas_voto": [
+     23,
+     30
+    ],
+    "acierto_clase_ultima": [
+     89,
+     98
+    ],
+    "cubiertas_ultima": [
+     23,
+     30
+    ],
+    "ms_por_cuadro": 7.0
+   },
+   "iou_mf": {
+    "piezas": 30,
+    "pistas": 188,
+    "pistas_falsas": 75,
+    "ids_duplicados": 140,
+    "cambios_id": 143,
+    "acierto_clase_media": [
+     106,
+     113
+    ],
+    "cubiertas_media": [
+     23,
+     30
+    ],
+    "acierto_clase_voto": [
+     105,
+     113
+    ],
+    "cubiertas_voto": [
+     23,
+     30
+    ],
+    "acierto_clase_ultima": [
+     100,
+     113
+    ],
+    "cubiertas_ultima": [
+     23,
+     30
+    ],
+    "ms_por_cuadro": 14.5
+   },
+   "bytetrack": {
+    "piezas": 30,
+    "pistas": 49,
+    "pistas_falsas": 5,
+    "ids_duplicados": 51,
+    "cambios_id": 54,
+    "acierto_clase_media": [
+     44,
+     44
+    ],
+    "cubiertas_media": [
+     11,
+     30
+    ],
+    "acierto_clase_voto": [
+     44,
+     44
+    ],
+    "cubiertas_voto": [
+     11,
+     30
+    ],
+    "acierto_clase_ultima": [
+     43,
+     44
+    ],
+    "cubiertas_ultima": [
+     10,
+     30
+    ],
+    "ms_por_cuadro": 4.4
+   },
+   "botsort": {
+    "piezas": 30,
+    "pistas": 94,
+    "pistas_falsas": 17,
+    "ids_duplicados": 63,
+    "cambios_id": 108,
+    "acierto_clase_media": [
+     76,
+     77
+    ],
+    "cubiertas_media": [
+     27,
+     30
+    ],
+    "acierto_clase_voto": [
+     75,
+     77
+    ],
+    "cubiertas_voto": [
+     26,
+     30
+    ],
+    "acierto_clase_ultima": [
+     75,
+     77
+    ],
+    "cubiertas_ultima": [
+     26,
+     30
+    ],
+    "ms_por_cuadro": 14.6
+   },
+   "mundo_3d": {
+    "piezas": 30,
+    "pistas": 71,
+    "pistas_falsas": 36,
+    "ids_duplicados": 17,
+    "cambios_id": 58,
+    "acierto_clase_media": [
+     34,
+     35
+    ],
+    "cubiertas_media": [
+     28,
+     30
+    ],
+    "acierto_clase_voto": [
+     34,
+     35
+    ],
+    "cubiertas_voto": [
+     28,
+     30
+    ],
+    "acierto_clase_ultima": [
+     29,
+     35
+    ],
+    "cubiertas_ultima": [
+     25,
+     30
+    ],
+    "ms_por_cuadro": 19.2
+   }
+  },
+  {
+   "video": "s7004_izq",
+   "cuadros": 415,
+   "fps": 16.67,
+   "por_cuadro": [
+    351,
+    359
+   ],
+   "iou": {
+    "piezas": 8,
+    "pistas": 64,
+    "pistas_falsas": 12,
+    "ids_duplicados": 63,
+    "cambios_id": 65,
+    "acierto_clase_media": [
+     51,
+     52
+    ],
+    "cubiertas_media": [
+     4,
+     8
+    ],
+    "acierto_clase_voto": [
+     51,
+     52
+    ],
+    "cubiertas_voto": [
+     4,
+     8
+    ],
+    "acierto_clase_ultima": [
+     49,
+     52
+    ],
+    "cubiertas_ultima": [
+     4,
+     8
+    ],
+    "ms_por_cuadro": 4.4
+   },
+   "iou_mf": {
+    "piezas": 8,
+    "pistas": 69,
+    "pistas_falsas": 21,
+    "ids_duplicados": 59,
+    "cambios_id": 62,
+    "acierto_clase_media": [
+     46,
+     48
+    ],
+    "cubiertas_media": [
+     4,
+     8
+    ],
+    "acierto_clase_voto": [
+     46,
+     48
+    ],
+    "cubiertas_voto": [
+     4,
+     8
+    ],
+    "acierto_clase_ultima": [
+     42,
+     48
+    ],
+    "cubiertas_ultima": [
+     4,
+     8
+    ],
+    "ms_por_cuadro": 9.1
+   },
+   "bytetrack": {
+    "piezas": 8,
+    "pistas": 12,
+    "pistas_falsas": 0,
+    "ids_duplicados": 11,
+    "cambios_id": 27,
+    "acierto_clase_media": [
+     12,
+     12
+    ],
+    "cubiertas_media": [
+     1,
+     8
+    ],
+    "acierto_clase_voto": [
+     12,
+     12
+    ],
+    "cubiertas_voto": [
+     1,
+     8
+    ],
+    "acierto_clase_ultima": [
+     11,
+     12
+    ],
+    "cubiertas_ultima": [
+     1,
+     8
+    ],
+    "ms_por_cuadro": 4.2
+   },
+   "botsort": {
+    "piezas": 8,
+    "pistas": 27,
+    "pistas_falsas": 6,
+    "ids_duplicados": 16,
+    "cambios_id": 16,
+    "acierto_clase_media": [
+     20,
+     21
+    ],
+    "cubiertas_media": [
+     6,
+     8
+    ],
+    "acierto_clase_voto": [
+     19,
+     21
+    ],
+    "cubiertas_voto": [
+     6,
+     8
+    ],
+    "acierto_clase_ultima": [
+     17,
+     21
+    ],
+    "cubiertas_ultima": [
+     6,
+     8
+    ],
+    "ms_por_cuadro": 13.9
+   },
+   "mundo_3d": {
+    "piezas": 8,
+    "pistas": 19,
+    "pistas_falsas": 14,
+    "ids_duplicados": 5,
+    "cambios_id": 16,
+    "acierto_clase_media": [
+     5,
+     5
+    ],
+    "cubiertas_media": [
+     4,
+     8
+    ],
+    "acierto_clase_voto": [
+     5,
+     5
+    ],
+    "cubiertas_voto": [
+     4,
+     8
+    ],
+    "acierto_clase_ultima": [
+     3,
+     5
+    ],
+    "cubiertas_ultima": [
+     2,
+     8
+    ],
+    "ms_por_cuadro": 19.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+LICENCE PROPRIÉTAIRE — TOUS DROITS RÉSERVÉS
+
+Copyright (c) 2026 Fernando (@ferchando85) / BX7 Robotics. Tous droits réservés.
+
+Le présent dépôt, y compris le code source, les modèles d'apprentissage (politiques ONNX, poids du détecteur), les fichiers de conception (CAO, STEP, STL, modèles de simulation), les données, les résultats, les images, les vidéos et la documentation (ci-après, « le Contenu »), est la propriété exclusive de son auteur et est protégé par la Loi sur le droit d'auteur (L.R.C. 1985, ch. C-42) et par les traités internationaux applicables.
+
+Le Contenu est rendu visible à seule fin de consultation. Sauf autorisation écrite préalable du titulaire des droits, il est interdit :
+
+1. de copier, de reproduire ou de télécharger le Contenu, en tout ou en partie, à d'autres fins que la simple consultation;
+2. de le modifier, de l'adapter, de le traduire ou d'en créer des œuvres dérivées;
+3. de le distribuer, de le publier, de le sous-licencier, de le vendre ou de le mettre à la disposition de tiers;
+4. de l'utiliser, en tout ou en partie, à des fins commerciales ou non commerciales, y compris pour entraîner, évaluer ou concevoir d'autres modèles, robots ou produits;
+5. de fabriquer, en tout ou en partie, le robot ou ses pièces à partir des fichiers de conception.
+
+Aucune licence ni aucun droit, exprès ou implicite, n'est accordé par la publication du Contenu. Toute utilisation non autorisée peut donner lieu à des recours civils et pénaux.
+
+Les composants de tiers mentionnés dans CREDITS.md restent soumis à leurs propres licences.
+
+Pour toute demande d'autorisation : https://github.com/ferchando85
+
+LE CONTENU EST FOURNI « TEL QUEL », SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU IMPLICITE.

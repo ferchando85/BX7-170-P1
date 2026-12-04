@@ -1,0 +1,303 @@
+{
+ "fecha": "2026-11-12 13:47",
+ "onnx": "../../../herramientas/21-rl-mjlab/politicas/P1-Velocidad-Brazos_08-BX7-170-P1_2026-11-12f.onnx",
+ "tarea": "P1-Velocidad-Brazos",
+ "vx": 0.5,
+ "casos": {
+  "curso": {
+   "ok": true,
+   "dist": 13.23,
+   "t": 30.0,
+   "pasos": 1500,
+   "masa": 52.37,
+   "wall_s": 9.1,
+   "tobillo_motores": {
+    "tobillo_gim_sup": {
+     "p995": 65.53677878439056,
+     "rms": 28.774276886025476
+    },
+    "tobillo_gim_inf": {
+     "p995": 50.093168474762635,
+     "rms": 26.125922973348807
+    }
+   },
+   "brazos_recorrido": {
+    "hombro_pitch_der": 0.204,
+    "hombro_pitch_izq": 0.268,
+    "hombro_roll_der": 0.174,
+    "hombro_roll_izq": 0.344
+   },
+   "pelvis_z_media": 1.057,
+   "rodilla_media_rad": 0.756
+  }
+ },
+ "demanda": {
+  "cadera_pitch": {
+   "motor": "ENCOS13715",
+   "monta": [
+    320.0,
+    110.0
+   ],
+   "pide": [
+    49.0,
+    15.2
+   ],
+   "margen": [
+    6.53,
+    7.26
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "cadera_roll": {
+   "motor": "ENCOS13715",
+   "monta": [
+    320.0,
+    110.0
+   ],
+   "pide": [
+    147.8,
+    78.2
+   ],
+   "margen": [
+    2.17,
+    1.41
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "cadera_yaw": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    56.9,
+    19.3
+   ],
+   "margen": [
+    2.32,
+    2.34
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "rodilla": {
+   "motor": "ENCOS13715",
+   "monta": [
+    320.0,
+    110.0
+   ],
+   "pide": [
+    110.1,
+    38.9
+   ],
+   "margen": [
+    2.91,
+    2.83
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "cintura_roll": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    12.2,
+    4.5
+   ],
+   "margen": [
+    10.86,
+    10.05
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "cintura_yaw": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    14.9,
+    6.7
+   ],
+   "margen": [
+    8.86,
+    6.74
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "hombro_pitch": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    23.3,
+    9.4
+   ],
+   "margen": [
+    5.68,
+    4.78
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "hombro_roll": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    36.1,
+    12.3
+   ],
+   "margen": [
+    3.66,
+    3.66
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "hombro_yaw": {
+   "motor": "RS10P",
+   "monta": [
+    42.0,
+    14.0
+   ],
+   "pide": [
+    3.3,
+    0.6
+   ],
+   "margen": [
+    12.56,
+    23.94
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "codo": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    12.9,
+    4.0
+   ],
+   "margen": [
+    10.24,
+    11.18
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "muneca": {
+   "motor": "RS10P",
+   "monta": [
+    42.0,
+    14.0
+   ],
+   "pide": [
+    4.9,
+    1.2
+   ],
+   "margen": [
+    8.54,
+    11.75
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "cuello": {
+   "motor": "RS10P",
+   "monta": [
+    42.0,
+    14.0
+   ],
+   "pide": [
+    0.0,
+    0.0
+   ],
+   "margen": [
+    1342.02,
+    1776.34
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "tobillo_gim_sup": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    98.3,
+    36.0
+   ],
+   "margen": [
+    1.34,
+    1.25
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  },
+  "tobillo_gim_inf": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    75.1,
+    32.7
+   ],
+   "margen": [
+    1.76,
+    1.38
+   ],
+   "manda": [
+    "curso",
+    "curso"
+   ]
+  }
+ },
+ "criterio": "como qp_cargas.py: 1.5 \u00d7 p99.5 / 1.25 \u00d7 RMS 30 s, peor caso de los que no caen; envolvente y rombo activos; modelo de mallas"
+}

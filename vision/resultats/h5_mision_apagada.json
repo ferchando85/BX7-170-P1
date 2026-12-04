@@ -1,0 +1,23 @@
+{
+ "hito": "H5",
+ "fecha": "2026-11-30 12:59",
+ "detector": "cache/modelos/kaggle_t4_80ep.pt",
+ "casos": 4,
+ "ok": 0,
+ "caidas": 0,
+ "choques": 0,
+ "umbral": "\u2265 9/10",
+ "cumple": false,
+ "dist_final_m": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "respuestas": {
+  "encontrada": 0,
+  "no est\u00e1": 0,
+  "no se pudo ver": 4
+ },
+ "segundos": 350.8
+}

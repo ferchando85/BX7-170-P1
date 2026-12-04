@@ -1,0 +1,194 @@
+{
+ "fecha": "2026-11-30 06:10",
+ "pesos": "kaggle_t4_80ep.pt",
+ "conf": 0.5,
+ "separacion": {
+  "almacenes_train": 170,
+  "almacenes_val": 30,
+  "en_ambas": []
+ },
+ "fuga_por_cuadro": {
+  "almacenes_vistos": {
+   "map50": 0.8382,
+   "map50_95": 0.5617,
+   "r": 0.785
+  },
+  "almacenes_no_vistos": {
+   "map50": 0.7085,
+   "map50_95": 0.4656,
+   "r": 0.6609
+  }
+ },
+ "por_clase": {
+  "rodamiento_608": {
+   "imagenes_con": 216,
+   "imagenes_sin": 534,
+   "sensibilidad": 0.162,
+   "falsa_alarma": 0.0581,
+   "prevalencia_en_val": 0.288,
+   "precision_segun_prevalencia": {
+    "0.5": 0.7362,
+    "0.2": 0.411,
+    "0.1": 0.2367,
+    "0.05": 0.1281,
+    "0.02": 0.0539,
+    "0.01": 0.0274,
+    "0.005": 0.0138,
+    "0.002": 0.0056
+   }
+  },
+  "rodamiento_6204": {
+   "imagenes_con": 299,
+   "imagenes_sin": 451,
+   "sensibilidad": 0.8161,
+   "falsa_alarma": 0.0377,
+   "prevalencia_en_val": 0.399,
+   "precision_segun_prevalencia": {
+    "0.5": 0.9558,
+    "0.2": 0.8441,
+    "0.1": 0.7064,
+    "0.05": 0.5326,
+    "0.02": 0.3064,
+    "0.01": 0.1794,
+    "0.005": 0.0981,
+    "0.002": 0.0416
+   }
+  },
+  "tornillo_m5x16": {
+   "imagenes_con": 162,
+   "imagenes_sin": 588,
+   "sensibilidad": 0.3457,
+   "falsa_alarma": 0.017,
+   "prevalencia_en_val": 0.216,
+   "precision_segun_prevalencia": {
+    "0.5": 0.9531,
+    "0.2": 0.8356,
+    "0.1": 0.6931,
+    "0.05": 0.5169,
+    "0.02": 0.2932,
+    "0.01": 0.1703,
+    "0.005": 0.0927,
+    "0.002": 0.0391
+   }
+  },
+  "tornillo_m8x30": {
+   "imagenes_con": 262,
+   "imagenes_sin": 488,
+   "sensibilidad": 0.6908,
+   "falsa_alarma": 0.0143,
+   "prevalencia_en_val": 0.349,
+   "precision_segun_prevalencia": {
+    "0.5": 0.9797,
+    "0.2": 0.9233,
+    "0.1": 0.8426,
+    "0.05": 0.7171,
+    "0.02": 0.4957,
+    "0.01": 0.3273,
+    "0.005": 0.1949,
+    "0.002": 0.088
+   }
+  },
+  "tuerca_m8": {
+   "imagenes_con": 171,
+   "imagenes_sin": 579,
+   "sensibilidad": 0.3567,
+   "falsa_alarma": 0.0225,
+   "prevalencia_en_val": 0.228,
+   "precision_segun_prevalencia": {
+    "0.5": 0.9408,
+    "0.2": 0.7989,
+    "0.1": 0.6384,
+    "0.05": 0.4554,
+    "0.02": 0.2449,
+    "0.01": 0.1383,
+    "0.005": 0.0739,
+    "0.002": 0.0309
+   }
+  },
+  "arandela_m8": {
+   "imagenes_con": 110,
+   "imagenes_sin": 640,
+   "sensibilidad": 0.4,
+   "falsa_alarma": 0.0031,
+   "prevalencia_en_val": 0.147,
+   "precision_segun_prevalencia": {
+    "0.5": 0.9922,
+    "0.2": 0.9697,
+    "0.1": 0.9343,
+    "0.05": 0.8707,
+    "0.02": 0.7232,
+    "0.01": 0.5639,
+    "0.005": 0.3914,
+    "0.002": 0.2041
+   }
+  },
+  "polea_gt2_20t": {
+   "imagenes_con": 198,
+   "imagenes_sin": 552,
+   "sensibilidad": 0.6465,
+   "falsa_alarma": 0.0435,
+   "prevalencia_en_val": 0.264,
+   "precision_segun_prevalencia": {
+    "0.5": 0.937,
+    "0.2": 0.788,
+    "0.1": 0.6229,
+    "0.05": 0.439,
+    "0.02": 0.2328,
+    "0.01": 0.1306,
+    "0.005": 0.0695,
+    "0.002": 0.0289
+   }
+  },
+  "acoplamiento_5_8": {
+   "imagenes_con": 205,
+   "imagenes_sin": 545,
+   "sensibilidad": 0.722,
+   "falsa_alarma": 0.0404,
+   "prevalencia_en_val": 0.273,
+   "precision_segun_prevalencia": {
+    "0.5": 0.947,
+    "0.2": 0.8172,
+    "0.1": 0.6652,
+    "0.05": 0.4849,
+    "0.02": 0.2674,
+    "0.01": 0.153,
+    "0.005": 0.0825,
+    "0.002": 0.0346
+   }
+  },
+  "correa_gt2_200": {
+   "imagenes_con": 136,
+   "imagenes_sin": 614,
+   "sensibilidad": 0.8603,
+   "falsa_alarma": 0.0195,
+   "prevalencia_en_val": 0.181,
+   "precision_segun_prevalencia": {
+    "0.5": 0.9778,
+    "0.2": 0.9167,
+    "0.1": 0.8302,
+    "0.05": 0.6985,
+    "0.02": 0.4732,
+    "0.01": 0.3078,
+    "0.005": 0.1811,
+    "0.002": 0.0811
+   }
+  },
+  "engranaje_m1_z20": {
+   "imagenes_con": 213,
+   "imagenes_sin": 537,
+   "sensibilidad": 0.6714,
+   "falsa_alarma": 0.0596,
+   "prevalencia_en_val": 0.284,
+   "precision_segun_prevalencia": {
+    "0.5": 0.9185,
+    "0.2": 0.738,
+    "0.1": 0.5559,
+    "0.05": 0.3722,
+    "0.02": 0.1869,
+    "0.01": 0.1022,
+    "0.005": 0.0536,
+    "0.002": 0.0221
+   }
+  }
+ }
+}

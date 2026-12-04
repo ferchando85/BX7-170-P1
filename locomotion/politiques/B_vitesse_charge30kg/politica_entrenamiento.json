@@ -1,0 +1,27 @@
+{
+ "inicio": "2026-11-12 11:59:22",
+ "estado": "terminado",
+ "gpu": "Tesla T4",
+ "driver": "580.178.04",
+ "compute_cap": "7.5",
+ "memoria": "15360 MiB",
+ "segundos": 4749,
+ "version_repo": "a5c32d6",
+ "tarea": "P1-Velocidad-Carga",
+ "robot_dir": "08-BX7-170-P1",
+ "referencia": null,
+ "versiones": "3.11.0 2.11.0+cu130 1.19.0 True",
+ "prueba_corta_s": 163,
+ "num_envs": 2048,
+ "iteraciones_pedidas": 3000,
+ "entrenamiento_rc": 0,
+ "entrenamiento_s": 4510,
+ "cortado_por_tiempo": false,
+ "corrida": "2026-11-12_12-03-33",
+ "ultimo_checkpoint": "model_2999.pt",
+ "iteraciones_vistas": 3000,
+ "s_por_iteracion_media": 1.471,
+ "onnx": [
+  "2026-11-12_12-03-33.onnx"
+ ]
+}

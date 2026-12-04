@@ -1,0 +1,181 @@
+{
+ "hito": "H3",
+ "fecha": "2026-11-26 07:25",
+ "metodo": "mediana del 40 % m\u00e1s cercano + medio espesor",
+ "cajas": "segmentaci\u00f3n (verdad)",
+ "ruido": "ficha Gemini 335L: \u03c3 = 0.004 z\u00b2, huecos en bordes",
+ "umbral": "mediana \u2264 2 cm a 1 m (0.8\u20131.2 m)",
+ "a_1m": {
+  "rango_m": [
+   0.8,
+   1.2
+  ],
+  "n": 200,
+  "mediana_cm": 0.51,
+  "p90_cm": 2.78,
+  "media_cm": 2.65,
+  "por_pieza": {
+   "acoplamiento_5_8": {
+    "n": 13,
+    "mediana_cm": 0.3,
+    "p90_cm": 5.03
+   },
+   "correa_gt2_200": {
+    "n": 6,
+    "mediana_cm": 1.86,
+    "p90_cm": 8.16
+   },
+   "engranaje_m1_z20": {
+    "n": 55,
+    "mediana_cm": 0.17,
+    "p90_cm": 1.52
+   },
+   "polea_gt2_20t": {
+    "n": 49,
+    "mediana_cm": 0.26,
+    "p90_cm": 0.95
+   },
+   "rodamiento_608": {
+    "n": 16,
+    "mediana_cm": 0.91,
+    "p90_cm": 1.25
+   },
+   "rodamiento_6204": {
+    "n": 27,
+    "mediana_cm": 1.63,
+    "p90_cm": 19.56
+   },
+   "tornillo_m5x16": {
+    "n": 3,
+    "mediana_cm": 0.08,
+    "p90_cm": 0.1
+   },
+   "tornillo_m8x30": {
+    "n": 4,
+    "mediana_cm": 25.09,
+    "p90_cm": 53.26
+   },
+   "tuerca_m8": {
+    "n": 27,
+    "mediana_cm": 0.61,
+    "p90_cm": 1.1
+   }
+  }
+ },
+ "cerca": {
+  "rango_m": [
+   0.4,
+   0.8
+  ],
+  "n": 100,
+  "mediana_cm": 0.29,
+  "p90_cm": 1.87,
+  "media_cm": 1.98,
+  "por_pieza": {
+   "acoplamiento_5_8": {
+    "n": 11,
+    "mediana_cm": 0.48,
+    "p90_cm": 0.87
+   },
+   "correa_gt2_200": {
+    "n": 1,
+    "mediana_cm": 1.86,
+    "p90_cm": 1.86
+   },
+   "engranaje_m1_z20": {
+    "n": 22,
+    "mediana_cm": 0.23,
+    "p90_cm": 1.1
+   },
+   "polea_gt2_20t": {
+    "n": 27,
+    "mediana_cm": 0.11,
+    "p90_cm": 0.56
+   },
+   "rodamiento_608": {
+    "n": 2,
+    "mediana_cm": 0.64,
+    "p90_cm": 0.69
+   },
+   "rodamiento_6204": {
+    "n": 13,
+    "mediana_cm": 1.25,
+    "p90_cm": 6.35
+   },
+   "tornillo_m5x16": {
+    "n": 11,
+    "mediana_cm": 0.29,
+    "p90_cm": 0.4
+   },
+   "tornillo_m8x30": {
+    "n": 9,
+    "mediana_cm": 0.37,
+    "p90_cm": 5.07
+   },
+   "tuerca_m8": {
+    "n": 4,
+    "mediana_cm": 0.62,
+    "p90_cm": 33.15
+   }
+  }
+ },
+ "lejos": {
+  "rango_m": [
+   1.2,
+   1.6
+  ],
+  "n": 100,
+  "mediana_cm": 0.58,
+  "p90_cm": 2.31,
+  "media_cm": 1.51,
+  "por_pieza": {
+   "acoplamiento_5_8": {
+    "n": 17,
+    "mediana_cm": 0.79,
+    "p90_cm": 2.02
+   },
+   "correa_gt2_200": {
+    "n": 6,
+    "mediana_cm": 1.29,
+    "p90_cm": 9.66
+   },
+   "engranaje_m1_z20": {
+    "n": 11,
+    "mediana_cm": 0.37,
+    "p90_cm": 2.63
+   },
+   "polea_gt2_20t": {
+    "n": 22,
+    "mediana_cm": 0.29,
+    "p90_cm": 0.62
+   },
+   "rodamiento_608": {
+    "n": 11,
+    "mediana_cm": 0.88,
+    "p90_cm": 1.18
+   },
+   "rodamiento_6204": {
+    "n": 8,
+    "mediana_cm": 1.85,
+    "p90_cm": 8.24
+   },
+   "tornillo_m5x16": {
+    "n": 3,
+    "mediana_cm": 0.35,
+    "p90_cm": 0.41
+   },
+   "tornillo_m8x30": {
+    "n": 14,
+    "mediana_cm": 0.61,
+    "p90_cm": 1.15
+   },
+   "tuerca_m8": {
+    "n": 8,
+    "mediana_cm": 0.56,
+    "p90_cm": 0.62
+   }
+  }
+ },
+ "cumple": true,
+ "segundos": 79.7
+}

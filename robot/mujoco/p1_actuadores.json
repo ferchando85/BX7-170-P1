@@ -1,0 +1,362 @@
+{
+ "right_hip_pitch_joint": {
+  "motor": "ENCOS13715",
+  "pico_Nm": 320.0,
+  "cont_Nm": 110.0,
+  "vel_vacio_rad_s": 14.137,
+  "armadura_kgm2": 0.038400000000000004,
+  "limite_rad": [
+   -2.8,
+   2.53
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_hip_roll_joint": {
+  "motor": "ENCOS13715",
+  "pico_Nm": 320.0,
+  "cont_Nm": 110.0,
+  "vel_vacio_rad_s": 14.137,
+  "armadura_kgm2": 0.038400000000000004,
+  "limite_rad": [
+   -0.23,
+   2.805
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_hip_yaw_joint": {
+  "motor": "GIM8108-48",
+  "pico_Nm": 132.0,
+  "cont_Nm": 45.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.01584,
+  "limite_rad": [
+   -2.76,
+   2.76
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_knee_joint": {
+  "motor": "ENCOS13715",
+  "pico_Nm": 320.0,
+  "cont_Nm": 110.0,
+  "vel_vacio_rad_s": 14.137,
+  "armadura_kgm2": 0.038400000000000004,
+  "limite_rad": [
+   -0.09,
+   2.236
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_ankle_pitch_joint": {
+  "motor": "2 × GIM8108-48 (rombo, cabeceo)",
+  "pico_Nm": 261.2,
+  "cont_Nm": 89.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.03168,
+  "limite_rad": [
+   -0.52,
+   0.87
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_ankle_roll_joint": {
+  "motor": "2 × GIM8108-48 (rombo, balanceo)",
+  "pico_Nm": 380.7,
+  "cont_Nm": 129.8,
+  "vel_vacio_rad_s": 3.892,
+  "armadura_kgm2": 0.03168,
+  "limite_rad": [
+   -0.26,
+   0.26
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_hip_pitch_joint": {
+  "motor": "ENCOS13715",
+  "pico_Nm": 320.0,
+  "cont_Nm": 110.0,
+  "vel_vacio_rad_s": 14.137,
+  "armadura_kgm2": 0.038400000000000004,
+  "limite_rad": [
+   -2.8,
+   2.53
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_hip_roll_joint": {
+  "motor": "ENCOS13715",
+  "pico_Nm": 320.0,
+  "cont_Nm": 110.0,
+  "vel_vacio_rad_s": 14.137,
+  "armadura_kgm2": 0.038400000000000004,
+  "limite_rad": [
+   -0.23,
+   2.805
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_hip_yaw_joint": {
+  "motor": "GIM8108-48",
+  "pico_Nm": 132.0,
+  "cont_Nm": 45.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.01584,
+  "limite_rad": [
+   -2.76,
+   2.76
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_knee_joint": {
+  "motor": "ENCOS13715",
+  "pico_Nm": 320.0,
+  "cont_Nm": 110.0,
+  "vel_vacio_rad_s": 14.137,
+  "armadura_kgm2": 0.038400000000000004,
+  "limite_rad": [
+   -0.09,
+   2.236
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_ankle_pitch_joint": {
+  "motor": "2 × GIM8108-48 (rombo, cabeceo)",
+  "pico_Nm": 261.2,
+  "cont_Nm": 89.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.03168,
+  "limite_rad": [
+   -0.52,
+   0.87
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_ankle_roll_joint": {
+  "motor": "2 × GIM8108-48 (rombo, balanceo)",
+  "pico_Nm": 380.7,
+  "cont_Nm": 129.8,
+  "vel_vacio_rad_s": 3.892,
+  "armadura_kgm2": 0.03168,
+  "limite_rad": [
+   -0.26,
+   0.26
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "waist_roll_joint": {
+  "motor": "GIM8108-48",
+  "pico_Nm": 132.0,
+  "cont_Nm": 45.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.01584,
+  "limite_rad": [
+   -0.52,
+   0.52
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "waist_yaw_joint": {
+  "motor": "GIM8108-48",
+  "pico_Nm": 132.0,
+  "cont_Nm": 45.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.01584,
+  "limite_rad": [
+   -2.62,
+   2.62
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "neck_yaw_joint": {
+  "motor": "RS10P",
+  "pico_Nm": 42.0,
+  "cont_Nm": 14.0,
+  "vel_vacio_rad_s": 13.09,
+  "armadura_kgm2": 0.00504,
+  "limite_rad": [
+   -1.57,
+   1.57
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "neck_pitch_joint": {
+  "motor": "RS10P",
+  "pico_Nm": 42.0,
+  "cont_Nm": 14.0,
+  "vel_vacio_rad_s": 13.09,
+  "armadura_kgm2": 0.00504,
+  "limite_rad": [
+   -0.7,
+   0.7
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_shoulder_pitch_joint": {
+  "motor": "GIM8108-48",
+  "pico_Nm": 132.0,
+  "cont_Nm": 45.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.01584,
+  "limite_rad": [
+   -2.67,
+   3.09
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_shoulder_roll_joint": {
+  "motor": "GIM8108-48",
+  "pico_Nm": 132.0,
+  "cont_Nm": 45.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.01584,
+  "limite_rad": [
+   -0.193,
+   2.25
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_shoulder_yaw_joint": {
+  "motor": "RS10P",
+  "pico_Nm": 42.0,
+  "cont_Nm": 14.0,
+  "vel_vacio_rad_s": 13.09,
+  "armadura_kgm2": 0.00504,
+  "limite_rad": [
+   -0.886,
+   2.62
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_elbow_joint": {
+  "motor": "GIM8108-48",
+  "pico_Nm": 132.0,
+  "cont_Nm": 45.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.01584,
+  "limite_rad": [
+   -0.849,
+   2.09
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_wrist_roll_joint": {
+  "motor": "RS10P",
+  "pico_Nm": 42.0,
+  "cont_Nm": 14.0,
+  "vel_vacio_rad_s": 13.09,
+  "armadura_kgm2": 0.00504,
+  "limite_rad": [
+   -1.97,
+   1.97
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_wrist_pitch_joint": {
+  "motor": "RS10P",
+  "pico_Nm": 42.0,
+  "cont_Nm": 14.0,
+  "vel_vacio_rad_s": 13.09,
+  "armadura_kgm2": 0.00504,
+  "limite_rad": [
+   -1.61,
+   1.61
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "right_wrist_yaw_joint": {
+  "motor": "RS10P",
+  "pico_Nm": 42.0,
+  "cont_Nm": 14.0,
+  "vel_vacio_rad_s": 13.09,
+  "armadura_kgm2": 0.00504,
+  "limite_rad": [
+   -1.61,
+   1.024
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_shoulder_pitch_joint": {
+  "motor": "GIM8108-48",
+  "pico_Nm": 132.0,
+  "cont_Nm": 45.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.01584,
+  "limite_rad": [
+   -2.67,
+   3.09
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_shoulder_roll_joint": {
+  "motor": "GIM8108-48",
+  "pico_Nm": 132.0,
+  "cont_Nm": 45.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.01584,
+  "limite_rad": [
+   -0.193,
+   2.25
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_shoulder_yaw_joint": {
+  "motor": "RS10P",
+  "pico_Nm": 42.0,
+  "cont_Nm": 14.0,
+  "vel_vacio_rad_s": 13.09,
+  "armadura_kgm2": 0.00504,
+  "limite_rad": [
+   -0.886,
+   2.62
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_elbow_joint": {
+  "motor": "GIM8108-48",
+  "pico_Nm": 132.0,
+  "cont_Nm": 45.0,
+  "vel_vacio_rad_s": 5.55,
+  "armadura_kgm2": 0.01584,
+  "limite_rad": [
+   -0.849,
+   2.09
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_wrist_roll_joint": {
+  "motor": "RS10P",
+  "pico_Nm": 42.0,
+  "cont_Nm": 14.0,
+  "vel_vacio_rad_s": 13.09,
+  "armadura_kgm2": 0.00504,
+  "limite_rad": [
+   -1.97,
+   1.97
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_wrist_pitch_joint": {
+  "motor": "RS10P",
+  "pico_Nm": 42.0,
+  "cont_Nm": 14.0,
+  "vel_vacio_rad_s": 13.09,
+  "armadura_kgm2": 0.00504,
+  "limite_rad": [
+   -1.61,
+   1.61
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ },
+ "left_wrist_yaw_joint": {
+  "motor": "RS10P",
+  "pico_Nm": 42.0,
+  "cont_Nm": 14.0,
+  "vel_vacio_rad_s": 13.09,
+  "armadura_kgm2": 0.00504,
+  "limite_rad": [
+   -1.61,
+   1.024
+  ],
+  "fuente_limite": "barrido de colisiones del P1 (limites_p1.py)"
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "fecha": "2026-11-12 08:07",
+ "onnx": "../../../herramientas/21-rl-mjlab/politicas/P1-Velocidad-Brazos_08-BX7-170-P1_2026-11-12f.onnx",
+ "tarea": "P1-Velocidad-Brazos",
+ "vx": 1.5,
+ "casos": {
+  "plano": {
+   "ok": true,
+   "dist": 41.18,
+   "t": 30.0,
+   "pasos": 1500,
+   "masa": 52.37,
+   "wall_s": 9.2,
+   "tobillo_motores": {
+    "tobillo_gim_sup": {
+     "p995": 70.23911277611457,
+     "rms": 35.24509299032927
+    },
+    "tobillo_gim_inf": {
+     "p995": 62.04215921162101,
+     "rms": 29.306640449641357
+    }
+   }
+  },
+  "losas": {
+   "ok": true,
+   "dist": 20.57,
+   "t": 15.2,
+   "pasos": 761,
+   "masa": 52.37,
+   "wall_s": 5.0,
+   "tobillo_motores": {
+    "tobillo_gim_sup": {
+     "p995": 73.99809294070927,
+     "rms": 34.5499152192487
+    },
+    "tobillo_gim_inf": {
+     "p995": 75.3002831857589,
+     "rms": 28.272354284311827
+    }
+   }
+  },
+  "empujon_frente_8.0": {
+   "ok": true,
+   "dist": 41.17,
+   "t": 30.0,
+   "pasos": 1500,
+   "masa": 52.37,
+   "wall_s": 9.2,
+   "tobillo_motores": {
+    "tobillo_gim_sup": {
+     "p995": 69.820130560358,
+     "rms": 34.78479475290246
+    },
+    "tobillo_gim_inf": {
+     "p995": 62.04215921162101,
+     "rms": 29.265732316383186
+    }
+   }
+  },
+  "empujon_frente_8.25": {
+   "ok": true,
+   "dist": 41.41,
+   "t": 30.0,
+   "pasos": 1500,
+   "masa": 52.37,
+   "wall_s": 9.0,
+   "tobillo_motores": {
+    "tobillo_gim_sup": {
+     "p995": 71.25124951675207,
+     "rms": 35.74203599970326
+    },
+    "tobillo_gim_inf": {
+     "p995": 62.49682650611496,
+     "rms": 29.50074998690829
+    }
+   }
+  },
+  "empujon_lado_8.0": {
+   "ok": true,
+   "dist": 41.31,
+   "t": 30.0,
+   "pasos": 1500,
+   "masa": 52.37,
+   "wall_s": 9.1,
+   "tobillo_motores": {
+    "tobillo_gim_sup": {
+     "p995": 71.7737632350922,
+     "rms": 35.58173533201333
+    },
+    "tobillo_gim_inf": {
+     "p995": 62.04215921162101,
+     "rms": 29.141873634235115
+    }
+   }
+  },
+  "empujon_lado_8.25": {
+   "ok": true,
+   "dist": 41.29,
+   "t": 30.0,
+   "pasos": 1500,
+   "masa": 52.37,
+   "wall_s": 9.1,
+   "tobillo_motores": {
+    "tobillo_gim_sup": {
+     "p995": 71.63330340672316,
+     "rms": 35.51573290065459
+    },
+    "tobillo_gim_inf": {
+     "p995": 62.04215921162101,
+     "rms": 29.11440039412224
+    }
+   }
+  }
+ },
+ "demanda": {
+  "cadera_pitch": {
+   "motor": "ENCOS13715",
+   "monta": [
+    320.0,
+    110.0
+   ],
+   "pide": [
+    136.2,
+    42.9
+   ],
+   "margen": [
+    2.35,
+    2.56
+   ],
+   "manda": [
+    "losas",
+    "empujon_frente_8.0"
+   ]
+  },
+  "cadera_roll": {
+   "motor": "ENCOS13715",
+   "monta": [
+    320.0,
+    110.0
+   ],
+   "pide": [
+    191.8,
+    82.5
+   ],
+   "margen": [
+    1.67,
+    1.33
+   ],
+   "manda": [
+    "losas",
+    "empujon_frente_8.25"
+   ]
+  },
+  "cadera_yaw": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    77.7,
+    23.5
+   ],
+   "margen": [
+    1.7,
+    1.92
+   ],
+   "manda": [
+    "losas",
+    "losas"
+   ]
+  },
+  "rodilla": {
+   "motor": "ENCOS13715",
+   "monta": [
+    320.0,
+    110.0
+   ],
+   "pide": [
+    188.5,
+    50.0
+   ],
+   "margen": [
+    1.7,
+    2.2
+   ],
+   "manda": [
+    "losas",
+    "losas"
+   ]
+  },
+  "cintura_roll": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    31.7,
+    9.5
+   ],
+   "margen": [
+    4.16,
+    4.76
+   ],
+   "manda": [
+    "losas",
+    "losas"
+   ]
+  },
+  "cintura_yaw": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    47.9,
+    19.3
+   ],
+   "margen": [
+    2.75,
+    2.33
+   ],
+   "manda": [
+    "losas",
+    "empujon_frente_8.0"
+   ]
+  },
+  "hombro_pitch": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    53.0,
+    22.0
+   ],
+   "margen": [
+    2.49,
+    2.05
+   ],
+   "manda": [
+    "empujon_frente_8.0",
+    "empujon_frente_8.0"
+   ]
+  },
+  "hombro_roll": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    58.4,
+    19.5
+   ],
+   "margen": [
+    2.26,
+    2.31
+   ],
+   "manda": [
+    "losas",
+    "empujon_frente_8.0"
+   ]
+  },
+  "hombro_yaw": {
+   "motor": "RS10P",
+   "monta": [
+    42.0,
+    14.0
+   ],
+   "pide": [
+    9.5,
+    2.7
+   ],
+   "margen": [
+    4.44,
+    5.11
+   ],
+   "manda": [
+    "losas",
+    "empujon_frente_8.0"
+   ]
+  },
+  "codo": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    32.7,
+    11.0
+   ],
+   "margen": [
+    4.04,
+    4.08
+   ],
+   "manda": [
+    "losas",
+    "empujon_frente_8.0"
+   ]
+  },
+  "muneca": {
+   "motor": "RS10P",
+   "monta": [
+    42.0,
+    14.0
+   ],
+   "pide": [
+    13.4,
+    3.8
+   ],
+   "margen": [
+    3.13,
+    3.64
+   ],
+   "manda": [
+    "losas",
+    "empujon_frente_8.0"
+   ]
+  },
+  "cuello": {
+   "motor": "RS10P",
+   "monta": [
+    42.0,
+    14.0
+   ],
+   "pide": [
+    0.1,
+    0.0
+   ],
+   "margen": [
+    602.85,
+    830.96
+   ],
+   "manda": [
+    "losas",
+    "losas"
+   ]
+  },
+  "tobillo_gim_sup": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    111.0,
+    44.7
+   ],
+   "margen": [
+    1.19,
+    1.01
+   ],
+   "manda": [
+    "losas",
+    "empujon_frente_8.25"
+   ]
+  },
+  "tobillo_gim_inf": {
+   "motor": "GIM8108-48",
+   "monta": [
+    132.0,
+    45.0
+   ],
+   "pide": [
+    113.0,
+    36.9
+   ],
+   "margen": [
+    1.17,
+    1.22
+   ],
+   "manda": [
+    "losas",
+    "empujon_frente_8.25"
+   ]
+  }
+ },
+ "criterio": "como qp_cargas.py: 1.5 \u00d7 p99.5 / 1.25 \u00d7 RMS 30 s, peor caso de los que no caen; envolvente y rombo activos; modelo de mallas"
+}
