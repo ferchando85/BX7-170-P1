@@ -1,6 +1,6 @@
 # Comment nous avons entraîné le robot à juger une soudure
 
-Ce document raconte tout le processus de reconnaissance des soudures : définir ce qu'il faut reconnaître, obtenir des images, les étiqueter, entraîner un détecteur qui encadre le cordon et dit s'il est **conforme** ou **défectueux**, le vérifier sans tricher, puis combiner la caméra avec le capteur à ultrasons tenu dans la main pour rendre un verdict. Les chiffres viennent des fichiers de `soudure/`.
+Ce document raconte tout le processus de reconnaissance des soudures par le robot BAX (prototype BX7-170-P1) : définir ce qu'il faut reconnaître, obtenir des images, les étiqueter, entraîner un détecteur qui encadre le cordon et dit s'il est **conforme** ou **défectueux**, le vérifier sans tricher, puis combiner la caméra avec le capteur à ultrasons tenu dans la main pour rendre un verdict. Les chiffres viennent des fichiers de `soudure/`.
 
 > **À lire avant les chiffres.** Il n'existe pas encore de photos réelles de nos soudures. Les images de cette étape sont des **images générées** (créées par un générateur d'images à partir de descriptions écrites), toujours marquées « IMAGE GÉNÉRÉE » et gardées à part. Elles servent à construire et tester toute la chaîne; aucune mesure finale ne sera publiée sans photos réelles.
 

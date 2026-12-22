@@ -1,5 +1,7 @@
 # Marche : politiques par apprentissage par renforcement
 
+Comment BAX (prototype BX7-170-P1, « P1 » dans ce document) a appris à marcher.
+
 <p align="center">
   <img src="../media/locomotion/sprint_2ms.gif" width="380" alt="Politique A à 2 m/s">
   <img src="../media/locomotion/coger_soltar_30kg.gif" width="380" alt="Prendre et déposer 30 kg sur terrain accidenté">

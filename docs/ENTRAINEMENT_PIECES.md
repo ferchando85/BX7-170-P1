@@ -1,6 +1,6 @@
 # Comment nous avons entraîné le robot à reconnaître les pièces de l'entrepôt
 
-Ce document raconte, étape par étape, comment le BX7-170-P1 a appris à reconnaître des pièces de rechange sur les tablettes d'un entrepôt : d'où viennent les images, comment elles sont étiquetées, comment le modèle est entraîné et vérifié, comment il est accéléré pour tourner sur le robot, puis surveillé et amélioré une fois en service. Chaque chiffre vient d'un fichier de résultats du dépôt.
+Ce document raconte, étape par étape, comment BAX (prototype BX7-170-P1) a appris à reconnaître des pièces de rechange sur les tablettes d'un entrepôt : d'où viennent les images, comment elles sont étiquetées, comment le modèle est entraîné et vérifié, comment il est accéléré pour tourner sur le robot, puis surveillé et amélioré une fois en service. Chaque chiffre vient d'un fichier de résultats du dépôt.
 
 <p align="center"><img src="../media/vision/entrepot_detections.jpg" width="820" alt="Détections du robot dans un entrepôt jamais vu, avec boîtes numérotées"></p>
 

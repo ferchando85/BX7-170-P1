@@ -2,7 +2,7 @@
 
 ## Créateur
 
-**Fernando ([@ferchando85](https://github.com/ferchando85))**, BX7 Robotics : conception, direction et décisions du projet BX7-170-P1.
+**Fernando ([@ferchando85](https://github.com/ferchando85))**, BX7 Robotics : conception, direction et décisions du projet BAX (prototype BX7-170-P1).
 
 ## Base de la disposition mécanique
 

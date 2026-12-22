@@ -1,4 +1,6 @@
-# Le robot : BX7-170-P1
+# Le robot : BAX (BX7-170-P1)
+
+**BAX** est le nom commercial; **BX7-170-P1**, ou « P1 », est la désignation technique du prototype, utilisée dans la suite de ce document.
 
 <p align="center"><img src="../media/robot/p1_assemble_six_vues.png" width="760" alt="Le P1 assemblé, six vues"></p>
 

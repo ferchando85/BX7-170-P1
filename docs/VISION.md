@@ -1,6 +1,6 @@
 # Vision artificielle : « trouve la pièce X »
 
-On demande au robot une pièce de rechange par son nom (« roulement 6204 », « vis M8 × 30 ») : il doit parcourir l'allée d'un entrepôt, la reconnaître parmi d'autres semblables, calculer où elle se trouve dans l'espace et s'arrêter devant. Tout tourne sur le P1 en marche avec sa politique, avec la caméra de la tête (Gemini 335L simulée : couleur, profondeur avec le bruit de sa fiche technique et effets du capteur).
+On demande au robot une pièce de rechange par son nom (« roulement 6204 », « vis M8 × 30 ») : il doit parcourir l'allée d'un entrepôt, la reconnaître parmi d'autres semblables, calculer où elle se trouve dans l'espace et s'arrêter devant. Tout tourne sur BAX (prototype BX7-170-P1, ou « P1 ») en marche avec sa politique, avec la caméra de la tête (Gemini 335L simulée : couleur, profondeur avec le bruit de sa fiche technique et effets du capteur).
 
 <p align="center">
   <img src="../media/vision/suivi_pieces.gif" width="460" alt="Suivi : identité, classe de l'image et classe moyennée">

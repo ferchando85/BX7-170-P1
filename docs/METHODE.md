@@ -18,4 +18,4 @@ Les règles qui rendent crédibles les chiffres de ce dépôt.
 1. **Premiers pas (octobre 2026) :** simulation d'un bras et d'un humanoïde de 1,20 m. Plusieurs formes de commande essayées puis écartées sur mesure (apprentissage à partir de zéro, commande en position et en couple) jusqu'à une commande corps complet; se relever après une chute et sol irrégulier.
 2. **BX7-170 Mk1 :** trois variantes de 1,70 m (aluminium, mixte et imprimée), de 63 à 81 kg, avec seulement 4 modèles de moteur.
 3. **BX7-170 Mk2 :** 15 sections en 3D. Arrêté après avoir mesuré que la hanche ne donnait pas le couple nécessaire dans le corps dessiné.
-4. **BX7-170-P1 (novembre 2026) :** le robot qui sera construit. Marche par renforcement, sprint thermique, vision des pièces avec TensorRT et inspection des soudures.
+4. **BAX, prototype BX7-170-P1 (novembre 2026) :** le robot qui sera construit. Marche par renforcement, sprint thermique, vision des pièces avec TensorRT et inspection des soudures.

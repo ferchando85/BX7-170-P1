@@ -1,6 +1,6 @@
 # Inspection de soudures par ultrasons tenus dans la main
 
-Le robot repère une soudure avec ses caméras, marche jusqu'à elle, l'examine de près et appuie sur la tôle un **capteur à ultrasons** qu'il tient dans la main droite. Les ultrasons envoient un son à haute fréquence dans le métal et écoutent les échos : un défaut interne (fissure, pore, zone non fondue) renvoie un écho. C'est un **contrôle non destructif** : on vérifie la soudure de l'intérieur sans la couper. Pas de convoyeur : c'est le robot qui va à la pièce.
+Le robot BAX (prototype BX7-170-P1, ou « P1 ») repère une soudure avec ses caméras, marche jusqu'à elle, l'examine de près et appuie sur la tôle un **capteur à ultrasons** qu'il tient dans la main droite. Les ultrasons envoient un son à haute fréquence dans le métal et écoutent les échos : un défaut interne (fissure, pore, zone non fondue) renvoie un écho. C'est un **contrôle non destructif** : on vérifie la soudure de l'intérieur sans la couper. Pas de convoyeur : c'est le robot qui va à la pièce.
 
 **Tout est en simulation et en cours de développement.** Ce qui dépend de la vraie sonde ou de vraies photos est indiqué comme à faire.
 

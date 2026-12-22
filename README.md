@@ -1,16 +1,18 @@
-# BX7-170-P1 · humanoïde industriel de BX7 Robotics
+# BAX · humanoïde industriel de BX7 Robotics
 
 **Créateur : Fernando ([@ferchando85](https://github.com/ferchando85)) · BX7 Robotics**
 
-**Un robot humanoïde de 1,74 m et d'environ 57 kg, capable de porter 30 kg, conçu pour le travail industriel : se déplacer dans une usine, trouver des pièces dans un entrepôt et inspecter des soudures.**
+**BAX est un robot humanoïde de 1,74 m et d'environ 57 kg, capable de porter 30 kg, conçu pour le travail industriel : se déplacer dans une usine, trouver des pièces dans un entrepôt et inspecter des soudures.**
+
+**BAX** est le nom commercial du robot; **BX7-170-P1** (ou « P1 ») est la désignation technique de son prototype, celle qu'on retrouve dans les documents techniques, le code et les noms de fichiers.
 
 Ce dépôt présente la plus récente version du robot. On y trouve la conception mécanique, les politiques de marche entraînées par apprentissage par renforcement, la vision artificielle (détecteur YOLO accéléré avec TensorRT, suivi d'une image à l'autre et fusion de plusieurs caméras) et l'inspection de soudures par ultrasons. Chaque chiffre de cette page est mesuré, et sa source se trouve dans le dépôt.
 
 > **Ce qui est réel et ce qui est simulé.** La conception 3D, le choix des moteurs avec leurs prix, les calculs de résistance et les fichiers de fabrication sont du vrai travail d'ingénierie. Tout ce que le robot **fait** (marcher, chercher, inspecter) est mesuré **en simulation physique (MuJoCo)**, avec la limite réelle de couple et de vitesse de chaque moteur. Aucune pièce n'est encore fabriquée.
 
 <p align="center">
-  <img src="media/robot/p1_montado_perspectiva.png" width="300" alt="Le BX7-170-P1 assemblé">
-  <img src="media/locomotion/sprint_2ms.gif" width="420" alt="Le P1 qui marche à 2 m/s">
+  <img src="media/robot/p1_montado_perspectiva.png" width="300" alt="BAX assemblé">
+  <img src="media/locomotion/sprint_2ms.gif" width="420" alt="BAX qui marche à 2 m/s">
 </p>
 
 ## Le projet en chiffres
@@ -27,7 +29,7 @@ Ce dépôt présente la plus récente version du robot. On y trouve la conceptio
 
 | dossier | contenu | document |
 |---|---|---|
-| [`robot/`](robot/) | modèle MuJoCo du P1 (généré à partir de la CAO), STEP des pièces en aluminium, STL des 20 pièces, calcul de résistance | [docs/ROBOT.md](docs/ROBOT.md) |
+| [`robot/`](robot/) | modèle MuJoCo de BAX (généré à partir de la CAO), STEP des pièces en aluminium, STL des 20 pièces, calcul de résistance | [docs/ROBOT.md](docs/ROBOT.md) |
 | [`locomotion/`](locomotion/) | 4 politiques ONNX avec leur validation, configuration d'entraînement (mjlab + PPO), gouverneur thermique du sprint | [docs/LOCOMOTION.md](docs/LOCOMOTION.md) |
 | [`vision/`](vision/) | détecteur YOLO11n (ONNX et PyTorch), banc TensorRT FP32/FP16/INT8, suivi, fusion des vues, service FastAPI, tests | [docs/VISION.md](docs/VISION.md) |
 | [`soudure/`](soudure/) | mission d'inspection, bras et planification du passage, simulateur d'ultrasons, capteur et montage proposés | [docs/SOUDURE.md](docs/SOUDURE.md) |
@@ -86,7 +88,7 @@ Outils : Python, MuJoCo, mjlab / PPO, PyTorch, ONNX Runtime, Ultralytics YOLO, T
 
 ## Crédits et licence
 
-La disposition mécanique du P1 s'inspire d'un humanoïde à conception ouverte versé dans le domaine public (CC0), mis à l'échelle à 1,74 m et refait avec nos propres moteurs, structure, simulation et commande. Détails dans [CREDITS.md](CREDITS.md).
+La disposition mécanique de BAX s'inspire d'un humanoïde à conception ouverte versé dans le domaine public (CC0), mis à l'échelle à 1,74 m et refait avec nos propres moteurs, structure, simulation et commande. Détails dans [CREDITS.md](CREDITS.md).
 
 **© 2026 Fernando / BX7 Robotics. Tous droits réservés.** Aucune copie, modification, redistribution ni utilisation n'est permise sans autorisation écrite. Voir [LICENSE](LICENSE).
 
